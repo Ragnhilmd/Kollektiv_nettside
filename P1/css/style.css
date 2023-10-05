@@ -1,0 +1,21 @@
+body{
+  margin: 20px;
+  background-color: #6fa2c9;
+}
+header{
+  margin-top: 5%;
+  margin-left: 30%;
+  margin-right: 30%;
+  padding: 4%;
+  border: 2px solid black;
+  border-radius: 4%;
+  background-color: #88c4f2;
+  text-align: center;
+}
+.centered{
+  text-align: center;
+}
+
+li {
+  margin: 10px;
+}
