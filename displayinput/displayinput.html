@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="jsdisplayinput.js"></script>
+  </head>
+  <body>
+    <form>
+      <label for="message">Skriv inn din melding: </label>
+      <input type="text" id="message" />
+      <label for="name">Navn: </label>
+      <input type="text" id="name" />
+      <button
+        onclick="displayUserInput(event)"
+        onkeypress="displayUserInput(event)"
+      >
+        Submit
+      </button>
+    </form>
+    <div id="display-message"></div>
+    <div id="display-name"></div>
+  </body>
+</html>
