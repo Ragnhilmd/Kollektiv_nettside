@@ -1,19 +1,29 @@
 body {
-  font-family: "Verdana";
+  font-family: Verdana, Tahoma, sans-serif;
+  box-sizing: border-box;
 }
 
-.container {
-  width: 50%;
+header {
+  display: block;
   margin: 0 auto;
-  background-color: #ffdaaf;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 h1 {
-  text-align: center;
-  font-size: 40px;
-  color: #f8a546;
+  font-weight: 500;
+  font-size: 2.5rem;
+  margin: 0 auto;
 }
 
-p {
-  font-size: 16px;
+h2 {
+  font-weight: 300;
+  font-size: 1rem;
+  margin-top: 3vh;
+}
+
+header > img {
+  max-height: 20vw;
+  padding: 5% 5% 0 5%;
+  margin: 0;
 }
