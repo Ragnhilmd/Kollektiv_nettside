@@ -22,6 +22,13 @@
     </div>
     <div>
       <h2>Navigation Structure</h2>
+      <p>
+        Vår internettside struktur kan beskrives som en sentral samling av sider hvor noen av disse har tilhørende
+         undersider som relaterer til dem. Måten vi får dette til vil være ved å ha en sidemeny hvor de sentrale
+        sidene er tilgjengelige til enhver tid. For undersidene vil disse være tilgjengelige gjennom innholdet 
+        som presenteres på deres foreldreside.
+        </p>
+        <img src="img/structure.png" alt="navigasjonsstruktur som forklart over" width="500">
     </div>
     <div><h2>Page layout and apperance</h2></div>
     <div>
@@ -49,7 +56,6 @@
           <strong>krysse av/farge av</strong> i riktig celle i tabellen. Under
           skal det være en liten beskrivelse av standarden til arbeidet.
         </p>
-        <br />
         <p>
           Målet er at det skal være lett å få oversikt over husarbeidet slik at
           leiligheten holdes ren og ryddig. Da er det viktig å ha kontroll på
@@ -60,8 +66,24 @@
           raden sin er farget i.
         </p>
       </div>
-      <div><h3>Interesser</h3></div>
-      <div><h3>Timer</h3></div>
+      <div><h3>Interesser</h3>
+      <p>Du kommer til klokke siden direkte fra sidemenyen. Den viser diverse klokker som går fra tiden disse sist
+         ble satt til null disse timene skal vise antall år, dager, timer, minutter og sekund som har vært borte siden
+        sist gang klokken ble satt tilbake.  Klokkene skal ha en overskrift, timer og en knapp for å stille dem tilbake 
+        til null. Disse klokkene skal være presentert under hverandre slik at om det er mange klokker må en rulle ned på 
+        siden for å se resten.
+      </p>
+    <p>Formålet med denne siden er å gi en visuelt utstående måte å holde styr på når sist spesifikke ting som ikke trenger 
+      å gjøres ukentlig. Dette gir bofellesskapet bedre oversikt og det gjør det enklere å motivere hverandre til å få ting 
+      gjort. Det er også her en mulighet til å ha noen godhjertede morsomheter mellom venner. La oss si at en i 
+      bofellesskapet har en tendens til å ta siste skvetten av appelsinjuice for så å sette kartongen tilbake, så kan en ha 
+      en time på dette. På denne måten kan klokke siden operere i parallell med the wall of shame.</p></div>
+      <div><h3>Timer</h3>
+      <p>Du kommer direkte til klokke siden fra sidemenyen. Denne siden viser en feed av forslag til aktiviteter de forskjellige i bofellesskapet ønsker å utføre. Disse forslagene skal ha en tilhørende knapp hvor du kan skrive deg på en liste over personer som ønsker å være med på denne aktiviteten. Det skal også vise hvem som har skrevet seg på aktiviteten. 
+        Oppe i høyre hjørne er det en knapp for å lage ny aktivitet som skal legges til feeden. Det nye elementet skal legges til på toppen av feeden. 
+        </p>
+      <p>Formålet med denne siden er å gi en enkel og oversiktlig måte for de i bofellesskapet til å se over hvem som kunne være interessert i å være med på spesifikke hobbier. dette er en lavterskel funksjon hvor det ikke er nødvendig å spesifisere når en eventuelt skulle gjøre det og det er på ingen måte bugnende om en melder seg på. Når du har skrevet deg på en spesifikk hobby eller aktivitet kan alle se hvem som er mest interesserte, dette gjør det enkelt å vite hvem som skal kontaktes når ting skal planlegges eller noe skjer. 
+        </p></div>
       <div><h3>Wall of Shame</h3></div>
       <div><h3>Om beboerne</h3></div>
       <div><h3>Sosiale events</h3></div>
@@ -135,7 +157,7 @@
           <td>interests.html</td>
           <td>Side om hva beboerne ønsker å gjøre, og eventuelt delta på.</td>
           <td>Artemis</td>
-          <td>?</td>
+          <td>29.okt</td>
         </tr>
         <tr>
           <td>timer.html</td>
@@ -144,7 +166,7 @@
             gjøres igjen, f.eks. gå gjennom alt i fryseren.
           </td>
           <td>Artemis</td>
-          <td>?</td>
+          <td>22.okt</td>
         </tr>
         <tr>
           <td>wallofshame.html</td>
@@ -188,6 +210,19 @@
           <td>Pernille</td>
           <td>31.okt</td>
         </tr>
+        <tr>
+          <td>feed.js</td>
+          <td>JS for å holde styr på feed ellementer på en side</td>
+          <td>Artemis</td>
+          <td>22.okt</td>
+        </tr>
+        <tr>
+          <td>clock.js</td>
+          <td>JS for å styre klokken for Clocks.html</td>
+          <td>Artemis</td>
+          <td>31.okt</td>
+        </tr>
+        
       </table>
     </div>
   </body>
