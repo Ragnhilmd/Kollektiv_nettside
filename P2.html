@@ -12,397 +12,431 @@
       <h2>Artemis, Vebjørn, Ragnhild, Adrian og Pernille</h2>
       <h3>13/10-2023</h3>
     </header>
-
-    <div>
-      <h2>Administrative details</h2>
-      <p>
-        Klienten vår er en enhet av oss i gruppen, som bor i et tenkt kollektiv
-        sammen. Vi er en gruppe studenter som bor sammen. Nettsiden heter
-        "Kollektivet".
-      </p>
-    </div>
-    <div>
-      <h2>Purpose, goals and audience</h2>
-      <p>
-        Hensikten med nettsiden er å lage en kommunikasjonskanal vi kan bruke
-        internt som kollektiv for å opprettholde en bedre flyt i hverdagen. Den
-        skal fungere som et kommunikasjonsmedium hvor vi i kollektivet kan
-        strukturere vaskelister, invitere til sosiale kvelder, og melde ifra om
-        diverse ting som må ordnes. Den skal også kunne gi oss info om hverandre
-        for å se om noen av oss har like interesser, samt inneholde kontaktinfo
-        for å lettere kontakte hverandre direkte bed behov. Målet er at den skal
-        gjøre livet i bofellesskapet enklere og mindre komplisert enn det
-        trenger å være.
-      </p>
-    </div>
-    <div>
-      <h2>Navigation Structure</h2>
-      <p>
-        Vår struktur kan beskrives som en sentral samling av sider hvor hver
-        side er tilgjengelig fra navigasjonsmenyen. Siden antallet sider er fast
-        og ny informasjon ender opp i feeds på de allerede eksisterende sidene,
-        vil det fortsatt være enkelt å navigere vår nettside.
-      </p>
-    </div>
-    <div>
-      <h2>Page layout and appearance</h2>
-      <p>
-        Det viktigste og mest slående elementet på nettsiden er sidemenyen vår.
-        Gjennom denne skal en ha tilgang til alle hovedsider på nettstedet.
-        Utover dette har vi bestemt oss for et par samlede prinsipper for å gi
-        nettstedet vårt et sammenhengende følelse. VI skal bruke en felles
-        fargepalett:
-      </p>
-      <ul>
-        <li>5CB5EF i header</li>
-        <li>F581A7 i interaktive elementer utenfor sidemenyen</li>
-        <li>9DA2F6 for elementer som vises på siden</li>
-        <li>FEF2C0 for bakgrunn</li>
-        <li>F28C69 for sidemenyen</li>
-      </ul>
-      <p>
-        vi skal følge denne regelen når det kommer til skriftfarge. Interaktive
-        elementer har hvit tekst, mens ikke interaktive elementer bruker svart
-        tekst.
-      </p>
-      <p>Teksten skrives i tekstbokser med fyllfargen 9DA2F6.</p>
-      <p>
-        Tekstboksene og andre elementer blir skyggelagt: box-shadow: 0px 0px
-        10px 5px. Vi ønsker en dynamisk nettside, noe det at det ser ut som at
-        elementene flyter over bakgrunnen, oppnår.
-      </p>
-      <p>
-        Vi skal å bruke fonten courier prime, men siden denne ikke er
-        fullstendig web safe tenker vi å bruke fontfamilie-funksjonen slik at vi
-        kan bruke Courier New som backup.
-      </p>
-      <p>Vi skal velge av disse 4 skriftstørrelsene:</p>
-      <ul>
-        <li>50px</li>
-        <li>30px</li>
-        <li>25px</li>
-        <li>20px</li>
-      </ul>
-      <p>
-        Grunnen for dette er at vi ønsker å ha muligheten til å bruke
-        forskjellige størrelser for forskjellige formål, men også å sørge for at
-        det blir noe universalt mellom sidene.
-      </p>
-      <img src="img/TEMPLATE.png" alt="Template av nettsiden" />
-    </div>
-    <div>
-      <h2>Content</h2>
+    <div class="container">
       <div>
-        <h3>Index</h3>
+        <h2>Administrative details</h2>
         <p>
-          Dette er hjemmesiden/forsiden/hovedsiden til nettsiden. Målet er at
-          den skal være simplistisk og sette søkelyset på navbaren, der man er
-          ett klikk unna hvilken hovedside man søker seg til. Dette for å gjøre
-          index og hele nettsiden lett å manøvrere og få oversikt over. Index
-          gir første inntrykk av nettsiden, og det er viktig at det er intuitivt
-          å komme dit man ønsker. Det skal dessuten ikke være for mange
-          forstyrrende elementer, så øynene lett fanges av navbaren. Index
-          består av navbaren på venstre side, et bilde på langs, en tittel, og
-          en subheading av beboernes navn.
+          Klienten vår er en enhet av oss i gruppen, som bor i et tenkt
+          kollektiv sammen. Vi er en gruppe studenter som bor sammen. Nettsiden
+          heter "Kollektivet".
         </p>
       </div>
       <div>
-        <h3>Husarbeid</h3>
+        <h2>Purpose, goals and audience</h2>
         <p>
-          Her skal det være en oversikt over husarbeid den inneværende måneden.
-          En tabell av ukedag, person, og arbeid. Det skal være mulig å krysse
-          av om man har fullført sine plikter, ved å
-          <strong>krysse av/farge av</strong> i riktig celle i tabellen. Under
-          skal det være en liten beskrivelse av standarden til arbeidet.
-        </p>
-        <p>
-          Målet er at det skal være lett å få oversikt over husarbeidet slik at
-          leiligheten holdes ren og ryddig. Da er det viktig å ha kontroll på
-          hva en selv skal gjøre for å kunne prioritere og skape tid til det,
-          samt hva andre skal gjøre for å vite at resten blir gjort og av riktig
-          person. Tabellen må derfor ikke være for rotete. Jeg ønsket det skulle
-          være lett å sjekke kun seg selv, derfor får hver beboer egen farge som
-          raden sin er farget i.
+          Hensikten med nettsiden er å lage en kommunikasjonskanal vi kan bruke
+          internt som kollektiv for å opprettholde en bedre flyt i hverdagen.
+          Den skal fungere som et kommunikasjonsmedium hvor vi i kollektivet kan
+          strukturere vaskelister, invitere til sosiale kvelder, og melde ifra
+          om diverse ting som må ordnes. Den skal også kunne gi oss info om
+          hverandre for å se om noen av oss har like interesser, samt inneholde
+          kontaktinfo for å lettere kontakte hverandre direkte bed behov. Målet
+          er at den skal gjøre livet i bofellesskapet enklere og mindre
+          komplisert enn det trenger å være.
         </p>
       </div>
       <div>
-        <h3>Interesser</h3>
+        <h2>Navigation Structure</h2>
         <p>
-          Du kommer til klokke siden direkte fra sidemenyen. Den viser diverse
-          klokker som går fra tiden disse sist ble satt til null disse timene
-          skal vise antall år, dager, timer, minutter og sekund som har vært
-          borte siden sist gang klokken ble satt tilbake. Klokkene skal ha en
-          overskrift, timer og en knapp for å stille dem tilbake til null. Disse
-          klokkene skal være presentert under hverandre slik at om det er mange
-          klokker må en rulle ned på siden for å se resten.
-        </p>
-        <p>
-          Formålet med denne siden er å gi en visuelt utstående måte å holde
-          styr på når sist spesifikke ting som ikke trenger å gjøres ukentlig.
-          Dette gir bofellesskapet bedre oversikt og det gjør det enklere å
-          motivere hverandre til å få ting gjort. Det er også her en mulighet
-          til å ha noen godhjertede morsomheter mellom venner. La oss si at en i
-          bofellesskapet har en tendens til å ta siste skvetten av appelsinjuice
-          for så å sette kartongen tilbake, så kan en ha en time på dette. På
-          denne måten kan klokke siden operere i parallell med the wall of
-          shame.
+          Vår struktur kan beskrives som en sentral samling av sider hvor hver
+          side er tilgjengelig fra navigasjonsmenyen. Siden antallet sider er
+          fast og ny informasjon ender opp i feeds på de allerede eksisterende
+          sidene, vil det fortsatt være enkelt å navigere vår nettside.
         </p>
       </div>
       <div>
-        <h3>Timer</h3>
+        <h2>Page layout and appearance</h2>
         <p>
-          Du kommer direkte til klokke siden fra sidemenyen. Denne siden viser
-          en feed av forslag til aktiviteter de forskjellige i bofellesskapet
-          ønsker å utføre. Disse forslagene skal ha en tilhørende knapp hvor du
-          kan skrive deg på en liste over personer som ønsker å være med på
-          denne aktiviteten. Det skal også vise hvem som har skrevet seg på
-          aktiviteten. Oppe i høyre hjørne er det en knapp for å lage ny
-          aktivitet som skal legges til feeden. Det nye elementet skal legges
-          til på toppen av feeden.
+          Det viktigste og mest slående elementet på nettsiden er sidemenyen
+          vår. Gjennom denne skal en ha tilgang til alle hovedsider på
+          nettstedet. Utover dette har vi bestemt oss for et par samlede
+          prinsipper for å gi nettstedet vårt et sammenhengende følelse. VI skal
+          bruke en felles fargepalett:
+        </p>
+        <ul>
+          <li>5CB5EF i header</li>
+          <li>F581A7 i interaktive elementer utenfor sidemenyen</li>
+          <li>9DA2F6 for elementer som vises på siden</li>
+          <li>FEF2C0 for bakgrunn</li>
+          <li>F28C69 for sidemenyen</li>
+        </ul>
+        <p>
+          vi skal følge denne regelen når det kommer til skriftfarge.
+          Interaktive elementer har hvit tekst, mens ikke interaktive elementer
+          bruker svart tekst.
+        </p>
+        <p>Teksten skrives i tekstbokser med fyllfargen 9DA2F6.</p>
+        <p>
+          Tekstboksene og andre elementer blir skyggelagt: box-shadow: 0px 0px
+          10px 5px. Vi ønsker en dynamisk nettside, noe det at det ser ut som at
+          elementene flyter over bakgrunnen, oppnår.
         </p>
         <p>
-          Formålet med denne siden er å gi en enkel og oversiktlig måte for de i
-          bofellesskapet til å se over hvem som kunne være interessert i å være
-          med på spesifikke hobbier. dette er en lavterskel funksjon hvor det
-          ikke er nødvendig å spesifisere når en eventuelt skulle gjøre det og
-          det er på ingen måte bugnende om en melder seg på. Når du har skrevet
-          deg på en spesifikk hobby eller aktivitet kan alle se hvem som er mest
-          interesserte, dette gjør det enkelt å vite hvem som skal kontaktes når
-          ting skal planlegges eller noe skjer.
+          Vi skal å bruke fonten courier prime, men siden denne ikke er
+          fullstendig web safe tenker vi å bruke fontfamilie-funksjonen slik at
+          vi kan bruke Courier New som backup.
         </p>
+        <p>Vi skal velge av disse 4 skriftstørrelsene:</p>
+        <ul>
+          <li>50px</li>
+          <li>30px</li>
+          <li>25px</li>
+          <li>20px</li>
+        </ul>
+        <p>
+          Grunnen for dette er at vi ønsker å ha muligheten til å bruke
+          forskjellige størrelser for forskjellige formål, men også å sørge for
+          at det blir noe universalt mellom sidene.
+        </p>
+        <img src="img/TEMPLATE.png" alt="Template av nettsiden" />
       </div>
       <div>
-        <h3>Wall of Shame</h3>
-        <p>
-          Man får tilgang til wall of shame fra sidemenyen. Formålet med siden
-          er å påføre skam til medlemmer som ikke har gjort oppgavene sine eller
-          oppfører seg sosialt uakseptabelt innenfor boligens fire vegger.
-          Medlemmer i bofellesskapet kan legge ut meldinger direkte på veggen,
-          hvor eksempler på innholdet kan være "kan personen som ikke har vasket
-          opp etter matlaging på kjøkkene vennligst gjøre dette?".
-        </p>
+        <h2>Content</h2>
+        <div>
+          <h3>Index</h3>
+          <p>
+            Dette er hjemmesiden/forsiden/hovedsiden til nettsiden. Målet er at
+            den skal være simplistisk og sette søkelyset på navbaren, der man er
+            ett klikk unna hvilken hovedside man søker seg til. Dette for å
+            gjøre index og hele nettsiden lett å manøvrere og få oversikt over.
+            Index gir første inntrykk av nettsiden, og det er viktig at det er
+            intuitivt å komme dit man ønsker. Det skal dessuten ikke være for
+            mange forstyrrende elementer, så øynene lett fanges av navbaren.
+            Index består av navbaren på venstre side, et bilde på langs, en
+            tittel, og en subheading av beboernes navn.
+          </p>
+          <img src="img/Main page.png" alt="Hovedsiden" />
+        </div>
+        <div>
+          <h3>Husarbeid</h3>
+          <p>
+            Her skal det være en oversikt over husarbeid den inneværende
+            måneden. En tabell av ukedag, person, og arbeid. Det skal være mulig
+            å krysse av om man har fullført sine plikter, ved å
+            <strong>farge av</strong> i riktig celle i tabellen, som har blank
+            bakgrunn utenom.
+          </p>
+          <p>
+            Målet er at det skal være lett å få oversikt over husarbeidet slik
+            at leiligheten holdes ren og ryddig. Hver person er dedikert én
+            fargei hver sin rad, for å gjøre tabellen oversiktlig. Da er det
+            viktig å ha kontroll på hva en selv skal gjøre for å kunne
+            prioritere og skape tid til det, samt hva andre skal gjøre for å
+            vite at resten blir gjort og av riktig person.
+          </p>
+          <p>
+            Denne siden har egen CSS i tillegg til den som er felles. Tabellen
+            har litt egne verdier, som i formatteringen og i designet av selve
+            tabellen. Disse verdiene er dog avledet av hoved-CSSen.
+          </p>
+          <img src="img/Housework.png" alt="Husarbeidingssiden" />
+        </div>
+        <div>
+          <h3>Interesser</h3>
+          <p>
+            Du kommer til klokke siden direkte fra sidemenyen. Den viser diverse
+            klokker som går fra tiden disse sist ble satt til null disse timene
+            skal vise antall år, dager, timer, minutter og sekund som har vært
+            borte siden sist gang klokken ble satt tilbake. Klokkene skal ha en
+            overskrift, timer og en knapp for å stille dem tilbake til null.
+            Disse klokkene skal være presentert under hverandre slik at om det
+            er mange klokker må en rulle ned på siden for å se resten.
+          </p>
+          <p>
+            Formålet med denne siden er å gi en visuelt utstående måte å holde
+            styr på når sist spesifikke ting som ikke trenger å gjøres ukentlig.
+            Dette gir bofellesskapet bedre oversikt og det gjør det enklere å
+            motivere hverandre til å få ting gjort. Det er også her en mulighet
+            til å ha noen godhjertede morsomheter mellom venner. La oss si at en
+            i bofellesskapet har en tendens til å ta siste skvetten av
+            appelsinjuice for så å sette kartongen tilbake, så kan en ha en time
+            på dette. På denne måten kan klokke siden operere i parallell med
+            the wall of shame.
+          </p>
+          <img src="img/Interesser.png" alt="Interessesiden" />
+        </div>
+        <div>
+          <h3>Timer</h3>
+          <p>
+            Du kommer direkte til klokke siden fra sidemenyen. Denne siden viser
+            en feed av forslag til aktiviteter de forskjellige i bofellesskapet
+            ønsker å utføre. Disse forslagene skal ha en tilhørende knapp hvor
+            du kan skrive deg på en liste over personer som ønsker å være med på
+            denne aktiviteten. Det skal også vise hvem som har skrevet seg på
+            aktiviteten. Oppe i høyre hjørne er det en knapp for å lage ny
+            aktivitet som skal legges til feeden. Det nye elementet skal legges
+            til på toppen av feeden.
+          </p>
+          <p>
+            Formålet med denne siden er å gi en enkel og oversiktlig måte for de
+            i bofellesskapet til å se over hvem som kunne være interessert i å
+            være med på spesifikke hobbier. dette er en lavterskel funksjon hvor
+            det ikke er nødvendig å spesifisere når en eventuelt skulle gjøre
+            det og det er på ingen måte bugnende om en melder seg på. Når du har
+            skrevet deg på en spesifikk hobby eller aktivitet kan alle se hvem
+            som er mest interesserte, dette gjør det enkelt å vite hvem som skal
+            kontaktes når ting skal planlegges eller noe skjer.
+          </p>
+          <img src="img/klokker.png" alt="Timersiden" />
+        </div>
+        <div>
+          <h3>Wall of Shame</h3>
+          <p>
+            Man får tilgang til wall of shame fra sidemenyen. Formålet med siden
+            er å påføre skam til medlemmer som ikke har gjort oppgavene sine
+            eller oppfører seg sosialt uakseptabelt innenfor boligens fire
+            vegger. Medlemmer i bofellesskapet kan legge ut meldinger direkte på
+            veggen, hvor eksempler på innholdet kan være "kan personen som ikke
+            har vasket opp etter matlaging på kjøkkene vennligst gjøre dette?".
+          </p>
+          <img src="img/Wall of shame.png" alt="Wall of Shame-siden" />
+        </div>
+        <div>
+          <h3>Om beboerne</h3>
+          <p>
+            Designet på denne siden vil være minimalistisk, med kun nav baren og
+            andre deler som er på alle sidene, det vil også være en "åpen" del
+            av siden med små bokser inni, en for hver beboer hvor det er et
+            profilbilde, navn, alder og studieretning, telefonnummer, en hobby
+            pluss eventuell annen informasjon. Størrelsen på boksene kan
+            variere. Hvis det er veldig mange beboere så blir de mindre, men
+            hvis det er få så vil de heller ikke bli massive.
+          </p>
+          <img src="img/About.png" alt="About-siden" />
+        </div>
+        <div>
+          <h3>Events</h3>
+          <p>
+            På denne siden skal man kunne se events som er satt opp og også
+            sette opp nye events. En event skal ha et navn, et sted, en dato, og
+            kan ha en beskrivelse. Øverst til venstre vil det være en knapp som
+            vil åpne opp en interface for å fylle inn informasjonen til en ny
+            event. Denne knappen vil være et plusstegn. På pop-up'en vil det
+            være input-felt for navn, sted, dato og beskrivelse, men kun
+            beskrivelse som frivillig. Dato-input'en vil være av typen dato. Så
+            vil det være en sendknapp som vil sjekke at infoen som må bli
+            oppgitt blir oppgitt, og så vil en ny event bli lagt til i listen
+            over events. Øverst til venstre vil det være knapper for å sortere
+            hendelsene. Helt til venstre vil det være en knapp for å snu for
+            rekkefølgen, og til høyre vil det være knapper for å sortere etter
+            alfabetisk rekkefølge i følge navnene, og én for å sortere ut ifra
+            dato. Det vil være en bar mellom den som snur rekkefølgen og resten
+            for å vise at de fungerer forskjellig. Alfabetisk sortering vil ha
+            et ikon som er en pil ned med A ved siden av. Sortering ut ifra dato
+            skal ha en klokke ved siden av sin pil. Delene som ikke er en pil
+            burde være på toppen av symbolet for å vise at det med alfabetisk
+            rekkefølge for eksempel vil går fra A og så nedover. Hendelsene skal
+            vises som horisontale bokser, slik at man scroller vertikalt. Navn,
+            sted og dato vil være på venstresiden, og beskrivelsen vil være på
+            høyresiden.
+          </p>
+          <img src="img/Events.png" alt="Events-siden" />
+        </div>
       </div>
       <div>
-        <h3>Om beboerne</h3>
-        <p>
-          Designet på denne siden vil være minimalistisk, med kun nav baren og
-          andre deler som er på alle sidene, det vil også være en "åpen" del av
-          siden med små bokser inni, en for hver beboer hvor det er et
-          profilbilde, navn, alder og studieretning, telefonnummer, en hobby
-          pluss eventuell annen informasjon. Størrelsen på boksene kan variere.
-          Hvis det er veldig mange beboere så blir de mindre, men hvis det er få
-          så vil de heller ikke bli massive.
-        </p>
+        <h2>Minimum requirements</h2>
+        <p>Vi skal bruke disse JavaScript applications-ene:</p>
+        <ul>
+          <li>
+            <p>houseworkscript.js</p>
+            <p>
+              Skal arbeides på av Pernille. Denne skal presentere husarbeidet
+              som skal gjøres i et rutenett og gjøre det mulig å huke av for hva
+              som er gjort, ved å farge feltet i tabellen som er gjennomført.
+            </p>
+          </li>
+          <li>
+            <p>InterestAndEvent.js</p>
+            <p>
+              Skal arbeides på av Adrian og Artemis. Denne skal gjøre det mulig
+              å lage et interesse- eller event element og sørge for at disse har
+              forventet funksjonalitet.
+            </p>
+          </li>
+          <li>
+            <p>clock.js</p>
+            <p>
+              Skal arbeides på av Vebjørn og Artemis. Denne skal gjøre det mulig
+              å lage et klokke element og sørge for at dette har forventet
+              funksjonalitet.
+            </p>
+          </li>
+          <li>
+            <p>wallofshame.js</p>
+            <p>
+              Skal arbeides på av Adrian og Ragnhild. Den skal gjøre det mulig å
+              lage et wallofshame element og sørge for at dette har forventet
+              funksjonalitet.
+            </p>
+          </li>
+        </ul>
       </div>
       <div>
-        <h3>Events</h3>
-        <p>
-          På denne siden skal man kunne se events som er satt opp og også sette
-          opp nye events. En event skal ha et navn, et sted, en dato, og kan ha
-          en beskrivelse. Øverst til venstre vil det være en knapp som vil åpne
-          opp en interface for å fylle inn informasjonen til en ny event. Denne
-          knappen vil være et plusstegn. På pop-up'en vil det være input-felt
-          for navn, sted, dato og beskrivelse, men kun beskrivelse som
-          frivillig. Dato-input'en vil være av typen dato. Så vil det være en
-          sendknapp som vil sjekke at infoen som må bli oppgitt blir oppgitt, og
-          så vil en ny event bli lagt til i listen over events. Øverst til
-          venstre vil det være knapper for å sortere hendelsene. Helt til
-          venstre vil det være en knapp for å snu for rekkefølgen, og til høyre
-          vil det være knapper for å sortere etter alfabetisk rekkefølge i følge
-          navnene, og én for å sortere ut ifra dato. Det vil være en bar mellom
-          den som snur rekkefølgen og resten for å vise at de fungerer
-          forskjellig. Alfabetisk sortering vil ha et ikon som er en pil ned med
-          A ved siden av. Sortering ut ifra dato skal ha en klokke ved siden av
-          sin pil. Delene som ikke er en pil burde være på toppen av symbolet
-          for å vise at det med alfabetisk rekkefølge for eksempel vil går fra A
-          og så nedover. Hendelsene skal vises som horisontale bokser, slik at
-          man scroller vertikalt. Navn, sted og dato vil være på venstresiden,
-          og beskrivelsen vil være på høyresiden.
-        </p>
-      </div>
-    </div>
-    <div>
-      <h2>Minimum requirements</h2>
-      <p>Vi skal bruke disse JavaScript applications:</p>
-      <ul>
-        <li><p>houseworkscript.js</p>
-        <p>Skal arbeides på av Pernille. Denne skal presentere husarbeidet som skal gjøres i rutenett og gjøre det mulig å huke av for hva som er gjort.
-        </p></li>
-        <li><p>InterestAndEvent.js</p>
-        <p>Skal arbeides på av Adrian og Artemis. Denne skal gjøre det mulig å lage et interesse- eller event element og sørge for at disse har forventet funksjonalitet.</p></li>
-        <li><p>clock.js
-        </p>
-      <p>Skal arbeides på av Vebjørn og Artemis. Denne skal gjøre det mulig å lage et klokke element og sørge for at dette har forventet funksjonalitet.
-      </p></li>
-      <li><p>wallofshame.js
-      </p>
-      <p>Skal arbeides på av Adrian og Ragnhild. Den skal gjøre det mulig å lage et wallofshame element og sørge for at dette har forventet funksjonalitet.</p>
-      </li>
-      
-      </ul>
-    </div>
-    <div>
-      <h2>Plan</h2>
-      <h3>Organiseringsliste over filer og foldere</h3>
-      <ul>
-        <li>index.html</li>
-        <li>housework.html</li>
-        <li>interests.html</li>
-        <li>timer.html</li>
-        <li>wallofshame.html</li>
-        <li>about.html</li>
-        <li>events.html</li>
-        <li>
-          images /
-          <ul>
-            <li>indeximage.jpg</li>
-            <li>Artemis.jpg</li>
-            <li>Pernille.jpg</li>
-            <li>Vebjørn.jpg</li>
-            <li>Ragnhild.jpg</li>
-            <li>Adrian.jpg</li>
-            <li>interests/</li>
+        <h2>Plan</h2>
+        <h3>Organiseringsliste over filer og foldere</h3>
+        <ul>
+          <li>index.html</li>
+          <li>housework.html</li>
+          <li>interests.html</li>
+          <li>timer.html</li>
+          <li>wallofshame.html</li>
+          <li>about.html</li>
+          <li>events.html</li>
+          <li>
+            images /
             <ul>
-              <li>bilde0</li>
-              <li>bilde1</li>
-              <li>...</li>
+              <li>indeximage.jpg</li>
+              <li>Artemis.jpg</li>
+              <li>Pernille.jpg</li>
+              <li>Vebjørn.jpg</li>
+              <li>Ragnhild.jpg</li>
+              <li>Adrian.jpg</li>
+              <li>interests/</li>
+              <ul>
+                <li>bilde0</li>
+                <li>bilde1</li>
+                <li>...</li>
+              </ul>
+              <li>wallofshame/</li>
+              <ul>
+                <li>bilde0</li>
+                <li>bilde1</li>
+                <li>...</li>
+              </ul>
             </ul>
-            <li>wallofshame/</li>
+          </li>
+          <li>
+            scripts /
             <ul>
-              <li>bilde0</li>
-              <li>bilde1</li>
-              <li>...</li>
+              <li>houseworkscript.js</li>
+              <li>InterestAndEvent.js</li>
+              <li>clock.js</li>
+              <li>wallofshame.js</li>
             </ul>
-          </ul>
-        </li>
-        <li>
-          scripts /
-          <ul>
-            <li>houseworkscript.js</li>
-          </ul>
-        </li>
-        <li>
-          styling /
-          <ul>
-            <li>style.css</li>
-            <li>houseworkstyle.css</li>
-          </ul>
-        </li>
-      </ul>
+          </li>
+          <li>
+            styling /
+            <ul>
+              <li>style.css</li>
+              <li>houseworkstyle.css</li>
+            </ul>
+          </li>
+        </ul>
 
-      <table>
-        <tr>
-          <th>Filnavn</th>
-          <th>Beskrivelse</th>
-          <th>Ansvar</th>
-          <th>Frist</th>
-        </tr>
-        <tr>
-          <td>template.html</td>
-          <td>
-            Template med felles html; navbar; en del styling for style.css
-          </td>
-          <td>Adrian</td>
-          <td>11.okt</td>
-        </tr>
-        <tr>
-          <td>index.html</td>
-          <td>Hovedsiden, med bilde, tittel og navbar.</td>
-          <td>Pernille</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>housework.html</td>
-          <td>
-            Side med tabell for fordeling av husarbeid mellom beboerne, der man
-            kan sjekke av om gjøremålene er utført, samt standard for
-            gjøremålene.
-          </td>
-          <td>Pernille</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>interests.html</td>
-          <td>Side om hva beboerne ønsker å gjøre, og eventuelt delta på.</td>
-          <td>Artemis</td>
-          <td>29.okt</td>
-        </tr>
-        <tr>
-          <td>timer.html</td>
-          <td>
-            Side med tidspunkt/nedtelling på når visse ting sist ble gjort og må
-            gjøres igjen, f.eks. gå gjennom alt i fryseren.
-          </td>
-          <td>Artemis</td>
-          <td>22.okt</td>
-        </tr>
-        <tr>
-          <td>wallofshame.html</td>
-          <td>
-            Side hvor man kan opprette innlegg om frustrasjon av ting som blir
-            gjort av beboere som bryter med forventet oppførsel.
-          </td>
-          <td>Ragnhild</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>about.html</td>
-          <td>
-            Side med grunnleggende informasjon om beboerne for å finne like
-            interesser og kontaktinformasjon
-          </td>
-          <td>Vebjørn</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>events.html</td>
-          <td>
-            Side med info om events som skjer i en gitt uke, og interface til å
-            sette opp nye events
-          </td>
-          <td>Adrian</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>style.css</td>
-          <td>Stylesheet med felles css for hele nettsiden</td>
-          <td>Alle</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>houseworkstyle.css</td>
-          <td>Stylesheet med css til housework.html</td>
-          <td>Pernille</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>houseworkscript.js</td>
-          <td>JS script for housework.html</td>
-          <td>Pernille</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>InterestAndEvent.js</td>
-          <td>
-            JS for å lage intereste og event items for Event.html og
-            Interest.html
-          </td>
-          <td>Adrian, Artemis</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>clock.js</td>
-          <td>JS for å lage klokker for clocks.html</td>
-          <td>Vebjørn, Artemis</td>
-          <td>31.okt</td>
-        </tr>
-        <tr>
-          <td>wallofshame.js</td>
-          <td>JS for å lage wallofshame elementer for wallofshame.html</td>
-          <td>Adrian, Ragnhild</td>
-          <td>31.okt</td>
-        </tr>
-      </table>
+        <table>
+          <tr>
+            <th>Filnavn</th>
+            <th>Beskrivelse</th>
+            <th>Ansvar</th>
+            <th>Frist</th>
+          </tr>
+          <tr>
+            <td>template.html</td>
+            <td>
+              Template med felles html; navbar; en del styling for style.css
+            </td>
+            <td>Adrian</td>
+            <td>11.okt</td>
+          </tr>
+          <tr>
+            <td>index.html</td>
+            <td>Hovedsiden, med bilde, tittel og navbar.</td>
+            <td>Pernille</td>
+            <td>22.okt</td>
+          </tr>
+          <tr>
+            <td>housework.html</td>
+            <td>
+              Side med tabell for fordeling av husarbeid mellom beboerne, der
+              man kan sjekke av om gjøremålene er utført, samt standard for
+              gjøremålene.
+            </td>
+            <td>Pernille</td>
+            <td>22.okt</td>
+          </tr>
+          <tr>
+            <td>interests.html</td>
+            <td>Side om hva beboerne ønsker å gjøre, og eventuelt delta på.</td>
+            <td>Artemis</td>
+            <td>29.okt</td>
+          </tr>
+          <tr>
+            <td>timer.html</td>
+            <td>
+              Side med tidspunkt/nedtelling på når visse ting sist ble gjort og
+              må gjøres igjen, f.eks. gå gjennom alt i fryseren.
+            </td>
+            <td>Artemis</td>
+            <td>22.okt</td>
+          </tr>
+          <tr>
+            <td>wallofshame.html</td>
+            <td>
+              Side hvor man kan opprette innlegg om frustrasjon av ting som blir
+              gjort av beboere som bryter med forventet oppførsel.
+            </td>
+            <td>Ragnhild</td>
+            <td>31.okt</td>
+          </tr>
+          <tr>
+            <td>about.html</td>
+            <td>
+              Side med grunnleggende informasjon om beboerne for å finne like
+              interesser og kontaktinformasjon
+            </td>
+            <td>Vebjørn</td>
+            <td>31.okt</td>
+          </tr>
+          <tr>
+            <td>events.html</td>
+            <td>
+              Side med info om events som skjer i en gitt uke, og interface til
+              å sette opp nye events
+            </td>
+            <td>Adrian</td>
+            <td>31.okt</td>
+          </tr>
+          <tr>
+            <td>style.css</td>
+            <td>Stylesheet med felles css for hele nettsiden</td>
+            <td>Alle</td>
+            <td>31.okt</td>
+          </tr>
+          <tr>
+            <td>houseworkstyle.css</td>
+            <td>Stylesheet med css til housework.html</td>
+            <td>Pernille</td>
+            <td>22.okt</td>
+          </tr>
+          <tr>
+            <td>houseworkscript.js</td>
+            <td>JS script for housework.html</td>
+            <td>Pernille</td>
+            <td>22.okt</td>
+          </tr>
+          <tr>
+            <td>InterestAndEvent.js</td>
+            <td>
+              JS for å lage intereste og event items for Event.html og
+              Interest.html
+            </td>
+            <td>Adrian, Artemis</td>
+            <td>31.okt</td>
+          </tr>
+          <tr>
+            <td>clock.js</td>
+            <td>JS for å lage klokker for clocks.html</td>
+            <td>Vebjørn, Artemis</td>
+            <td>31.okt</td>
+          </tr>
+          <tr>
+            <td>wallofshame.js</td>
+            <td>JS for å lage wallofshame elementer for wallofshame.html</td>
+            <td>Adrian, Ragnhild</td>
+            <td>31.okt</td>
+          </tr>
+        </table>
+      </div>
     </div>
   </body>
 </html>
