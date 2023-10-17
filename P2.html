@@ -8,30 +8,51 @@
   </head>
   <body>
     <header>
-      <h1>P2: Project Design</h1>
+      <h1 class="nospacebar">P2: Project Design</h1>
       <h2>Artemis, Vebjørn, Ragnhild, Adrian og Pernille</h2>
       <h3>13/10-2023</h3>
     </header>
-    
+
     <div>
       <h2>Administrative details</h2>
-      <p>Klient</p>
+      <p>
+        Klienten vår er en enhet av oss i gruppen, som bor i et tenkt kollektiv
+        sammen. Vi er en gruppe studenter som bor sammen. Nettsiden heter
+        "Kollektivet".
+      </p>
     </div>
     <div>
       <h2>Purpose, goals and audience</h2>
-      <p></p>
+      <p>
+        Hensikten med nettsiden er å lage en kommunikasjonskanal vi kan bruke
+        internt som kollektiv for å opprettholde en bedre flyt i hverdagen. Den
+        skal fungere som et kommunikasjonsmedium hvor vi i kollektivet kan
+        strukturere vaskelister, invitere til sosiale kvelder, og melde ifra om
+        diverse ting som må ordnes. Den skal også kunne gi oss info om hverandre
+        for å se om noen av oss har like interesser, samt inneholde kontaktinfo
+        for å lettere kontakte hverandre direkte bed behov. Målet er at den skal
+        gjøre livet i bofellesskapet enklere og mindre komplisert enn det
+        trenger å være.
+      </p>
     </div>
     <div>
       <h2>Navigation Structure</h2>
       <p>
-        Vår struktur kan beskrives som en sentral samling sider hvor hver side er tilgjengelig fra 
-        navigasjonsmenyen. Siden nummeret sider er fast og ny informasjon ender opp i feeds på de allerede 
-        eksisterende sidene vil det fortsatt være enkelt å navigere vår nettside.
-        </p>
+        Vår struktur kan beskrives som en sentral samling av sider hvor hver
+        side er tilgjengelig fra navigasjonsmenyen. Siden antallet sider er fast
+        og ny informasjon ender opp i feeds på de allerede eksisterende sidene,
+        vil det fortsatt være enkelt å navigere vår nettside.
+      </p>
     </div>
-    <div><h2>Page layout and appearance</h2>
-    <p>Det viktigste og mest slående elementet på vår nettside er side menyen vår. Gjennom denne skal en ha tilgang til alle hovedsider på nettstedet. Utover dette har vi bestemt oss for et par samlede prinsipper for å gi nettstedet vårt et sammenhengende følelse. 
-      VI skal bruke en felles fargepalett: </p>
+    <div>
+      <h2>Page layout and appearance</h2>
+      <p>
+        Det viktigste og mest slående elementet på nettsiden er sidemenyen vår.
+        Gjennom denne skal en ha tilgang til alle hovedsider på nettstedet.
+        Utover dette har vi bestemt oss for et par samlede prinsipper for å gi
+        nettstedet vårt et sammenhengende følelse. VI skal bruke en felles
+        fargepalett:
+      </p>
       <ul>
         <li>5CB5EF i header</li>
         <li>F581A7 i interaktive elementer utenfor sidemenyen</li>
@@ -39,18 +60,36 @@
         <li>FEF2C0 for bakgrunn</li>
         <li>F28C69 for sidemenyen</li>
       </ul>
-      
-      <p>vi skal følge denne regelen når det kommer til skriftfarge. Interaktive elementer har hvit tekst, mens ikke interaktive elementer bruker svart tekst. </p>
-      <p>      Vi skal å bruke fonten courier prime, men siden denne ikke er fullstendig web safe tenker vi å bruke fontfamilie funksjonen slik at vi kan bruke Courier New som backup.</p>
-      <p>Vi skal bruke en av 4 skriftstørrelser:</p>
+      <p>
+        vi skal følge denne regelen når det kommer til skriftfarge. Interaktive
+        elementer har hvit tekst, mens ikke interaktive elementer bruker svart
+        tekst.
+      </p>
+      <p>Teksten skrives i tekstbokser med fyllfargen 9DA2F6.</p>
+      <p>
+        Tekstboksene og andre elementer blir skyggelagt: box-shadow: 0px 0px
+        10px 5px. Vi ønsker en dynamisk nettside, noe det at det ser ut som at
+        elementene flyter over bakgrunnen, oppnår.
+      </p>
+      <p>
+        Vi skal å bruke fonten courier prime, men siden denne ikke er
+        fullstendig web safe tenker vi å bruke fontfamilie-funksjonen slik at vi
+        kan bruke Courier New som backup.
+      </p>
+      <p>Vi skal velge av disse 4 skriftstørrelsene:</p>
       <ul>
         <li>50px</li>
         <li>30px</li>
         <li>25px</li>
         <li>20px</li>
       </ul>
-      <p>grunnen for dette er at vi øsnker å ha muligheten til å bruke forskjellige størrelser for forslkjellige formål, men også å sørge for at det blir noe likt mellom sidene.</p></p>
-</div>
+      <p>
+        Grunnen for dette er at vi ønsker å ha muligheten til å bruke
+        forskjellige størrelser for forskjellige formål, men også å sørge for at
+        det blir noe universalt mellom sidene.
+      </p>
+      <img src="img/TEMPLATE.png" alt="Template av nettsiden" />
+    </div>
     <div>
       <h2>Content</h2>
       <div>
@@ -86,38 +125,100 @@
           raden sin er farget i.
         </p>
       </div>
-      <div><h3>Interesser</h3>
-      <p>Du kommer til klokke siden direkte fra sidemenyen. Den viser diverse klokker som går fra tiden disse sist
-         ble satt til null disse timene skal vise antall år, dager, timer, minutter og sekund som har vært borte siden
-        sist gang klokken ble satt tilbake.  Klokkene skal ha en overskrift, timer og en knapp for å stille dem tilbake 
-        til null. Disse klokkene skal være presentert under hverandre slik at om det er mange klokker må en rulle ned på 
-        siden for å se resten.
-      </p>
-    <p>Formålet med denne siden er å gi en visuelt utstående måte å holde styr på når sist spesifikke ting som ikke trenger 
-      å gjøres ukentlig. Dette gir bofellesskapet bedre oversikt og det gjør det enklere å motivere hverandre til å få ting 
-      gjort. Det er også her en mulighet til å ha noen godhjertede morsomheter mellom venner. La oss si at en i 
-      bofellesskapet har en tendens til å ta siste skvetten av appelsinjuice for så å sette kartongen tilbake, så kan en ha 
-      en time på dette. På denne måten kan klokke siden operere i parallell med the wall of shame.</p></div>
-      <div><h3>Timer</h3>
-      <p>Du kommer direkte til klokke siden fra sidemenyen. Denne siden viser en feed av forslag til aktiviteter de forskjellige i bofellesskapet ønsker å utføre. Disse forslagene skal ha en tilhørende knapp hvor du kan skrive deg på en liste over personer som ønsker å være med på denne aktiviteten. Det skal også vise hvem som har skrevet seg på aktiviteten. 
-        Oppe i høyre hjørne er det en knapp for å lage ny aktivitet som skal legges til feeden. Det nye elementet skal legges til på toppen av feeden. 
+      <div>
+        <h3>Interesser</h3>
+        <p>
+          Du kommer til klokke siden direkte fra sidemenyen. Den viser diverse
+          klokker som går fra tiden disse sist ble satt til null disse timene
+          skal vise antall år, dager, timer, minutter og sekund som har vært
+          borte siden sist gang klokken ble satt tilbake. Klokkene skal ha en
+          overskrift, timer og en knapp for å stille dem tilbake til null. Disse
+          klokkene skal være presentert under hverandre slik at om det er mange
+          klokker må en rulle ned på siden for å se resten.
         </p>
-      <p>Formålet med denne siden er å gi en enkel og oversiktlig måte for de i bofellesskapet til å se over hvem som kunne være interessert i å være med på spesifikke hobbier. dette er en lavterskel funksjon hvor det ikke er nødvendig å spesifisere når en eventuelt skulle gjøre det og det er på ingen måte bugnende om en melder seg på. Når du har skrevet deg på en spesifikk hobby eller aktivitet kan alle se hvem som er mest interesserte, dette gjør det enkelt å vite hvem som skal kontaktes når ting skal planlegges eller noe skjer. 
-        </p></div>
-      <div><h3>Wall of Shame</h3>
-        <p> Man får tilgang til wall of shame fra sidemenyen. Formålet med siden er å påføre skam til medlemmer som ikke
-           har gjort oppgavene sine eller oppfører seg sosialt uakseptabelt innenfor boligens fire vegger. Medlemmer i
-            bofellesskapet kan legge ut meldinger direkte på veggen, hvor eksempler på innholdet kan være "kan personen
-             som ikke har vasket opp etter matlaging på kjøkkene vennligst gjøre dette?".
-            </p>
+        <p>
+          Formålet med denne siden er å gi en visuelt utstående måte å holde
+          styr på når sist spesifikke ting som ikke trenger å gjøres ukentlig.
+          Dette gir bofellesskapet bedre oversikt og det gjør det enklere å
+          motivere hverandre til å få ting gjort. Det er også her en mulighet
+          til å ha noen godhjertede morsomheter mellom venner. La oss si at en i
+          bofellesskapet har en tendens til å ta siste skvetten av appelsinjuice
+          for så å sette kartongen tilbake, så kan en ha en time på dette. På
+          denne måten kan klokke siden operere i parallell med the wall of
+          shame.
+        </p>
       </div>
-        <div>
+      <div>
+        <h3>Timer</h3>
+        <p>
+          Du kommer direkte til klokke siden fra sidemenyen. Denne siden viser
+          en feed av forslag til aktiviteter de forskjellige i bofellesskapet
+          ønsker å utføre. Disse forslagene skal ha en tilhørende knapp hvor du
+          kan skrive deg på en liste over personer som ønsker å være med på
+          denne aktiviteten. Det skal også vise hvem som har skrevet seg på
+          aktiviteten. Oppe i høyre hjørne er det en knapp for å lage ny
+          aktivitet som skal legges til feeden. Det nye elementet skal legges
+          til på toppen av feeden.
+        </p>
+        <p>
+          Formålet med denne siden er å gi en enkel og oversiktlig måte for de i
+          bofellesskapet til å se over hvem som kunne være interessert i å være
+          med på spesifikke hobbier. dette er en lavterskel funksjon hvor det
+          ikke er nødvendig å spesifisere når en eventuelt skulle gjøre det og
+          det er på ingen måte bugnende om en melder seg på. Når du har skrevet
+          deg på en spesifikk hobby eller aktivitet kan alle se hvem som er mest
+          interesserte, dette gjør det enkelt å vite hvem som skal kontaktes når
+          ting skal planlegges eller noe skjer.
+        </p>
+      </div>
+      <div>
+        <h3>Wall of Shame</h3>
+        <p>
+          Man får tilgang til wall of shame fra sidemenyen. Formålet med siden
+          er å påføre skam til medlemmer som ikke har gjort oppgavene sine eller
+          oppfører seg sosialt uakseptabelt innenfor boligens fire vegger.
+          Medlemmer i bofellesskapet kan legge ut meldinger direkte på veggen,
+          hvor eksempler på innholdet kan være "kan personen som ikke har vasket
+          opp etter matlaging på kjøkkene vennligst gjøre dette?".
+        </p>
+      </div>
+      <div>
         <h3>Om beboerne</h3>
-        <p>Designet på denne siden vil være minimalistisk, med kun nav baren og andre deler som er på alle sidene, det vil også være en "åpen" del av siden med små bokser inni, en for hver beboer hvor det er et profilbilde, navn, alder og studieretning, telefonnummer, en hobby pluss eventuell annen informasjon. Størrelsen på boksene kan variere. Hvis det er veldig mange beboere så blir de mindre, men hvis det er få så vil de heller ikke bli massive.</p>
+        <p>
+          Designet på denne siden vil være minimalistisk, med kun nav baren og
+          andre deler som er på alle sidene, det vil også være en "åpen" del av
+          siden med små bokser inni, en for hver beboer hvor det er et
+          profilbilde, navn, alder og studieretning, telefonnummer, en hobby
+          pluss eventuell annen informasjon. Størrelsen på boksene kan variere.
+          Hvis det er veldig mange beboere så blir de mindre, men hvis det er få
+          så vil de heller ikke bli massive.
+        </p>
       </div>
       <div>
         <h3>Events</h3>
-        <p>På denne siden skal man kunne se events som er satt opp og også sette opp nye events. En event skal ha et navn, et sted, en dato, og kan ha en beskrivelse. Øverst til venstre vil det være en knapp som vil åpne opp en interface for å fylle inn informasjonen til en ny event. Denne knappen vil være et plusstegn. På pop-up'en vil det være input-felt for navn, sted, dato og beskrivelse, men kun beskrivelse som frivillig. Dato-input'en vil være av typen dato. Så vil det være en sendknapp som vil sjekke at infoen som må bli oppgitt blir oppgitt, og så vil en ny event bli lagt til i listen over events. Øverst til venstre vil det være knapper for å sortere hendelsene. Helt til venstre vil det være en knapp for å snu for rekkefølgen, og til høyre vil det være knapper for å sortere etter alfabetisk rekkefølge i følge navnene, og én for å sortere ut ifra dato. Det vil være en bar mellom den som snur rekkefølgen og resten for å vise at de fungerer forskjellig. Alfabetisk sortering vil ha et ikon som er en pil ned med A ved siden av. Sortering ut ifra dato skal ha en klokke ved siden av sin pil. Delene som ikke er en pil burde være på toppen av symbolet for å vise at det med alfabetisk rekkefølge for eksempel vil går fra A og så nedover. Hendelsene skal vises som horisontale bokser, slik at man scroller vertikalt. Navn, sted og dato vil være på venstresiden, og beskrivelsen vil være på høyresiden. </p>
+        <p>
+          På denne siden skal man kunne se events som er satt opp og også sette
+          opp nye events. En event skal ha et navn, et sted, en dato, og kan ha
+          en beskrivelse. Øverst til venstre vil det være en knapp som vil åpne
+          opp en interface for å fylle inn informasjonen til en ny event. Denne
+          knappen vil være et plusstegn. På pop-up'en vil det være input-felt
+          for navn, sted, dato og beskrivelse, men kun beskrivelse som
+          frivillig. Dato-input'en vil være av typen dato. Så vil det være en
+          sendknapp som vil sjekke at infoen som må bli oppgitt blir oppgitt, og
+          så vil en ny event bli lagt til i listen over events. Øverst til
+          venstre vil det være knapper for å sortere hendelsene. Helt til
+          venstre vil det være en knapp for å snu for rekkefølgen, og til høyre
+          vil det være knapper for å sortere etter alfabetisk rekkefølge i følge
+          navnene, og én for å sortere ut ifra dato. Det vil være en bar mellom
+          den som snur rekkefølgen og resten for å vise at de fungerer
+          forskjellig. Alfabetisk sortering vil ha et ikon som er en pil ned med
+          A ved siden av. Sortering ut ifra dato skal ha en klokke ved siden av
+          sin pil. Delene som ikke er en pil burde være på toppen av symbolet
+          for å vise at det med alfabetisk rekkefølge for eksempel vil går fra A
+          og så nedover. Hendelsene skal vises som horisontale bokser, slik at
+          man scroller vertikalt. Navn, sted og dato vil være på venstresiden,
+          og beskrivelsen vil være på høyresiden.
+        </p>
       </div>
     </div>
     <div>
@@ -182,7 +283,9 @@
         </tr>
         <tr>
           <td>template.html</td>
-          <td>Template med felles html; navbar; en del styling for style.css</td>
+          <td>
+            Template med felles html; navbar; en del styling for style.css
+          </td>
           <td>Adrian</td>
           <td>11.okt</td>
         </tr>
@@ -237,7 +340,10 @@
         </tr>
         <tr>
           <td>events.html</td>
-          <td>Side med info om events som skjer i en gitt uke, og interface til å sette opp nye events</td>
+          <td>
+            Side med info om events som skjer i en gitt uke, og interface til å
+            sette opp nye events
+          </td>
           <td>Adrian</td>
           <td>31.okt</td>
         </tr>
@@ -261,7 +367,10 @@
         </tr>
         <tr>
           <td>InterestAndEvent.js</td>
-          <td>JS for å lage intereste og event items for Event.html og Interest.html</td>
+          <td>
+            JS for å lage intereste og event items for Event.html og
+            Interest.html
+          </td>
           <td>Adrian, Artemis</td>
           <td>31.okt</td>
         </tr>
