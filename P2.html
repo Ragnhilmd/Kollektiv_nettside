@@ -47,11 +47,24 @@
       <div>
         <h2>Page layout and appearance</h2>
         <p>
-          Det viktigste og mest slående elementet på nettsiden er sidemenyen
-          vår. Gjennom denne skal en ha tilgang til alle hovedsider på
-          nettstedet. Utover dette har vi bestemt oss for et par samlede
-          prinsipper for å gi nettstedet vårt et sammenhengende følelse. VI skal
-          bruke en felles fargepalett:
+          Det viktigste og mest slående elementet på nettsiden er sidemenyen.
+          Gjennom denne har en tilgang til alle hovedsider på nettstedet, kun
+          ett klikk fra hvorenn du befinner deg.
+        </p>
+        <p>
+          Navbaren/sidemenyen bruker ikoner fra Font Awesome. Lisens:
+          <em>
+            (http://www.w3.org/2000/svg ): Font Awesome Free 6.4.2 by
+            @fontawesome - https://fontawesome.com License -
+            https://fontawesome.com/license (Commercial License) Copyright 2023
+            Fonticons, Inc.
+          </em>
+        </p>
+        <p>
+          Utover dette har vi bestemt oss for et par samlede prinsipper for å gi
+          nettstedet vårt et sammenhengende følelse. Dessuten skal det være
+          intuitivt å skjønne hver side, noe man oppnår ved å dele en felles
+          styling. Vi skal bruke en felles fargepalett:
         </p>
         <ul>
           <li>5CB5EF i header</li>
@@ -61,8 +74,8 @@
           <li>F28C69 for sidemenyen</li>
         </ul>
         <p>
-          vi skal følge denne regelen når det kommer til skriftfarge.
-          Interaktive elementer har hvit tekst, mens ikke interaktive elementer
+          Vi skal følge denne regelen når det kommer til skriftfarge:
+          interaktive elementer har hvit tekst, mens ikke interaktive elementer
           bruker svart tekst.
         </p>
         <p>Teksten skrives i tekstbokser med fyllfargen 9DA2F6.</p>
@@ -72,9 +85,10 @@
           elementene flyter over bakgrunnen, oppnår.
         </p>
         <p>
-          Vi skal å bruke fonten courier prime, men siden denne ikke er
-          fullstendig web safe tenker vi å bruke fontfamilie-funksjonen slik at
-          vi kan bruke Courier New som backup.
+          Vi skal å bruke fonten Courier Prime, men siden denne ikke er web safe
+          har vi flere andre fonter som blir tatt i bruk dersom Courier Prime
+          ikke blir støttet: listen er Courier, Verdana, Geneva, Tahoma,
+          sans-serif.
         </p>
         <p>Vi skal velge av disse 4 skriftstørrelsene:</p>
         <ul>
@@ -87,6 +101,14 @@
           Grunnen for dette er at vi ønsker å ha muligheten til å bruke
           forskjellige størrelser for forskjellige formål, men også å sørge for
           at det blir noe universalt mellom sidene.
+        </p>
+        <p>
+          Alle sider bortsett fra hovedsiden og housework, skal dessuten ha en
+          footer. Denne footeren består kun av en knapp som gjør at man scroller
+          til toppen av siden. Sidene som bruker footeren, får da større
+          mulighet til å ha flere innlegg uten at det går utover
+          brukervennligheten. Hovedsiden og housework skal passe i hver
+          viewport, og trenger derfor ikke denne funksjonaliteten.
         </p>
         <img src="img/TEMPLATE.png" alt="Template av nettsiden" />
       </div>
@@ -112,14 +134,13 @@
           <p>
             Her skal det være en oversikt over husarbeid den inneværende
             måneden. En tabell av ukedag, person, og arbeid. Det skal være mulig
-            å krysse av om man har fullført sine plikter, ved å
-            <strong>farge av</strong> i riktig celle i tabellen, som har blank
-            bakgrunn utenom.
+            å krysse av om man har fullført sine plikter, ved å farge av i
+            riktig celle i tabellen, som har blank bakgrunn utenom.
           </p>
           <p>
             Målet er at det skal være lett å få oversikt over husarbeidet slik
             at leiligheten holdes ren og ryddig. Hver person er dedikert én
-            fargei hver sin rad, for å gjøre tabellen oversiktlig. Da er det
+            farge i hver sin rad, for å gjøre tabellen oversiktlig. Da er det
             viktig å ha kontroll på hva en selv skal gjøre for å kunne
             prioritere og skape tid til det, samt hva andre skal gjøre for å
             vite at resten blir gjort og av riktig person.
@@ -133,6 +154,29 @@
         </div>
         <div>
           <h3>Interesser</h3>
+          <p>
+            Denne siden viser en feed av forslag til aktiviteter de forskjellige
+            i bofellesskapet ønsker å utføre. Disse forslagene skal ha en
+            tilhørende knapp hvor du kan skrive deg på en liste over personer
+            som ønsker å være med på denne aktiviteten. Det skal også vise hvem
+            som har skrevet seg på aktiviteten. Oppe i høyre hjørne er det en
+            knapp for å lage ny aktivitet som skal legges til feeden. Det nye
+            elementet skal legges til på toppen av feeden.
+          </p>
+          <p>
+            Formålet med denne siden er å gi en enkel og oversiktlig måte for de
+            i bofellesskapet til å se over hvem som kunne være interessert i å
+            være med på spesifikke hobbier. Dette er en lavterskel funksjon hvor
+            det ikke er nødvendig å spesifisere når en eventuelt skulle gjøre
+            det og det er på ingen måte bugnende om en melder seg på. Når du har
+            skrevet deg på en spesifikk hobby eller aktivitet kan alle se hvem
+            som er mest interesserte, dette gjør det enkelt å vite hvem som skal
+            kontaktes når ting skal planlegges eller noe skjer.
+          </p>
+          <img src="img/Interesser.png" alt="Interessesiden" />
+        </div>
+        <div>
+          <h3>Timer</h3>
           <p>
             Du kommer til klokke siden direkte fra sidemenyen. Den viser diverse
             klokker som går fra tiden disse sist ble satt til null disse timene
@@ -151,31 +195,7 @@
             i bofellesskapet har en tendens til å ta siste skvetten av
             appelsinjuice for så å sette kartongen tilbake, så kan en ha en time
             på dette. På denne måten kan klokke siden operere i parallell med
-            the wall of shame.
-          </p>
-          <img src="img/Interesser.png" alt="Interessesiden" />
-        </div>
-        <div>
-          <h3>Timer</h3>
-          <p>
-            Du kommer direkte til klokke siden fra sidemenyen. Denne siden viser
-            en feed av forslag til aktiviteter de forskjellige i bofellesskapet
-            ønsker å utføre. Disse forslagene skal ha en tilhørende knapp hvor
-            du kan skrive deg på en liste over personer som ønsker å være med på
-            denne aktiviteten. Det skal også vise hvem som har skrevet seg på
-            aktiviteten. Oppe i høyre hjørne er det en knapp for å lage ny
-            aktivitet som skal legges til feeden. Det nye elementet skal legges
-            til på toppen av feeden.
-          </p>
-          <p>
-            Formålet med denne siden er å gi en enkel og oversiktlig måte for de
-            i bofellesskapet til å se over hvem som kunne være interessert i å
-            være med på spesifikke hobbier. dette er en lavterskel funksjon hvor
-            det ikke er nødvendig å spesifisere når en eventuelt skulle gjøre
-            det og det er på ingen måte bugnende om en melder seg på. Når du har
-            skrevet deg på en spesifikk hobby eller aktivitet kan alle se hvem
-            som er mest interesserte, dette gjør det enkelt å vite hvem som skal
-            kontaktes når ting skal planlegges eller noe skjer.
+            wall of shame.
           </p>
           <img src="img/klokker.png" alt="Timersiden" />
         </div>
@@ -207,28 +227,39 @@
         <div>
           <h3>Events</h3>
           <p>
-            På denne siden skal man kunne se events som er satt opp og også
+            På denne siden skal man kunne se events som er satt opp, og også
             sette opp nye events. En event skal ha et navn, et sted, en dato, og
             kan ha en beskrivelse. Øverst til venstre vil det være en knapp som
-            vil åpne opp en interface for å fylle inn informasjonen til en ny
-            event. Denne knappen vil være et plusstegn. På pop-up'en vil det
-            være input-felt for navn, sted, dato og beskrivelse, men kun
-            beskrivelse som frivillig. Dato-input'en vil være av typen dato. Så
-            vil det være en sendknapp som vil sjekke at infoen som må bli
-            oppgitt blir oppgitt, og så vil en ny event bli lagt til i listen
-            over events. Øverst til venstre vil det være knapper for å sortere
-            hendelsene. Helt til venstre vil det være en knapp for å snu for
-            rekkefølgen, og til høyre vil det være knapper for å sortere etter
-            alfabetisk rekkefølge i følge navnene, og én for å sortere ut ifra
-            dato. Det vil være en bar mellom den som snur rekkefølgen og resten
-            for å vise at de fungerer forskjellig. Alfabetisk sortering vil ha
-            et ikon som er en pil ned med A ved siden av. Sortering ut ifra dato
-            skal ha en klokke ved siden av sin pil. Delene som ikke er en pil
-            burde være på toppen av symbolet for å vise at det med alfabetisk
-            rekkefølge for eksempel vil går fra A og så nedover. Hendelsene skal
-            vises som horisontale bokser, slik at man scroller vertikalt. Navn,
-            sted og dato vil være på venstresiden, og beskrivelsen vil være på
+            åpner et interface for å fylle inn informasjonen til en ny event.
+            Denne knappen vil være et plusstegn. På pop-up'en vil det være
+            input-felt for navn, sted, dato og beskrivelse, men kun beskrivelse
+            som frivillig. Dato-input'en vil være av typen dato. Så vil det være
+            en sendknapp som vil sjekke at infoen som må bli oppgitt blir
+            oppgitt, og så vil en ny event bli lagt til i listen over events.
+          </p>
+          <p>
+            Øverst til venstre vil det være knapper for å sortere hendelsene.
+            Helt til venstre vil det være en knapp for å snu for rekkefølgen, og
+            til høyre vil det være knapper for å sortere etter alfabetisk
+            rekkefølge i følge navnene, og én for å sortere ut ifra dato. Det
+            vil være en bar mellom den som snur rekkefølgen og resten for å vise
+            at de fungerer forskjellig. Alfabetisk sortering vil ha et ikon som
+            er en pil ned med A ved siden av. Sortering ut ifra dato skal ha en
+            klokke ved siden av sin pil. Delene som ikke er en pil burde være på
+            toppen av symbolet for å vise at det med alfabetisk rekkefølge for
+            eksempel vil går fra A og så nedover. Hendelsene skal vises som
+            horisontale bokser, slik at man scroller vertikalt. Navn, sted og
+            dato vil være på venstresiden, og beskrivelsen vil være på
             høyresiden.
+          </p>
+          <p>
+            Siden er designet for å gjøre det enkelt å se events og sette opp
+            nye. Det skal være innbydende å bli med på ting - beboerne skal føle
+            seg inkludert. Denne siden bidrar til dette og til et godt
+            fellesskap ved å senke terskelen på å gjøre ting sammen. Det er
+            mulig å se hva som skjer, men man er ikke nødt til å si ja eller
+            nei. Man kan selv innvitere dersom man vil ha selskap, eller unngå
+            dersom man helst vil være alene.
           </p>
           <img src="img/Events.png" alt="Events-siden" />
         </div>
@@ -241,8 +272,9 @@
             <p>houseworkscript.js</p>
             <p>
               Skal arbeides på av Pernille. Denne skal presentere husarbeidet
-              som skal gjøres i et rutenett og gjøre det mulig å huke av for hva
-              som er gjort, ved å farge feltet i tabellen som er gjennomført.
+              som skal gjøres i en tabell/et rutenett, og gjøre det mulig å huke
+              av for hva som er gjort, ved å farge feltet i tabellen som er
+              gjennomført.
             </p>
           </li>
           <li>
