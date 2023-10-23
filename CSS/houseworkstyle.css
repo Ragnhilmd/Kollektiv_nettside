@@ -39,22 +39,45 @@ tr .person {
   border-right: thin solid;
 }
 
-tr:nth-child(2) .work {
-  background-color: #ffcde8;
-}
-tr:nth-child(3) .work {
-  background-color: #f7d9c4;
-}
-tr:nth-child(4) .work {
-  background-color: #c6def1;
-}
-tr:nth-child(5) .work {
-  background-color: #c9e4de;
-}
-tr:nth-child(6) .work {
-  background-color: #faedcb;
-}
-
 table .work {
   padding: 10px;
+}
+
+.Artemis {
+  background-color: #fde4f1;
+}
+
+.Artemis.visible {
+  background-color: #ffcde8;
+}
+
+.Vebjørn {
+  background-color: #f9cbab;
+}
+
+.Vebjørn.visible {
+  background-color: #f7e4d7;
+}
+
+.Ragnhild {
+  background-color: #8bcafd;
+}
+
+.Ragnhild.visible {
+  background-color: #dff1ff;
+}
+
+.Adrian {
+  background-color: #92f7e2;
+}
+
+.Adrian.visible {
+  background-color: #c9e4de;
+}
+
+.Pernille {
+  background-color: #fff8e6;
+}
+.Pernille.visible {
+  background-color: #fde8b2;
 }
