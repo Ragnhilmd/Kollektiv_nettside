@@ -4,17 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <script src="jsdisplayinput.js"></script>
   </head>
   <body>
-    <form id="form" action="javascript:;" onsubmit="displayUserInput(this)">
+    <form id="form" action="javascript:;" onsubmit="main(this)">
+      <label for="fname">Navn: </label>
+      <input type="text" id="fname" required />
       <label for="message">Skriv inn din melding: </label>
       <input type="text" id="message" required />
-      <label for="name">Navn: </label>
-      <input type="text" id="name" required />
       <button type="submit">Submit</button>
     </form>
-    <div id="display-message"></div>
-    <div id="display-name"></div>
+    <div id="post-boxes"></div>
+    <script src="jsdisplayinput.js"></script>
   </body>
 </html>
