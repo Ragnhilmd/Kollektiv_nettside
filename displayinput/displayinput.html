@@ -7,17 +7,12 @@
     <script src="jsdisplayinput.js"></script>
   </head>
   <body>
-    <form>
+    <form id="form" action="javascript:;" onsubmit="displayUserInput(this)">
       <label for="message">Skriv inn din melding: </label>
-      <input type="text" id="message" />
+      <input type="text" id="message" required />
       <label for="name">Navn: </label>
-      <input type="text" id="name" />
-      <button
-        onclick="displayUserInput(event)"
-        onkeypress="displayUserInput(event)"
-      >
-        Submit
-      </button>
+      <input type="text" id="name" required />
+      <button type="submit">Submit</button>
     </form>
     <div id="display-message"></div>
     <div id="display-name"></div>
