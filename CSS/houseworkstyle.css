@@ -1,25 +1,4 @@
-body {
-  font-family: Verdana, Tahoma, sans-serif;
-  box-sizing: border-box;
-  text-align: center;
-}
-
-header {
-  padding: 2vh;
-  text-transform: uppercase;
-}
-
-h1 {
-  font-weight: 500;
-  font-size: 2.5rem;
-  margin: 0 auto;
-}
-
-h2 {
-  font-weight: 300;
-  font-size: 1rem;
-  margin-top: 3vh;
-}
+@import "style.css";
 
 table {
   padding: 5vh 2vw;
@@ -44,40 +23,41 @@ table .work {
 }
 
 .Artemis {
-  background-color: #fde4f1;
+  background-color: #ffb8d0;
 }
 
 .Artemis.visible {
-  background-color: #ffcde8;
+  background-color: var(--primary-color-accent);
 }
 
 .Vebjørn {
-  background-color: #f9cbab;
-}
-
-.Vebjørn.visible {
   background-color: #f7e4d7;
 }
 
+.Vebjørn.visible {
+  background-color: var(--primary-color);
+}
+
 .Ragnhild {
-  background-color: #8bcafd;
+  background-color: #babdf7;
 }
 
 .Ragnhild.visible {
-  background-color: #dff1ff;
+  background-color: var(--secondary-color);
 }
 
 .Adrian {
-  background-color: #92f7e2;
+  background-color: #c4f3da;
 }
 
 .Adrian.visible {
-  background-color: #c9e4de;
+  background-color: #77f4b2;
 }
 
 .Pernille {
-  background-color: #fff8e6;
+  background-color: #addeff;
 }
+
 .Pernille.visible {
-  background-color: #fde8b2;
+  background-color: var(--secondary-color-accent);
 }
