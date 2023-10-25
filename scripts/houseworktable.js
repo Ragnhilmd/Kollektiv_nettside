@@ -28,27 +28,19 @@ function houseworktable() {
   attachEventListeners(persons);
 }
 
-let weekdays = [
-  "Mandag",
-  "Tirsdag",
-  "Onsdag",
-  "Torsdag",
-  "Fredag",
-  "Lørdag",
-  "Søndag",
-];
+let weekdays = ["Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag"]; //kan legge til lørdag og søndag
 
 let persons = ["Artemis", "Vebjørn", "Ragnhild", "Adrian", "Pernille"];
 
 let worktypes = [
   "Støvsuge",
-  "Vaske gulvet",
   "Vaske badet",
-  "Vanne planter",
   "Resirkulering",
   "Vaske kjøkkenet",
   "Kjøpe husholdningsprodukter",
 ];
+
+//Kan legge til "vaske gulvet" og "vanne planter"
 
 houseworktable();
 
