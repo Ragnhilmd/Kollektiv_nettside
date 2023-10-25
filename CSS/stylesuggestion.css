@@ -12,6 +12,8 @@
   --content-side-padding: 4%;
 
   --font-family: "Courier Prime", Verdana, Geneva, Tahoma, sans-serif; /* la til flere mulige fonter */
+
+  --border-radius: 0.7rem; /*justert fra figma */
 }
 
 * {
@@ -136,10 +138,14 @@ main {
 } */
 
 footer button {
-  display: block;
-  max-width: 20rem;
-  max-height: 4.5rem;
-  position: flex;
-  justify-content: center;
   background-color: var(--primary-color-accent);
+  border: none;
+  border-radius: var(--border-radius);
+  display: block;
+  width: 8rem;
+  height: 3rem;
+  position: absolute;
+  bottom: 0; /* må vel endres ift scrolling på siden og padding+margin */
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
