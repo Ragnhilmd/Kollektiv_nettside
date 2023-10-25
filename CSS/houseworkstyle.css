@@ -10,12 +10,12 @@ table {
 
 th {
   text-transform: uppercase;
-  border-bottom: thin solid;
+  border-bottom: solid;
 }
 
 tr .person {
   text-transform: uppercase;
-  border-right: thin solid;
+  border-right: solid;
 }
 
 table .work {
@@ -47,11 +47,11 @@ table .work {
 }
 
 .Adrian {
-  background-color: #c4f3da;
+  background-color: #bfffdd;
 }
 
 .Adrian.visible {
-  background-color: #77f4b2;
+  background-color: #8effc3;
 }
 
 .Pernille {
