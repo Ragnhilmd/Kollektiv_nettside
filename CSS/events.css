@@ -71,9 +71,32 @@ button svg {
 
 #content {
     width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    list-style-type: none;
+}
+
+#content li {
+    width: 100%;
     padding: 3rem;
     border-radius: 1rem;
 
     background-color: var(--secondary-color);
-    list-style-type: none;
+}
+
+#creation-popup {
+    width: 100%;
+    height: 100%;
+
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+    background-color: #11111166;
 }
