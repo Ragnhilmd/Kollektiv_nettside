@@ -161,10 +161,7 @@ footer button {
   flex-direction: column;
   gap: var(--navbar-item-gap);
 
-  /* background-color: #888effdc; */
   background-color: var(--primary-color);
-
-  overflow-y: auto;
 }
 
 #navbar > a {
@@ -179,8 +176,8 @@ footer button {
   flex-direction: column;
   justify-content: space-around;
 
-  color: rgb(255, 255, 255);
-  fill: rgb(255, 255, 255);
+  color: white;
+  fill: white;
   text-decoration: none;
   font-weight: 700;
   text-align: center;
@@ -190,6 +187,7 @@ footer button {
 
 #navbar > a:hover,
 #navbar > a:focus-visible {
+  background-color: var(--tertiary-color);
   filter: brightness(90%);
 }
 

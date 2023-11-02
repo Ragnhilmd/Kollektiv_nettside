@@ -8,6 +8,7 @@ document.querySelector("#navbar-element").innerHTML = `
           xmlns="http://www.w3.org/2000/svg"
           height="3em"
           viewBox="0 0 192 512"
+          class="icons" 
         >
           <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
           <path
@@ -21,6 +22,7 @@ document.querySelector("#navbar-element").innerHTML = `
           xmlns="http://www.w3.org/2000/svg"
           height="3em"
           viewBox="0 0 448 512"
+          class="icons" 
         >
           <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
           <path
@@ -37,6 +39,7 @@ document.querySelector("#navbar-element").innerHTML = `
           xmlns="http://www.w3.org/2000/svg"
           height="3em"
           viewBox="0 0 512 512"
+          class="icons" 
         >
           <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
           <path
@@ -50,6 +53,7 @@ document.querySelector("#navbar-element").innerHTML = `
           xmlns="http://www.w3.org/2000/svg"
           height="3em"
           viewBox="0 0 122.879 117.188"
+          class="icons" 
         >
           <g>
             <path
@@ -64,6 +68,7 @@ document.querySelector("#navbar-element").innerHTML = `
           xmlns="http://www.w3.org/2000/svg"
           height="3em"
           viewBox="0 0 576 512"
+          class="icons" 
         >
           <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
           <path
