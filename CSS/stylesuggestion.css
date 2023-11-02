@@ -187,7 +187,8 @@ footer button {
 
 #navbar > a:hover,
 #navbar > a:focus-visible {
-  background-color: var(--tertiary-color);
+  /* background-color: var(--tertiary-color); */
+  background-color: inherit;
   filter: brightness(90%);
 }
 
