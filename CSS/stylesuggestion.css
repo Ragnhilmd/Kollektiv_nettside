@@ -206,8 +206,8 @@ footer button {
   }
 }
 
-#navbar > a:hover > svg,
-#navbar > a:focus-visible > svg {
+#navbar > a:hover > .icons,
+#navbar > a:focus-visible > .icons {
   animation: icon-sway 0.5s infinite ease-in-out;
 }
 
