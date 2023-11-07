@@ -1,0 +1,190 @@
+:root {
+  --primary-color: #5cb5ef;
+  --secondary-color: #9da2f6;
+  --tertiary-color: #fd79a3;
+  --background-color: #cbeaff;
+
+  --navbar-width: 9vw;
+  --navbar-item-gap: 1rem; /* endret for å gjøre mer responsive, er det samme */
+  --navbar-item-margin: 10%;
+  --navbar-item-tilt: 3deg;
+  /* --footer-height: 12em; hvis vi endret footeren til en knapp */
+  --content-side-padding: 4rem;
+
+  --font-family: "Quicksand", sans-serif;
+
+  --border-radius: 0.7rem; /*justert fra figma */
+}
+
+* {
+  box-sizing: border-box;
+  font-family: var(--font-family);
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  height: auto;
+  position: relative;
+  margin: 0;
+  margin-left: var(--navbar-width);
+  padding-bottom: 5em; /*byttet footer*/
+  background-color: var(--background-color);
+}
+
+header {
+  position: sticky; /*p2work*/
+  width: 100%;
+  height: 4.5rem; /*figma*/
+  background-color: var(--primary-color); /*p2work*/
+  top: 0px; /*p2work*/
+  padding-left: var(--content-side-padding);
+  margin-top: 0;
+}
+
+h1 {
+  text-align: left;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 600; /*figma*/
+  width: fit-content;
+  margin: 0;
+  padding: 0.6rem; /* HJELP. vil ha den vertikalt sentrert på en bedre måte */
+}
+
+main {
+  padding: 4rem var(--content-side-padding);
+}
+
+h2 {
+  /*figma */
+  font-size: 2.3rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0;
+}
+
+h3 {
+  /*figma */
+  font-size: 1.9rem;
+  font-weight: 700;
+  padding: 0;
+  margin: 0;
+}
+
+/* Footer tatt bort hvis knapp istedenfor */
+/* footer {
+  width: 100%;
+  /* height: var(--footer-height); */
+/* padding: 2% var(--content-side-padding);
+
+  position: absolute;
+  bottom: 0;
+  right: 0;
+
+  background-color: var(--secondary-color);
+} */
+
+.content-box {
+  /*figma, responsive*/
+  background-color: var(--secondary-color);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  margin-top: 3em;
+  margin-bottom: 1em;
+  /* margin-top: 20px; */
+  box-shadow: 0px 0px 10px 2px #2b2f7b66;
+}
+
+#navbar {
+  width: var(--navbar-width);
+  height: 100%;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--navbar-item-gap);
+
+  background-color: var(--primary-color);
+}
+
+#navbar > a {
+  width: calc(100% - 2 * var(--navbar-item-margin));
+  margin: var(--navbar-item-margin);
+  border-radius: 10%;
+  aspect-ratio: 1;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+  color: white;
+  fill: white;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+
+  transition: background-color 0.1s ease-in, filter 0.1s ease-in;
+}
+
+#navbar > a > svg {
+  height: 2em;
+}
+
+#navbar > a:hover,
+#navbar > a:focus-visible {
+  background-color: var(--tertiary-color);
+  filter: brightness(90%);
+}
+
+#navbar > a:hover > svg,
+#navbar > a:focus-visible > svg {
+  animation: icon-sway 0.5s infinite ease-in-out;
+}
+
+#navbar > a:not(:nth-child(1))::before {
+  width: 100%;
+  border: #33333355 1px solid;
+  border-radius: 2px;
+
+  position: absolute;
+  bottom: calc(
+    100% + var(--navbar-item-gap) + var(--navbar-item-margin) / 2 + 1px
+  );
+
+  content: "";
+  pointer-events: none;
+}
+
+@keyframes icon-sway {
+  /* NOTE: Kan være verre for performance */
+  0% {
+    transform: rotate(var(--navbar-item-tilt));
+  }
+  50% {
+    transform: rotate(calc(0deg - var(--navbar-item-tilt)));
+  }
+  100% {
+    transform: rotate(var(--navbar-item-tilt));
+  }
+}
+
+#scroll-to-top {
+  background-color: var(--tertiary-color);
+  border: none;
+  border-radius: var(--border-radius);
+  width: 8rem;
+  height: 3rem;
+  position: absolute;
+  right: var(--content-side-padding);
+  bottom: 2rem;
+}

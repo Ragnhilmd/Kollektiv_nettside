@@ -1,0 +1,9 @@
+@import "stylesuggestion.css";
+
+img {
+  display: block;
+  width: 60rem;
+  margin-top: 10rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0px 0px 6px 2px #2b2f7b;
+}
