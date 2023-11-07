@@ -63,7 +63,6 @@ h2 {
   /*figma */
   font-size: 2.3rem;
   font-weight: 600;
-  padding: 0;
   margin: 0;
 }
 
@@ -186,69 +185,4 @@ h3 {
   position: absolute;
   right: var(--content-side-padding);
   bottom: 2rem;
-}
-
-/*Housework*/
-
-table {
-  padding: 5vh 2vw;
-  max-width: 50vw;
-  /* margin: 0 auto; */
-  margin: inherit;
-  font-size: 0.8rem;
-  border-collapse: collapse;
-  text-align: center;
-}
-
-th {
-  text-transform: uppercase;
-}
-
-tr .person {
-  text-transform: uppercase;
-  font-weight: 700;
-}
-
-table .work {
-  padding: 10px;
-}
-
-.Artemis {
-  background-color: #ffb8d0;
-}
-
-.Artemis.visible {
-  background-color: var(--primary-color-accent);
-}
-
-.Vebjørn {
-  background-color: #f7e4d7;
-}
-
-.Vebjørn.visible {
-  background-color: var(--primary-color);
-}
-
-.Ragnhild {
-  background-color: #babdf7;
-}
-
-.Ragnhild.visible {
-  background-color: var(--secondary-color);
-}
-
-.Adrian {
-  background-color: #bfffdd;
-}
-
-.Adrian.visible {
-  background-color: #8effc3;
-}
-
-.Pernille {
-  background-color: #addeff;
-}
-
-.Pernille.visible {
-  background-color: var(--secondary-color-accent);
 }
