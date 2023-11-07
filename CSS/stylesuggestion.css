@@ -222,3 +222,7 @@ footer button {
   content: "";
   pointer-events: none;
 }
+
+.icons {
+  height: 2em;
+}
