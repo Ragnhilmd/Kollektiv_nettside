@@ -53,6 +53,7 @@ h1 {
   width: fit-content;
   margin: 0;
   padding: 0.6rem; /* HJELP. vil ha den vertikalt sentrert på en bedre måte */
+  cursor: pointer;
 }
 
 main {
@@ -203,6 +204,7 @@ tr .person {
 
 table .work {
   padding: 2vh 1.2vw;
+  cursor: pointer;
 }
 
 tr:nth-child(2) > td:last-child {
