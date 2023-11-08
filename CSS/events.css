@@ -14,13 +14,13 @@ button {
 }
 
 button:hover {
-    filter: brightness(95%);
+    filter: brightness(90%);
 }
 
 button:active,
 button:focus-visible
 {
-    filter: brightness(90%);
+    filter: brightness(80%);
 }
 
 button svg {
@@ -84,7 +84,38 @@ button svg {
     padding: 3rem;
     border-radius: 1rem;
 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+
     background-color: var(--secondary-color);
+}
+
+#content li > * {
+    margin: 0;
+
+    display: inline-block;
+    grid-column: 1;
+}
+
+#content li > h2 {
+    grid-row: 1;
+
+    text-transform: none;
+}
+
+#content li > [data-type="place"] {
+    grid-row: 2;
+}
+
+#content li > [data-type="date"] {
+    grid-row: 3;
+}
+
+
+#content li > [data-type="desc"] {
+    grid-column: 2;
+    grid-row: 1 / span 3;
 }
 
 #creation-popup {
