@@ -278,6 +278,11 @@ tr:last-child > td:last-child {
   box-shadow: 0px 0px 6px 2px #2b2f7b;
 } */
 
+#indexcontainer {
+  margin-top: 5vh;
+  margin-bottom: 5vh;
+}
+
 #indeximg {
   margin: 0 auto;
   display: block;
@@ -295,4 +300,8 @@ tr:last-child > td:last-child {
   font-size: 1.5rem;
   font-weight: 400;
   font-style: italic;
+}
+
+#innholdsfortegnelse {
+  text-align: center;
 }
