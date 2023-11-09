@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="nb-NO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/stylesuggestion.css" />
+    <style>
+      main {
+        position: absolute;
+        height: 100%;
+        width: 100%;
+      }
+      img {
+        height: 100px;
+        width: 100px;
+        border-radius: 15px;
+        padding: 5px;
+      }
+      .announcement {
+        width: 100%;
+        height: 200;
+        flex-shrink: 0;
+        left: 256px;
+        border-radius: 10px;
+        background: #9da2f6;
+        box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.25);
+      }
+      #writerContainer {
+        background-color: magenta;
+        width: 100%;
+        position: relative;
+      }
+      #postContainer {
+        /*background-color: red;*/
+        width: 100%;
+        position: relative;
+      }
+    </style>
+  </head>
+  <body onload="initialize()">
+    <div id="navbar-element"></div>
+    <h1
+      style="
+        position: relative;
+        left: 30px;
+        bottom: 55px;
+        color: whitesmoke;
+        font-size: 35px;
+        font-weight: 400;
+        word-wrap: break-word;
+      "
+    >
+      WALL OF SHAME
+    </h1>
+    <main>
+      <button id="timeSortButton" onclick="postDisplayer('time')">
+        <i class="fa-solid fa-down-long" title="Nyeste innlegg først"
+          ><i class="fa-solid fa-clock"></i
+        ></i>
+      </button>
+      <button
+        id="reverseSortButton"
+        onclick="postDisplayer('reverse')"
+        title="Eldste innlegg først"
+      >
+        <i class="fa-solid fa-up-long"></i><i class="fa-solid fa-clock"></i>
+      </button>
+      <button
+        id="testbutton"
+        onclick="newPostWriter()"
+        title="Lag nytt innlegg"
+      >
+        <i class="fa-solid fa-plus fa-lg"></i>
+      </button>
+      <div>
+        <div id="writerContainer"></div>
+        <div id="postContainer"></div>
+      </div>
+    </main>
+    <script src="scripts/wallOfShame.js"></script>
+    <script src="scripts/navbar.js"></script>
+    <script
+      src="https://kit.fontawesome.com/aacd657cb6.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
