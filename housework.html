@@ -4,16 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Husarbeid</title>
-    <link rel="stylesheet" href="css/houseworkstyle.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/stylesuggestion.css" />
+    <script src="scripts/header.js"></script>
   </head>
   <body>
-    <header>
-      <h1>Husarbeid</h1>
+    <header></header>
+    <nav id="navbar"></nav>
+    <main>
       <h2>Uke 41</h2>
-    </header>
-    <div style="overflow-x: auto">
-      <table id="houseworktable"></table>
-    </div>
+      <p>Kryss av det du har gjort!</p>
+      <table style="overflow-x: auto" id="houseworktable"></table>
+    </main>
   </body>
   <script src="scripts/houseworktable.js"></script>
+  <script src="scripts/navbar.js"></script>
 </html>
