@@ -31,7 +31,7 @@ body {
   position: relative;
   margin: 0;
   margin-left: var(--navbar-width);
-  padding-bottom: 5em; /*byttet footer*/
+  padding-bottom: 1vh; /*byttet footer*/
   background-color: var(--background-color);
 }
 
