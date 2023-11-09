@@ -57,7 +57,7 @@ h1 {
 }
 
 main {
-  padding: 4rem var(--content-side-padding);
+  padding: 2rem var(--content-side-padding);
 }
 
 h2 {
@@ -274,4 +274,9 @@ tr:last-child > td:last-child {
   margin: 0 auto;
   display: block;
   max-width: 70%;
+}
+
+#names {
+  text-align: center;
+  font-size: 2rem;
 }
