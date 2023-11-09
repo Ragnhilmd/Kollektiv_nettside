@@ -5,28 +5,43 @@ let postUser = "";
 let postTitle = "";
 let postContent = "";
 
-function onClickController() {
-  // gets called when "new post button" is clicked
-  // calls newPost() to display writing area for new post
+function initialize() {
+  console.log("blabla");
+  createPost(
+    false,
+    "Ragnhild",
+    "Feststøy",
+    "Kan de som har fest nå være så snill å dempe seg? Har ei insperaøving tidlig i morgen og trenger å sove."
+  );
+  createPost(
+    false, 
+    "Vebjørn", 
+    "Vasking", 
+    "Hvem sin tur er det til å vaske badet denne uka? Begynner å se ganske ekkelt ut der....");
+  createPost(
+    false, 
+    "Adrian", 
+    "Oppvask", 
+    "Kan den som har latt skitne kopper ligge i vasken vaske opp eter seg og sette dem unna?");
 }
 
 function newPostWriter() {
   let writerContainer = document.getElementById("writerContainer");
   let form = document.createElement("form");
-  form.setAttribute("action", "javascript:createPost()");
+  form.setAttribute("action", "javascript:createPost('true', '1', '2', '3')");
+  form.setAttribute("id", "form");
 
   let div = document.createElement("div");
   div.setAttribute("class", "announcement");
   div.setAttribute("id", "postWriter");
-  
+
   let user = document.createElement("select");
-  user.setAttribute("id", "dropdown");
+  user.setAttribute("id", "userDropdown");
   user.setAttribute("name", "userField");
 
   let label = document.createElement("label");
-  label.setAttribute("for", "dropdown");
+  label.setAttribute("for", "userDropdown");
   label.innerHTML = "Velg Bruker";
-  user.setAttribute("id", "userDropdown");
 
   for (let i = 0; i < usernames.length; i++) {
     let option = document.createElement("option");
@@ -46,9 +61,9 @@ function newPostWriter() {
   text.setAttribute("name", "textField");
 
   let postButton = document.createElement("input");
-  postButton.innerHTML = "publiser";
+  postButton.innerHTML = "Publiser";
   postButton.setAttribute("type", "submit");
-  postButton.setAttribute("value", "submit");
+  //postButton.setAttribute("value", "submit");
   postButton.setAttribute("id", "postButton");
 
   div.appendChild(user);
@@ -63,6 +78,7 @@ function newPostWriter() {
   div.appendChild(form);
   div.appendChild(label);
   writerContainer.appendChild(div);
+
   // moves existing posts down
   // displays writing area for new post
   // validates all fields
@@ -71,19 +87,33 @@ function newPostWriter() {
   // textarea for post content
 }
 
-function createPost() {
-  var button = document.getElementById("postButton");
-  let formUser = button.form.userField.value;
-  let formTitle = button.form.titleField.value;
-  let formText = button.form.textField.value;
+function createPost(setting, value1, value2, value3) {
+  let formUser;
+  let formTitle;
+  let formText;
+
+  if (setting) {
+    var button = document.getElementById("postButton");
+    formUser = button.form.userField.value;
+    formTitle = button.form.titleField.value;
+    formText = button.form.textField.value;
+
+    document.getElementById("postWriter").remove();
+  } else {
+    formUser = value1;
+    formTitle = value2;
+    formText = value3;
+  }
 
   let div = document.createElement("div");
-  document.getElementById("postWriter").remove();
 
   let img = document.createElement("img");
   img.setAttribute("src", "img/users/" + formUser + ".png");
   img.setAttribute("alt", "profilbilde");
   console.log("img/" + formUser + ".png");
+
+  let nameDisplay = document.createElement("h4");
+  nameDisplay.innerHTML = formUser;
 
   let title = document.createElement("h2");
   title.innerHTML = formTitle;
@@ -96,6 +126,7 @@ function createPost() {
 
   div.setAttribute("class", "announcement");
   div.appendChild(img);
+  div.appendChild(nameDisplay);
   div.appendChild(title);
   div.appendChild(timeStamp);
   div.appendChild(textBody);
