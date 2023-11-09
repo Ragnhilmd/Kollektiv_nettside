@@ -4,9 +4,10 @@
   --tertiary-color: #fd79a3;
   --background-color: #cbeaff;
 
-  --navbar-width: 9vw;
+  --navbar-width: 7.2rem; /*bredden alltid dette, responsive */
   --navbar-item-gap: 1rem; /* endret for å gjøre mer responsive, er det samme */
-  --navbar-item-margin: 10%;
+  --navbar-item-side-margin: 1vw;
+  --navbar-item-topbottom-margin: 1vh;
   --navbar-item-tilt: 3deg;
   /* --footer-height: 12em; hvis vi endret footeren til en knapp */
   --content-side-padding: 4rem;
@@ -26,22 +27,21 @@ html {
 }
 
 body {
-  min-height: 100%;
-  height: auto;
-  position: relative;
+  /* min-height: 100%; */
+  /* height: auto; */
+  /* position: relative; */
   margin: 0;
   margin-left: var(--navbar-width);
-  padding-bottom: 1vh; /*byttet footer*/
+  padding-bottom: 1vh;
   background-color: var(--background-color);
 }
 
 header {
   position: sticky; /*p2work*/
   width: 100%;
-  height: 4.5rem; /*figma*/
+  height: 4.5rem; /* figma */
   background-color: var(--primary-color); /*p2work*/
-  top: 0px; /*p2work*/
-  padding-left: var(--content-side-padding);
+  top: 0; /*p2work*/
   margin-top: 0;
 }
 
@@ -53,11 +53,13 @@ h1 {
   width: fit-content;
   margin: 0;
   padding: 0.6rem; /* HJELP. vil ha den vertikalt sentrert på en bedre måte */
+  padding-left: var(--content-side-padding);
   cursor: pointer;
 }
 
 main {
   padding: 2rem var(--content-side-padding);
+  position: relative;
 }
 
 h2 {
@@ -101,7 +103,7 @@ h3 {
 
 #navbar {
   width: var(--navbar-width);
-  height: 100%;
+  height: 100vh; /*vh istedenfor % for responsive */
 
   position: fixed;
   top: 0;
@@ -115,8 +117,8 @@ h3 {
 }
 
 #navbar > a {
-  width: calc(100% - 2 * var(--navbar-item-margin));
-  margin: var(--navbar-item-margin);
+  width: calc(100% - 2 * var(--navbar-item-side-margin));
+  margin: var(--navbar-item-topbottom-margin) var(--navbar-item-side-margin);
   border-radius: 10%;
   aspect-ratio: 1;
 
@@ -157,7 +159,7 @@ h3 {
 
   position: absolute;
   bottom: calc(
-    100% + var(--navbar-item-gap) + var(--navbar-item-margin) / 2 + 1px
+    100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin) / 2 + 1px
   );
 
   content: "";
