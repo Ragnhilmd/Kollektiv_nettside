@@ -11,7 +11,7 @@ function makeEvent(title, place, startTime, endTime, date, description) {
     eventLi.appendChild(placeElement)
 
     let dateAndTime = document.createElement("p")
-    dateAndTime.textContent = startTime + "-" + endTime + " | " + date
+    dateAndTime.textContent = startTime.value + "-" + endTime.value + " | " + date.value
     dateAndTime.dataset.type = "time"
     eventLi.appendChild(dateAndTime)
 
@@ -20,8 +20,12 @@ function makeEvent(title, place, startTime, endTime, date, description) {
     descriptionElement.dataset.type = "desc"
     eventLi.appendChild(descriptionElement)
 
-    //TODO: put in sorted lists
-    listUl.appendChild(eventLi)
+    addDeleteButton(eventLi, "Fjern event?")
+
+    addToSortedByDate(eventLi, date, startTime, endTime)
+    sortedByPostDate.push(eventLi)
+    contentUl.appendChild(eventLi)
+
 }
 
 function makeInterest(description) {
@@ -51,7 +55,7 @@ function makeInterest(description) {
     let applyButton = document.createElement("button");
     applyButton.textContent = "apply"
     applyButton.addEventListener("click", () => {
-        let name = window.prompt("who are you");
+        let name = window.prompt("Hvem er du?");
         if (applicants.textContent === "") {
             applicants.textContent = name
         } else {
@@ -59,18 +63,60 @@ function makeInterest(description) {
         }
     })
     interestLi.appendChild(applyButton);
-
-    //TODO: put in sorted lists
-    listUl.appendChild(interestLi);
+    
+    addDeleteButton(interestLi, "Fjern interesse?")
+    
+    sortedByPostDate.push(interestLi)
+    contentUl.appendChild(interestLi);
 }
 
-sortedByPostDate = [];
-sortedByPostDateReversed = [];
-sortedByDate = [];
-sortedByDateReversed = [];
+function addDeleteButton(parent, text) {
+    let deleteButton = document.createElement("button");
+    deleteButton.addEventListener("click", () => {
+        if (confirm(text)) {
+            contentUl.removeChild(parent);
+        }
+    })
+
+    parent.appendChild(deleteButton);
+
+}
+
+function addToSortedByDate(element, date, startTime, endTime) {
+    const tup = [element, date.valueAsNumber, startTime.valueAsNumber, endTime.valueAsNumber];
+    for (i in sortedByDate) {
+        if (tup[1] > sortedByDate[i][1]) {
+            continue;
+        } 
+        if (tup[1] === sortedByDate[i][1]) {
+            if (tup[2] > sortedByDate[i][2]) {
+                continue;
+            }
+            if (tup[2] === sortedByDate[i][2]) {
+                if (tup[3] > sortedByDate[i][3]) {
+                    continue;
+                }
+            }
+        }
+        sortedByDate = [sortedByDate.slice(0, i), tup, sortedByDate.slice(i)]
+        break;
+    }
+}
+
+function clearContent() {
+    let elements = contentUl.childNodes
+    while(elements.length > 0) {
+        elements[0].parentNode.removeChild(elements[0]);
+    }
+}
 
 
-const listUl = document.querySelector("#list")  // NOTE: I think #content or something else would be a better name
+
+let sortedByPostDate = [];
+let sortedByDate = [];
+
+
+const contentUl = document.querySelector("#content")  
 const constructorDiv = document.querySelector("#constructor");
 const descriptionInput = document.querySelector("#descriptionInput");
 
@@ -82,11 +128,13 @@ const startTimeSelector = document.querySelector("#startTime");
 const endTimeSelector = document.querySelector("#endTime")
 const dateSelector = document.querySelector("#date");
 
+
 constructorDiv.style.display = "none"  // TODO: Should be in CSS-file instead. Has been done in events at least
 let show = false  // NOTE: Could just check display instead
 
-const makeConstructorVisibleButton = document.querySelector("#makeConstructorVisible");  // NOTE: I think #openConstructor would be better?
-makeConstructorVisibleButton.addEventListener("click", () => {  // NOTE: And technically, you will never be able to press the button to remove it. Added an element in the background in events so that when you click the dark back, it would close the screen
+
+const openConstructorButton = document.querySelector("#openConstructor");  
+openConstructorButton.addEventListener("click", () => {  // NOTE: And technically, you will never be able to press the button to remove it. Added an element in the background in events so that when you click the dark back, it would close the screen
     if (show) {
         constructorDiv.style.display = "none"
         show = false;
@@ -101,14 +149,14 @@ constructButton.addEventListener("click", () => {
     if (dateSelector === null) {
         makeInterest(descriptionInput.value);
         imgSelector.value = null;
-
+        
     } else {
         makeEvent(
             titleInput.value,
             placeInput.value,
-            startTimeSelector.value,
-            endTimeSelector.value,
-            dateSelector.value,
+            startTimeSelector,
+            endTimeSelector,
+            dateSelector,
             descriptionInput.value
             )
         titleInput.value = "";
@@ -121,3 +169,37 @@ constructButton.addEventListener("click", () => {
     descriptionInput.value = "";
     constructorDiv.style.display = "none";
 })
+
+const postDateSortButton = document.querySelector("#postDateSort")
+postDateSortButton.addEventListener("click", () => {
+    clearContent();
+    for(element of sortedByPostDate) {
+        contentUl.appendChild(element);
+    }
+})
+
+const postDateSortReversButton = document.querySelector("#postDateSortReverse")
+postDateSortReversButton.addEventListener("click", () => {
+    clearContent();
+    for (let i = sortedByPostDate.length - 1; i > -1; i--) {
+        contentUl.appendChild(sortedByPostDate[i]);        
+    }
+})
+
+
+const dateSortButton = document.querySelector("#dateSort")
+dateSortButton.addEventListener("click", () => {
+    clearContent();
+    for(element of sortedByDate) {
+        contentUl.appendChild(element);
+    }
+})
+
+const dateSortReversButton = document.querySelector("#dateSortRevers")
+dateSortReversButton.addEventListener("click", () => {
+    clearContent();
+    for (let i = sortedByPostDate.length - 1; i > -1; i--) {
+        contentUl.appendChild(sortedByPostDate[i]);        
+    }
+})
+
