@@ -57,7 +57,7 @@ h1 {
 }
 
 main {
-  padding: 4rem var(--content-side-padding);
+  padding: 2rem var(--content-side-padding);
 }
 
 h2 {
@@ -261,4 +261,22 @@ tr:last-child > td:last-child {
 
 .Pernille.visible {
   background-color: #9def8d;
+}
+
+/* #indeximg {
+  display: block;
+  max-width: 50%;
+  border-radius: var(--border-radius);
+  box-shadow: 0px 0px 6px 2px #2b2f7b;
+} */
+
+#indeximg {
+  margin: 0 auto;
+  display: block;
+  max-width: 70%;
+}
+
+#names {
+  text-align: center;
+  font-size: 2rem;
 }
