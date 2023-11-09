@@ -278,5 +278,17 @@ tr:last-child > td:last-child {
 
 #names {
   text-align: center;
-  font-size: 2rem;
+  font-size: 1.9rem;
+  margin: 0.5em;
+}
+
+#innholdsfortegnelse {
+  text-align: center;
+}
+
+#subheadline {
+  font-size: 1.5rem;
+  text-align: center;
+  font-style: italic;
+  font-weight: 400;
 }
