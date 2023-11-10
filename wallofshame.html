@@ -4,70 +4,114 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="CSS/style.css" />
     <style>
       main {
-        position: absolute;
+        position: relative;
         height: 100%;
         width: 100%;
       }
-      img {
-        height: 100px;
-        width: 100px;
-        border-radius: 15px;
-        padding: 5px;
-        display: inline;
-      }
+
       .announcement {
-        width: 100%;
-        height: 200;
-        flex-shrink: 0;
-        left: 256px;
+        display: flex;
+        margin: 30px;
+        width: 800px;
+        height: 200px;
         border-radius: 10px;
         background: #9da2f6;
         box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.25);
       }
+      .imageBox {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+      }
+      .textBox {
+        flex-grow: 2;
+      }
+
+      .dateBox {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+      }
+
+      .postImg {
+        height: 150px;
+        width: 150px;
+        border-radius: 15px;
+        padding: 5px;
+      }
+      .nameDisplay {
+        position: absolute;
+        padding: 15px;
+        padding-top: 130px;
+      }
+      .postTitle {
+        position: absolute;
+      }
+      .timeStamp {
+        position: absolute;
+      }
+      .textBody {
+        position: absolute;
+        top: 35px;
+      }
+      #buttonContainer{
+        width: 200px;
+        padding-left: 30px;
+      }
       
+
       /* lag flexbox, og finn de riktige elementene. evt gi dem en ID*/
-      
     </style>
   </head>
   <body onload="initialize()">
     <div id="navbar-element"></div>
+    <div style="width: 100%; height: 87px; background: #5cb5ef"></div>
     <h1
       style="
         position: relative;
         left: 30px;
-        bottom: 55px;
-        color: whitesmoke;
-        font-size: 35px;
-        font-weight: 400;
+        bottom: 80px;
+        color: white;
+        font-size: 60px;
+        font-family: Quicksand;
+        font-weight: 700;
         word-wrap: break-word;
       "
     >
-      WALL OF SHAME
+      Wall of shame
     </h1>
     <div id="navbar"></div>
     <main>
-      <button id="timeSortButton" onclick="postDisplayer('time')">
-        <i class="fa-solid fa-down-long" title="Nyeste innlegg først"
-          ><i class="fa-solid fa-clock"></i
-        ></i>
-      </button>
-      <button
-        id="reverseSortButton"
-        onclick="postDisplayer('reverse')"
-        title="Eldste innlegg først"
-      >
-        <i class="fa-solid fa-up-long"></i><i class="fa-solid fa-clock"></i>
-      </button>
-      <button
-        id="testbutton"
-        onclick="newPostWriter()"
-        title="Lag nytt innlegg"
-      >
-        <i class="fa-solid fa-plus fa-lg"></i>
-      </button>
+      <div id="buttonContainer">
+        <button id="timeSortButton" onclick="postDisplayer('time')">
+          <i class="fa-solid fa-down-long" title="Nyeste innlegg først"
+            ><i class="fa-solid fa-clock"></i
+          ></i>
+        </button>
+        <button
+          id="reverseSortButton"
+          onclick="postDisplayer('reverse')"
+          title="Eldste innlegg først"
+        >
+          <i class="fa-solid fa-up-long"></i><i class="fa-solid fa-clock"></i>
+        </button>
+        <button
+          id="testbutton"
+          onclick="newPostWriter()"
+          title="Lag nytt innlegg"
+        >
+          <i class="fa-solid fa-plus fa-lg"></i>
+        </button>
+      </div>
       <div>
         <div id="writerContainer"></div>
         <div id="postContainer"></div>
