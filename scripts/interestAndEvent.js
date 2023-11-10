@@ -1,41 +1,41 @@
 function makeEvent(title, place, startTime, endTime, date, description) {
-    let eventLi = document.createElement("li")
+    let eventLi = document.createElement("li");
 
-    let titleElement = document.createElement("h2")
-    titleElement.textContent = title
-    eventLi.appendChild(titleElement)
+    let titleElement = document.createElement("h2");
+    titleElement.textContent = title;
+    eventLi.appendChild(titleElement);
 
-    let placeElement = document.createElement("p")
-    placeElement.textContent = place
-    placeElement.dataset.type = "place"
-    eventLi.appendChild(placeElement)
+    let placeElement = document.createElement("p");
+    placeElement.textContent = place;
+    placeElement.dataset.type = "place";
+    eventLi.appendChild(placeElement);
 
-    let dateAndTime = document.createElement("p")
-    dateAndTime.textContent = startTime.value + "-" + endTime.value + " | " + date.value
-    dateAndTime.dataset.type = "time"
-    eventLi.appendChild(dateAndTime)
+    let dateAndTime = document.createElement("p");
+    dateAndTime.textContent = startTime.value + "-" + endTime.value + " | " + date.value;
+    dateAndTime.dataset.type = "time";
+    eventLi.appendChild(dateAndTime);
 
-    let descriptionElement = document.createElement("p")
-    descriptionElement.textContent = description
-    descriptionElement.dataset.type = "desc"
-    eventLi.appendChild(descriptionElement)
+    let descriptionElement = document.createElement("p");
+    descriptionElement.textContent = description;
+    descriptionElement.dataset.type = "desc";
+    eventLi.appendChild(descriptionElement);
 
-    addDeleteButton(eventLi, "Fjern event?")
+    addDeleteButton(eventLi, "Fjern event?");
 
-    addToSortedByDate(eventLi, date, startTime, endTime)
-    sortedByPostDate.push(eventLi)
-    contentUl.appendChild(eventLi)
+    addToSortedByDate(eventLi, date, startTime, endTime);
+    sortedByPostDate.splice(0, 0, eventLi);
+    contentUl.prepend(eventLi);
 
 }
 
 function makeInterest(description) {
-    let interestLi = document.createElement("li")
+    let interestLi = document.createElement("li");
     
-    let descriptionElement = document.createElement("p")
-    descriptionElement.textContent = description
-    interestLi.appendChild(descriptionElement)
+    let descriptionElement = document.createElement("p");
+    descriptionElement.textContent = description;
+    interestLi.appendChild(descriptionElement);
 
-    let imgElement = document.createElement("img")
+    let imgElement = document.createElement("img");
     imgElement.width = "100" //TODO: change to something that is not placeholder 
     // start of stolen code: https://stackoverflow.com/questions/63880776/how-to-display-an-image-which-i-inputted
     if (imgSelector.files && imgSelector.files[0]) {
@@ -53,21 +53,21 @@ function makeInterest(description) {
     interestLi.appendChild(applicants);
 
     let applyButton = document.createElement("button");
-    applyButton.textContent = "apply"
+    applyButton.textContent = "apply";
     applyButton.addEventListener("click", () => {
         let name = window.prompt("Hvem er du?");
         if (applicants.textContent === "") {
-            applicants.textContent = name
+            applicants.textContent = name;
         } else {
-            applicants.textContent += ", " + name
+            applicants.textContent += ", " + name;
         }
     })
     interestLi.appendChild(applyButton);
     
-    addDeleteButton(interestLi, "Fjern interesse?")
+    addDeleteButton(interestLi, "Fjern interesse?");
     
-    sortedByPostDate.push(interestLi)
-    contentUl.appendChild(interestLi);
+    sortedByPostDate.splice(0, 0, interestLi);
+    contentUl.prepend(interestLi);
 }
 
 function addDeleteButton(parent, text) {
@@ -75,36 +75,60 @@ function addDeleteButton(parent, text) {
     deleteButton.addEventListener("click", () => {
         if (confirm(text)) {
             contentUl.removeChild(parent);
+            for (i in sortedByDate) {
+                if (sortedByDate[i][0] === parent) {
+                    sortedByDate.splice(i, 1);
+                }
+            }
+            for (i in sortedByPostDate) {
+                if (sortedByPostDate[i] === parent) {
+                    sortedByPostDate.splice(i, 1);
+                }
+            }
         }
     })
-
+    deleteButton.textContent = "remove"
     parent.appendChild(deleteButton);
 
 }
 
 function addToSortedByDate(element, date, startTime, endTime) {
     const tup = [element, date.valueAsNumber, startTime.valueAsNumber, endTime.valueAsNumber];
-    for (i in sortedByDate) {
-        if (tup[1] > sortedByDate[i][1]) {
-            continue;
-        } 
-        if (tup[1] === sortedByDate[i][1]) {
-            if (tup[2] > sortedByDate[i][2]) {
+    let l = sortedByDate.length;
+    if (l === 0) {
+        sortedByDate.push(tup);
+    } else {
+        for (i in sortedByDate) {
+            if (tup[1] > sortedByDate[i][1]) {
                 continue;
-            }
-            if (tup[2] === sortedByDate[i][2]) {
-                if (tup[3] > sortedByDate[i][3]) {
+            } 
+            if (tup[1] === sortedByDate[i][1]) {
+                if (tup[2] > sortedByDate[i][2]) {
                     continue;
                 }
+              if (tup[2] === sortedByDate[i][2]) {
+                    if (tup[3] > sortedByDate[i][3]) {
+                        continue;
+                    }
+                }
             }
+
+            if (i == 0) {
+                sortedByDate.unshift(tup);
+            } else {
+                sortedByDate.splice(i, 0, tup);
+            }
+            break;
         }
-        sortedByDate = [sortedByDate.slice(0, i), tup, sortedByDate.slice(i)]
-        break;
+
+        if (l === sortedByDate.length) {
+            sortedByDate.push(tup);
+        } 
     }
 }
 
 function clearContent() {
-    let elements = contentUl.childNodes
+    let elements = contentUl.childNodes;
     while(elements.length > 0) {
         elements[0].parentNode.removeChild(elements[0]);
     }
@@ -116,7 +140,7 @@ let sortedByPostDate = [];
 let sortedByDate = [];
 
 
-const contentUl = document.querySelector("#content")  
+const contentUl = document.querySelector("#content");
 const constructorDiv = document.querySelector("#constructor");
 const descriptionInput = document.querySelector("#descriptionInput");
 
@@ -125,18 +149,18 @@ const imgSelector = document.querySelector("#img");
 const titleInput = document.querySelector("#titleInput");
 const placeInput = document.querySelector("#placeInput");
 const startTimeSelector = document.querySelector("#startTime");
-const endTimeSelector = document.querySelector("#endTime")
+const endTimeSelector = document.querySelector("#endTime");
 const dateSelector = document.querySelector("#date");
 
 
-constructorDiv.style.display = "none"  // TODO: Should be in CSS-file instead. Has been done in events at least
-let show = false  // NOTE: Could just check display instead
+constructorDiv.style.display = "none";  // TODO: Should be in CSS-file instead. Has been done in events at least
+let show = false;  // NOTE: Could just check display instead
 
 
 const openConstructorButton = document.querySelector("#openConstructor");  
 openConstructorButton.addEventListener("click", () => {  // NOTE: And technically, you will never be able to press the button to remove it. Added an element in the background in events so that when you click the dark back, it would close the screen
     if (show) {
-        constructorDiv.style.display = "none"
+        constructorDiv.style.display = "none";
         show = false;
     } else {
         constructorDiv.style.display = "block";
@@ -151,6 +175,7 @@ constructButton.addEventListener("click", () => {
         imgSelector.value = null;
         
     } else {
+        console.log(dateSelector.value)
         makeEvent(
             titleInput.value,
             placeInput.value,
@@ -178,7 +203,7 @@ postDateSortButton.addEventListener("click", () => {
     }
 })
 
-const postDateSortReversButton = document.querySelector("#postDateSortReverse")
+const postDateSortReversButton = document.querySelector("#postDateSortReverse");
 postDateSortReversButton.addEventListener("click", () => {
     clearContent();
     for (let i = sortedByPostDate.length - 1; i > -1; i--) {
@@ -187,19 +212,19 @@ postDateSortReversButton.addEventListener("click", () => {
 })
 
 
-const dateSortButton = document.querySelector("#dateSort")
+const dateSortButton = document.querySelector("#dateSort");
 dateSortButton.addEventListener("click", () => {
     clearContent();
     for(element of sortedByDate) {
-        contentUl.appendChild(element);
+        contentUl.appendChild(element[0]);
     }
 })
 
-const dateSortReversButton = document.querySelector("#dateSortRevers")
+const dateSortReversButton = document.querySelector("#dateSortRevers");
 dateSortReversButton.addEventListener("click", () => {
     clearContent();
-    for (let i = sortedByPostDate.length - 1; i > -1; i--) {
-        contentUl.appendChild(sortedByPostDate[i]);        
+    for (let i = sortedByDate.length - 1; i > -1; i--) {
+        contentUl.appendChild(sortedByDate[i][0]);        
     }
 })
 
