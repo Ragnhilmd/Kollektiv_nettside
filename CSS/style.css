@@ -373,3 +373,58 @@ tr:last-child > td:last-child {
     border-radius: var(--border-radius);
   }
 }
+main {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.announcement {
+  display: flex;
+  margin: 30px;
+  width: 800px;
+  height: 200px;
+  border-radius: 10px;
+  background: #9da2f6;
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.25);
+}
+.imageBox {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+.textBox {
+  flex-grow: 2;
+}
+
+.dateBox {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.postImg {
+  height: 150px;
+  width: 150px;
+  border-radius: 15px;
+  padding: 5px;
+}
+.nameDisplay {
+  position: absolute;
+  padding: 15px;
+  padding-top: 130px;
+}
+.postTitle {
+  position: absolute;
+}
+.timeStamp {
+  position: absolute;
+}
+.textBody {
+  position: absolute;
+  top: 35px;
+}
+#buttonContainer{
+  width: 200px;
+  padding-left: 30px;
+}
