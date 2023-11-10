@@ -76,7 +76,6 @@ function newPostWriter() {
   form.appendChild(text);
   form.appendChild(postButton);
   div.appendChild(form);
-  div.appendChild(label);
   writerContainer.appendChild(div);
 
   // moves existing posts down
@@ -106,36 +105,52 @@ function createPost(setting, value1, value2, value3) {
   }
 
   let div = document.createElement("div");
+  div.setAttribute("class", "announcement");
 
   let img = document.createElement("img");
   img.setAttribute("src", "img/users/" + formUser + ".png");
   img.setAttribute("alt", "profilbilde");
+  img.setAttribute("class", "postImg");
   console.log("img/" + formUser + ".png");
 
   let nameDisplay = document.createElement("h4");
+  nameDisplay.setAttribute("class","nameDisplay")
   nameDisplay.innerHTML = formUser;
 
   let title = document.createElement("h2");
+  title.setAttribute("class", "title")
   title.innerHTML = formTitle;
 
   let timeStamp = document.createElement("p");
   timeStamp.innerHTML = new Date().toLocaleDateString("no-NO");
-  //fiks slik at timestamp funker
+  timeStamp.setAttribute("class", "timestamp")
+  
   let textBody = document.createElement("p");
   textBody.innerHTML = formText;
 
-  div.setAttribute("class", "announcement");
-  div.appendChild(img);
-  div.appendChild(nameDisplay);
-  div.appendChild(title);
-  div.appendChild(timeStamp);
-  div.appendChild(textBody);
+  let imageBox = document.createElement("div");
+  imageBox.setAttribute("class", "imageBox");
+
+  let textBox = document.createElement("div");
+  textBox.setAttribute("class", "textbox");
+
+  let dateBox = document.createElement("div");
+  dateBox.setAttribute("class","dateBox");
+
+  imageBox.appendChild(img);
+  imageBox.appendChild(nameDisplay);
+  textBox.appendChild(title);
+  textBox.appendChild(textBody);
+  dateBox.appendChild(timeStamp);
+  div.appendChild(imageBox);
+  div.appendChild(textBox);
+  div.appendChild(dateBox);
+
+
   defaultSort.unshift(div);
   reverseSort.push(div);
   postDisplayer("time");
 
-  // creates a new post
-  // (put together elements needed + parametes from newPostWriter)
 }
 
 function postDisplayer(order) {
