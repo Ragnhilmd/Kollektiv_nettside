@@ -14,15 +14,17 @@ function initialize() {
     "Kan de som har fest nå være så snill å dempe seg? Har ei insperaøving tidlig i morgen og trenger å sove."
   );
   createPost(
-    false, 
-    "Vebjørn", 
-    "Vasking", 
-    "Hvem sin tur er det til å vaske badet denne uka? Begynner å se ganske ekkelt ut der....");
+    false,
+    "Vebjørn",
+    "Sukkersøl",
+    "Kan den som ikke har kostet opp sukkeret som ligger på benken plis ordne det?"
+  );
   createPost(
-    false, 
-    "Adrian", 
-    "Oppvask", 
-    "Kan den som har latt skitne kopper ligge i vasken vaske opp eter seg og sette dem unna?");
+    false,
+    "Adrian",
+    "Oppvask",
+    "Kan den som har latt skitne kopper ligge i vasken vaske opp etter seg og sette dem unna?"
+  );
 }
 
 function newPostWriter() {
@@ -35,13 +37,13 @@ function newPostWriter() {
   div.setAttribute("class", "announcement");
   div.setAttribute("id", "postWriter");
 
-  let user = document.createElement("select");
-  user.setAttribute("id", "userDropdown");
-  user.setAttribute("name", "userField");
-
   let label = document.createElement("label");
   label.setAttribute("for", "userDropdown");
   label.innerHTML = "Velg Bruker";
+
+  let user = document.createElement("select");
+  user.setAttribute("id", "userDropdown");
+  user.setAttribute("name", "userField");
 
   for (let i = 0; i < usernames.length; i++) {
     let option = document.createElement("option");
@@ -54,11 +56,13 @@ function newPostWriter() {
   title.type = "text";
   title.setAttribute("id", "postTitle");
   title.setAttribute("name", "titleField");
+  title.setAttribute("placeholder", "Tittel");
 
   let text = document.createElement("input");
   text.type = "text";
   text.setAttribute("id", "postContent");
   text.setAttribute("name", "textField");
+  text.setAttribute("placeholder", "Skriv klagen din her");
 
   let postButton = document.createElement("input");
   postButton.innerHTML = "Publiser";
@@ -76,7 +80,6 @@ function newPostWriter() {
   form.appendChild(text);
   form.appendChild(postButton);
   div.appendChild(form);
-  div.appendChild(label);
   writerContainer.appendChild(div);
 
   // moves existing posts down
@@ -106,30 +109,47 @@ function createPost(setting, value1, value2, value3) {
   }
 
   let div = document.createElement("div");
+  div.setAttribute("class", "announcement");
 
   let img = document.createElement("img");
+  img.setAttribute("class", "postImg");
   img.setAttribute("src", "img/users/" + formUser + ".png");
   img.setAttribute("alt", "profilbilde");
   console.log("img/" + formUser + ".png");
 
   let nameDisplay = document.createElement("h4");
+  nameDisplay.setAttribute("class", "nameDisplay");
   nameDisplay.innerHTML = formUser;
 
   let title = document.createElement("h2");
+  title.setAttribute("class", "postTitle");
   title.innerHTML = formTitle;
 
   let timeStamp = document.createElement("p");
+  timeStamp.setAttribute("class", "timeStamp");
   timeStamp.innerHTML = new Date().toLocaleDateString("no-NO");
-  //fiks slik at timestamp funker
+
   let textBody = document.createElement("p");
+  textBody.setAttribute("class", "textBody");
   textBody.innerHTML = formText;
 
-  div.setAttribute("class", "announcement");
-  div.appendChild(img);
-  div.appendChild(nameDisplay);
-  div.appendChild(title);
-  div.appendChild(timeStamp);
-  div.appendChild(textBody);
+  let imageBox = document.createElement("div");
+  imageBox.setAttribute("class", "imageBox");
+
+  let textBox = document.createElement("div");
+  textBox.setAttribute("class", "textBox");
+
+  let dateBox = document.createElement("div");
+  dateBox.setAttribute("class", "dateBox");
+
+  div.appendChild(imageBox);
+  div.appendChild(textBox);
+  div.appendChild(dateBox);
+  imageBox.appendChild(img);
+  imageBox.appendChild(nameDisplay);
+  textBox.appendChild(title);
+  textBox.appendChild(textBody);
+  dateBox.appendChild(timeStamp);
   defaultSort.unshift(div);
   reverseSort.push(div);
   postDisplayer("time");
