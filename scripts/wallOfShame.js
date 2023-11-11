@@ -14,15 +14,17 @@ function initialize() {
     "Kan de som har fest nå være så snill å dempe seg? Har ei insperaøving tidlig i morgen og trenger å sove."
   );
   createPost(
-    false, 
-    "Vebjørn", 
-    "Vasking", 
-    "Hvem sin tur er det til å vaske badet denne uka? Begynner å se ganske ekkelt ut der....");
+    false,
+    "Vebjørn",
+    "Vasking",
+    "Hvem sin tur er det til å vaske badet denne uka? Begynner å se ganske ekkelt ut der...."
+  );
   createPost(
-    false, 
-    "Adrian", 
-    "Oppvask", 
-    "Kan den som har latt skitne kopper ligge i vasken vaske opp eter seg og sette dem unna?");
+    false,
+    "Adrian",
+    "Oppvask",
+    "Kan den som har latt skitne kopper ligge i vasken vaske opp eter seg og sette dem unna?"
+  );
 }
 
 function newPostWriter() {
@@ -105,7 +107,7 @@ function createPost(setting, value1, value2, value3) {
   }
 
   let div = document.createElement("div");
-  div.setAttribute("class", "announcement");
+  div.setAttribute("class", "announcement content-box");
 
   let img = document.createElement("img");
   img.setAttribute("src", "img/users/" + formUser + ".png");
@@ -114,17 +116,17 @@ function createPost(setting, value1, value2, value3) {
   console.log("img/" + formUser + ".png");
 
   let nameDisplay = document.createElement("h4");
-  nameDisplay.setAttribute("class","nameDisplay")
+  nameDisplay.setAttribute("class", "nameDisplay");
   nameDisplay.innerHTML = formUser;
 
   let title = document.createElement("h2");
-  title.setAttribute("class", "title")
+  title.setAttribute("class", "title");
   title.innerHTML = formTitle;
 
   let timeStamp = document.createElement("p");
   timeStamp.innerHTML = new Date().toLocaleDateString("no-NO");
-  timeStamp.setAttribute("class", "timestamp")
-  
+  timeStamp.setAttribute("class", "timestamp");
+
   let textBody = document.createElement("p");
   textBody.innerHTML = formText;
 
@@ -135,7 +137,7 @@ function createPost(setting, value1, value2, value3) {
   textBox.setAttribute("class", "textbox");
 
   let dateBox = document.createElement("div");
-  dateBox.setAttribute("class","dateBox");
+  dateBox.setAttribute("class", "dateBox");
 
   imageBox.appendChild(img);
   imageBox.appendChild(nameDisplay);
@@ -146,11 +148,9 @@ function createPost(setting, value1, value2, value3) {
   div.appendChild(textBox);
   div.appendChild(dateBox);
 
-
   defaultSort.unshift(div);
   reverseSort.push(div);
   postDisplayer("time");
-
 }
 
 function postDisplayer(order) {

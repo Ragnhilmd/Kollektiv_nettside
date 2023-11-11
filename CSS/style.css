@@ -41,22 +41,20 @@ body {
 header {
   position: sticky; /*p2work*/
   width: 100%;
-  height: 4.5rem; /* figma */
+  height: 11%;
   background-color: var(--primary-color); /*p2work*/
   top: 0; /*p2work*/
-  margin-top: 0;
+  margin: 0;
+  z-index: 1;
 }
 
 h1 {
   text-align: left;
   color: white;
-  font-size: 2.5rem;
+  font-size: 2.2rem;
   font-weight: 600; /*figma*/
-  width: fit-content;
-  margin: 0;
-  padding: 0.6rem; /* HJELP. vil ha den vertikalt sentrert på en bedre måte */
   padding-left: var(--content-side-padding);
-  cursor: pointer;
+  line-height: 3vh;
 }
 
 h1 > a {
@@ -66,7 +64,6 @@ h1 > a {
 
 main {
   padding: 2rem var(--content-side-padding);
-  position: relative;
 }
 
 h2 {
@@ -197,8 +194,8 @@ button {
   background-color: var(--tertiary-color);
   border: none;
   border-radius: var(--border-radius);
-  width: 8rem;
-  height: 3rem;
+  width: 10%;
+  height: 8%;
 }
 
 table {
@@ -378,6 +375,7 @@ tr:last-child > td:last-child {
     border-radius: var(--border-radius);
   }
 }
+
 main {
   position: relative;
   height: 100%;
@@ -386,12 +384,12 @@ main {
 
 .announcement {
   display: flex;
-  margin: 30px;
+  /* margin: 30px;
   width: 800px;
   height: 200px;
   border-radius: 10px;
   background: #9da2f6;
-  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.25);
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.25); */
 }
 .imageBox {
   flex-grow: 1;
@@ -429,7 +427,31 @@ main {
   position: absolute;
   top: 35px;
 }
-#buttonContainer{
-  width: 200px;
-  padding-left: 30px;
+
+#timeSortButton {
+  position: fixed;
+  top: 15%;
+  left: calc(var(--navbar-width) + var(--content-side-padding));
+}
+
+#reverseSortButton {
+  position: fixed;
+  top: 15%;
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 11em);
+}
+
+#testbutton {
+  position: fixed;
+  top: 15%;
+  right: var(--content-side-padding);
+}
+
+/* @media only screen and (max-width: 670px) {
+  #buttonContainer > button {
+    width: 10%;
+  }
+} */
+
+.scroll-container {
+  overflow: auto;
 }
