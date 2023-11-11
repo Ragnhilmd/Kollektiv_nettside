@@ -22,13 +22,18 @@
     <div id="navbar"></div>
     <main>
       <div id="buttonContainer">
-        <button id="timeSortButton" onclick="postDisplayer('time')">
+        <button
+          id="timeSortButton"
+          class="hidebtn"
+          onclick="postDisplayer('time')"
+        >
           <i class="fa-solid fa-down-long" title="Nyeste innlegg først"
             ><i class="fa-solid fa-clock"></i
           ></i>
         </button>
         <button
           id="reverseSortButton"
+          class="hidebtn"
           onclick="postDisplayer('reverse')"
           title="Eldste innlegg først"
         >
@@ -36,6 +41,7 @@
         </button>
         <button
           id="testbutton"
+          class="hidebtn"
           onclick="newPostWriter()"
           title="Lag nytt innlegg"
         >
@@ -52,6 +58,7 @@
     </footer>
     <script src="scripts/navbar.js"></script>
     <script src="scripts/wallOfShame.js"></script>
+    <script src="scripts/hidebutton.js"></script>
     <script
       src="https://kit.fontawesome.com/aacd657cb6.js"
       crossorigin="anonymous"
