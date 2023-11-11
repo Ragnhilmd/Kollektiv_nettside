@@ -1,16 +1,18 @@
+/* Primary */
+
 :root {
   --primary-color: #5cb5ef;
   --secondary-color: #9da2f6;
   --tertiary-color: #fd79a3;
   --background-color: #cbeaff;
 
-  --navbar-width: 7.2rem; /*bredden alltid dette, responsive */
-  --navbar-item-gap: 1rem; /* endret for å gjøre mer responsive, er det samme */
+  --navbar-width: 10%; /*bredden alltid dette, responsive */
+  --navbar-item-gap: 1%; /* endret for å gjøre mer responsive, er det samme */
   --navbar-item-side-margin: 1vw;
   --navbar-item-topbottom-margin: 1vh;
   --navbar-item-tilt: 3deg;
   /* --footer-height: 12em; hvis vi endret footeren til en knapp */
-  --content-side-padding: 4rem;
+  --content-side-padding: 5vw;
 
   --font-family: "Quicksand", sans-serif;
 
@@ -63,7 +65,7 @@ h1 > a {
 }
 
 main {
-  padding: 2rem var(--content-side-padding);
+  padding: 2% var(--content-side-padding);
 }
 
 h2 {
@@ -98,16 +100,19 @@ h3 {
   /*figma, responsive*/
   background-color: var(--secondary-color);
   border-radius: var(--border-radius);
-  padding: 2rem;
-  margin-top: 3em;
-  margin-bottom: 1em;
+  padding: 3%;
+  margin-top: 3%;
   /* margin-top: 20px; */
   box-shadow: 0px 0px 10px 2px #2b2f7b66;
 }
 
+.content-box:first-child {
+  margin-top: 12%;
+}
+
 #navbar {
   width: var(--navbar-width);
-  height: 100vh; /*vh istedenfor % for responsive */
+  height: 100%; /* responsive */
 
   position: fixed;
   top: 0;
@@ -159,12 +164,11 @@ h3 {
 #navbar > a:not(:nth-child(1))::before {
   width: 100%;
   border: #33333355 1px solid;
-  border-radius: 2px;
+  border-radius: var(--border-radius);
 
   position: absolute;
   bottom: calc(
-    100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin) / 2 +
-      1px
+    100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin) / 2 + 1%
   );
 
   content: "";
@@ -185,9 +189,8 @@ h3 {
 }
 
 #scroll-to-top {
-  position: absolute;
   right: var(--content-side-padding);
-  bottom: 2rem;
+  bottom: 2%;
 }
 
 button {
@@ -198,11 +201,13 @@ button {
   height: 8%;
 }
 
+/* Housework */
+
 table {
-  margin-top: 5vh;
+  margin-top: 2%;
   display: table;
-  padding: 5vh 2vw;
-  max-width: 100%;
+  padding: 3% 1%;
+  width: 100%;
   font-size: 0.8rem;
   border-collapse: collapse;
   text-align: center;
@@ -213,8 +218,12 @@ tr .person {
 }
 
 table .work {
-  padding: 2vh 1.2vw;
+  padding: 1% 2%;
   cursor: pointer;
+}
+
+th {
+  padding: 1% 0;
 }
 
 tr:nth-child(2) > td:last-child {
@@ -273,23 +282,17 @@ tr:last-child > td:last-child {
   background-color: #9def8d;
 }
 
-/* #indeximg {
-  display: block;
-  max-width: 50%;
-  border-radius: var(--border-radius);
-  box-shadow: 0px 0px 6px 2px #2b2f7b;
-} */
+/* Index */
 
 #indexcontainer {
-  margin-top: 5vh;
-  margin-bottom: 5vh;
+  margin: 4% auto;
 }
 
 #indeximg {
   margin: 0 auto;
   display: block;
   max-width: 70%;
-  padding: 1em;
+  padding: 2%;
 }
 
 #names {
@@ -307,12 +310,16 @@ tr:last-child > td:last-child {
 #innholdsfortegnelse {
   text-align: center;
 }
+
+/* About */
+
 #vbear-grid-container {
   margin-left: 8%;
   margin-top: 3%;
   display: grid;
   gap: 4%;
 }
+
 .vbear-grid-item {
   display: grid;
   column-gap: 5%;
@@ -323,6 +330,7 @@ tr:last-child > td:last-child {
   height: 100%;
   border-radius: var(--border-radius);
 }
+
 .vbear-grid-item img {
   margin-top: 5%;
   margin-left: 2%;
@@ -330,9 +338,11 @@ tr:last-child > td:last-child {
   height: 90%;
   border-radius: var(--border-radius);
 }
+
 .vbear-user-details {
   margin-top: 5%;
 }
+
 .vbear-p {
   margin-top: 5%;
   margin-left: 2%;
@@ -340,6 +350,7 @@ tr:last-child > td:last-child {
   height: 90%;
   border-radius: var(--border-radius);
 }
+
 @media only screen and (max-width: 1200px) {
   #vbear-grid-container {
     margin-left: 8%;
@@ -376,11 +387,7 @@ tr:last-child > td:last-child {
   }
 }
 
-main {
-  position: relative;
-  height: 100%;
-  width: 100%;
-}
+/* Wall of Shame */
 
 .announcement {
   display: flex;
@@ -391,11 +398,13 @@ main {
   background: #9da2f6;
   box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.25); */
 }
+
 .imageBox {
   flex-grow: 1;
   display: flex;
   justify-content: center;
 }
+
 .textBox {
   flex-grow: 2;
 }
@@ -412,11 +421,13 @@ main {
   border-radius: 15px;
   padding: 5px;
 }
+
 .nameDisplay {
   position: absolute;
   padding: 15px;
   padding-top: 130px;
 }
+
 .postTitle {
   position: absolute;
 }
