@@ -79,6 +79,7 @@ button svg {
     list-style-type: none;
 }
 
+#preview,
 #content li {
     width: 100%;
     padding: 3rem;
@@ -89,8 +90,14 @@ button svg {
     gap: 0.5rem;
 
     background-color: var(--secondary-color);
+    color: black;
 }
 
+#preview {
+    width: 90%;
+}
+
+#preview > *,
 #content li > * {
     margin: 0;
 }
@@ -104,15 +111,21 @@ button svg {
 
 .place {
     grid-row: 2;
+
+    font-weight: 400;
 }
 
-.date {
+.time {
     grid-row: 3;
+
+    font-weight: 400;
 }
 
 .description {
     grid-column: 2;
     grid-row: 1 / span 3;
+
+    font-weight: 400;
 }
 
 #creation-popup {
@@ -152,6 +165,10 @@ button svg {
     grid-row: span 2;
 }
 
+#creation-inputs > h1 {
+    padding-left: 0;
+}
+
 #final-section > button,
 #creation-inputs > textarea,
 #creation-inputs > input {
@@ -171,8 +188,15 @@ button svg {
 }
 
 #preview-box {
+    border-radius: 1rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
     grid-row: 1;
     grid-column: 2;
+
+    background-color: var(--tertiary-color);
 }
 
 #final-section {
@@ -186,4 +210,6 @@ button svg {
     position: absolute;
     bottom: 0;
     right: 0;
+
+    font-size: 1.4rem;
 }

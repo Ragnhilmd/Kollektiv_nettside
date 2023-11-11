@@ -86,20 +86,30 @@
         <div id="creation-popup">
             <div>
                 <div id="creation-inputs">
-                    Tittel: <input type="text" name="title" id="title">
+                    <h1>Lag en ny hendelse</h1><br>
+                    Tittel: <input type="text" name="title" id="title-input">
                     <br><br>
-                    Sted: <input type="text" name="place" id="place">
+                    Sted: <input type="text" name="place" id="place-input">
                     <br><br>
-                    Start: <input type="time" name="start" id="start">
-                    Slutt: <input type="time" name="slutt" id="slutt">
-                    Dato: <input type="date" name="date" id="date">
+                    Start: <input type="time" name="start" id="start-input" class="time-input">
+                    Slutt: <input type="time" name="slutt" id="end-input" class="time-input">
+                    Dato: <input type="date" name="date" id="date-input" class="time-input">
                     <br><br>
                     Beskrivelse: <br>
-                    <textarea name="description" id="description" cols="30" rows="10" placeholder="En koselig hendelse"></textarea>
+                    <textarea name="description" id="description-input" cols="30" rows="10" placeholder="En koselig hendelse"></textarea>
                 </div>
-                <div id="preview-box"></div>
+
+                <div id="preview-box">
+                    <div id="preview">
+                        <h2></h2>
+                        <p class="place"></p>
+                        <p class="time"></p>
+                        <p class="description"></p>
+                    </div>
+                </div>
+
                 <div id="final-section">
-                    <button>Lag hendelse</button>
+                    <button id="create-event">Lag hendelse</button>
                 </div>
             </div>
         </div>
