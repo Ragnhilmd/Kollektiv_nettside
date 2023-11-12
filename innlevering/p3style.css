@@ -1,0 +1,225 @@
+/* Primary */
+
+:root {
+  --primary-color: #5cb5ef;
+  --secondary-color: #9da2f6;
+  --tertiary-color: #fd79a3;
+  --background-color: #cbeaff;
+
+  --navbar-width: 10%; /*bredden alltid dette, responsive */
+  --navbar-item-gap: 1%; /* endret for å gjøre mer responsive, er det samme */
+  --navbar-item-side-margin: 1vw;
+  --navbar-item-topbottom-margin: 1vh;
+  --navbar-item-tilt: 3deg;
+  /* --footer-height: 12em; hvis vi endret footeren til en knapp */
+  --content-side-padding: 5vw;
+
+  --font-family: "Quicksand", sans-serif;
+
+  --border-radius: 0.7rem; /*justert fra figma */
+}
+
+* {
+  box-sizing: border-box;
+  font-family: var(--font-family);
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  /* min-height: 100%; */
+  /* height: auto; */
+  /* position: relative; */
+  margin: 0;
+  margin-left: var(--navbar-width);
+  padding-bottom: 1vh;
+  background-color: var(--background-color);
+  display: flex; /*for å få plass til button i footer */
+  flex-direction: column; /*prøver å fikse ift det */
+  overflow: auto;
+}
+
+header {
+  position: sticky; /*p2work*/
+  width: 100%;
+  height: 11%;
+  background-color: var(--primary-color); /*p2work*/
+  top: 0; /*p2work*/
+  margin: 0;
+  z-index: 2;
+}
+
+h1 {
+  text-align: left;
+  color: white;
+  font-size: 2.2rem;
+  font-weight: 600; /*figma*/
+  padding-left: var(--content-side-padding);
+  line-height: 3vh;
+}
+
+h1 > a {
+  text-decoration: none;
+  color: white;
+}
+
+main {
+  padding: 2% var(--content-side-padding);
+}
+
+h2 {
+  /*figma */
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+h3 {
+  /*figma */
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: 0;
+  margin: 0;
+}
+
+/* Footer tatt bort hvis knapp istedenfor */
+/* footer {
+  width: 100%;
+  /* height: var(--footer-height); */
+/* padding: 2% var(--content-side-padding);
+
+  position: absolute;
+  bottom: 0;
+  right: 0;
+
+  background-color: var(--secondary-color);
+} */
+
+.content-box {
+  /*figma, responsive*/
+  background-color: var(--secondary-color);
+  border-radius: var(--border-radius);
+  padding: 3%;
+  margin-top: 3%;
+  /* margin-top: 20px; */
+  box-shadow: 0px 0px 10px 2px #2b2f7b66;
+  z-index: 1;
+  position: relative;
+}
+
+.content-box:first-child {
+  margin-top: 6%;
+}
+.content-box:last-child {
+  margin-bottom: 5%;
+}
+#navbar {
+  width: var(--navbar-width);
+  height: 100%; /* responsive */
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--navbar-item-gap);
+
+  background-color: var(--primary-color);
+}
+
+#navbar > a {
+  width: calc(100% - 2 * var(--navbar-item-side-margin));
+  margin: var(--navbar-item-topbottom-margin) var(--navbar-item-side-margin);
+  border-radius: 10%;
+  aspect-ratio: 1;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+  color: white;
+  fill: white;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+
+  transition: background-color 0.1s ease-in, filter 0.1s ease-in;
+}
+
+#navbar > a > svg {
+  height: 1.8em;
+}
+
+#navbar > a:hover,
+#navbar > a:focus-visible {
+  background-color: var(--tertiary-color);
+  filter: brightness(90%);
+}
+
+#navbar > a:hover > svg,
+#navbar > a:focus-visible > svg {
+  animation: icon-sway 0.5s infinite ease-in-out;
+}
+
+#navbar > a:not(:nth-child(1))::before {
+  width: 100%;
+  border: #33333355 1px solid;
+  border-radius: var(--border-radius);
+
+  position: absolute;
+  bottom: calc(
+    100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin) / 2 + 1%
+  );
+
+  content: "";
+  pointer-events: none;
+}
+
+@keyframes icon-sway {
+  /* NOTE: Kan være verre for performance */
+  0% {
+    transform: rotate(var(--navbar-item-tilt));
+  }
+  50% {
+    transform: rotate(calc(0deg - var(--navbar-item-tilt)));
+  }
+  100% {
+    transform: rotate(var(--navbar-item-tilt));
+  }
+}
+
+#scroll-to-top {
+  display: hidden;
+  position: fixed;
+  right: var(--content-side-padding);
+  bottom: 3%;
+}
+
+button {
+  background-color: var(--tertiary-color);
+  border: none;
+  border-radius: var(--border-radius);
+  width: 10%;
+  height: 8%;
+  cursor: pointer;
+}
+
+table {
+  margin-top: 2%;
+  display: table;
+  padding: 3% 1%;
+  width: 100%;
+}
+
+th {
+  padding: 1%;
+}
+
+td {
+  padding: 2%;
+}

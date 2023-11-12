@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="nb-NO">
+  <head>
+    <meta charset="utf-8" />
+    <title>P3 Design Changes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="p3style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>P3 Design Changes</h1>
+    </header>
+    <nav id="navbar"></nav>
+    <main>
+      <div class="content-box"><h2>Dokumentdetaljer</h2></div>
+      <div class="content-box"><h2>Administrative detaljer</h2></div>
+      <div class="content-box"><h2>Endringer vi har innført</h2></div>
+      <div class="content-box"><h2>Endringer i organisasjonsstruktur</h2></div>
+      <div class="content-box">
+        <h2>Arbeidsfordeling</h2>
+        <h3>OBS utdatert, kopiert fra p2 </h3>
+        <table>
+          <tr>
+            <th>Filnavn</th>
+            <th>Beskrivelse</th>
+            <th>Ansvar</th>
+          </tr>
+          <tr>
+            <td>template.html</td>
+            <td>
+              Template med felles html; navbar; en del styling for style.css
+            </td>
+            <td>Adrian</td>
+          </tr>
+          <tr>
+            <td>index.html</td>
+            <td>Hovedsiden, med bilde, tittel og navbar.</td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>housework.html</td>
+            <td>
+              Side med tabell for fordeling av husarbeid mellom beboerne, der
+              man kan sjekke av om gjøremålene er utført, samt standard for
+              gjøremålene.
+            </td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>interests.html</td>
+            <td>Side om hva beboerne ønsker å gjøre, og eventuelt delta på.</td>
+            <td>Artemis</td>
+          </tr>
+          <tr>
+            <td>timer.html</td>
+            <td>
+              Side med tidspunkt/nedtelling på når visse ting sist ble gjort og
+              må gjøres igjen, f.eks. gå gjennom alt i fryseren.
+            </td>
+            <td>Artemis</td>
+          </tr>
+          <tr>
+            <td>wallofshame.html</td>
+            <td>
+              Side hvor man kan opprette innlegg om frustrasjon av ting som blir
+              gjort av beboere som bryter med forventet oppførsel.
+            </td>
+            <td>Ragnhild</td>
+          </tr>
+          <tr>
+            <td>about.html</td>
+            <td>
+              Side med grunnleggende informasjon om beboerne for å finne like
+              interesser og kontaktinformasjon
+            </td>
+            <td>Vebjørn</td>
+          </tr>
+          <tr>
+            <td>events.html</td>
+            <td>
+              Side med info om events som skjer i en gitt uke, og interface til
+              å sette opp nye events
+            </td>
+            <td>Adrian</td>
+          </tr>
+          <tr>
+            <td>style.css</td>
+            <td>Stylesheet med felles css for hele nettsiden</td>
+            <td>Alle</td>
+          </tr>
+          <tr>
+            <td>houseworkstyle.css</td>
+            <td>Stylesheet med css til housework.html</td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>houseworkscript.js</td>
+            <td>JS script for housework.html</td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>InterestAndEvent.js</td>
+            <td>
+              JS for å lage intereste og event items for Event.html og
+              Interest.html
+            </td>
+            <td>Adrian, Artemis</td>
+          </tr>
+          <tr>
+            <td>clock.js</td>
+            <td>JS for å lage klokker for clocks.html</td>
+            <td>Vebjørn, Artemis</td>
+          </tr>
+          <tr>
+            <td>wallofshame.js</td>
+            <td>JS for å lage wallofshame elementer for wallofshame.html</td>
+            <td>Adrian, Ragnhild</td>
+          </tr>
+        </table>
+      </div>
+    </main>
+    <footer>
+      <button id="scroll-to-top">Til toppen</button>
+    </footer>
+  </body>
+  <script src="p3navbar.js"></script>
+  <script src="p3scrolltotop.js"></script>
+</html>
