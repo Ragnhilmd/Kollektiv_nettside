@@ -93,13 +93,11 @@ button svg {
     color: black;
 }
 
-#preview {
-    width: 90%;
-}
-
 #preview > *,
 #content li > * {
     margin: 0;
+
+    word-wrap: break-word;
 }
 
 #content li > h2 {
@@ -128,7 +126,7 @@ button svg {
     font-weight: 400;
 }
 
-#creation-popup {
+#constructor {
     width: 100%;
     height: 100%;
 
@@ -144,7 +142,7 @@ button svg {
     background-color: #11111166;
 }
 
-#creation-popup > div {
+#constructor > div {
     width: 90%;
     height: 80%;
     padding: 3rem;
@@ -172,11 +170,11 @@ button svg {
 #final-section > button,
 #creation-inputs > textarea,
 #creation-inputs > input {
-    margin-left: 0.1rem;
-    margin-right: 0.8rem;
+    padding: 0.4rem;
     border: none;
     border-radius: 0.3rem;
-    padding: 0.4rem;
+    margin-left: 0.1rem;
+    margin-right: 0.8rem;
 
     background-color: var(--tertiary-color);
     color: white;
@@ -185,18 +183,28 @@ button svg {
 
 #creation-inputs > textarea {
     resize: none;
+    scrollbar-color: var(--secondary-color) var(--tertiary-color);
 }
 
 #preview-box {
+    padding: 2rem;
     border-radius: 1rem;
 
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     grid-row: 1;
     grid-column: 2;
 
     background-color: var(--tertiary-color);
+    scrollbar-color: var(--secondary-color) var(--tertiary-color);
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#preview-box > h2 {
+    align-self: flex-start;
 }
 
 #final-section {

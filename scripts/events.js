@@ -1,10 +1,10 @@
 // Creation menu open and close
-document.querySelector('#open-creation').addEventListener('click', () => {
-    document.querySelector('#creation-popup').style.display = 'flex'
+document.querySelector('#open-constructor').addEventListener('click', () => {
+    document.querySelector('#constructor').style.display = 'flex'
 })
 
-document.querySelector('#creation-popup').addEventListener('click', event => {
-    let popup = document.querySelector('#creation-popup')
+document.querySelector('#constructor').addEventListener('click', event => {
+    let popup = document.querySelector('#constructor')
     if (event.target === popup) {
         popup.style.display = 'none'
     }
@@ -39,7 +39,7 @@ let endInput = document.querySelector('#end-input')
 let dateInput = document.querySelector('#date-input')
 document.querySelectorAll('.time-input').forEach(element => {
     element.addEventListener('change', () => {
-        let date = dateInput.valueAsDate
+        let date = dateTimeInput.valueAsDate
         let dateString = `${date.getDate()}.${date.getMonth()+1}.${date.getFullYear()}`
         previewTime.innerText = `${startInput.value} - ${endInput.value} | ${dateString}`
     })
