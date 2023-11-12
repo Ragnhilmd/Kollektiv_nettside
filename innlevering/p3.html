@@ -22,11 +22,95 @@
     <main>
       <div class="content-box"><h2>Dokumentdetaljer</h2></div>
       <div class="content-box"><h2>Administrative detaljer</h2></div>
-      <div class="content-box"><h2>Endringer vi har innført</h2></div>
+      <div class="content-box">
+        <h2>Endringer vi har innført</h2>
+        <p>
+          Vi endret på designet i forhold til layout, fargevalg, font, samt
+          andre småendringer. Under følger et sammendrag av disse endringene.
+        </p>
+
+        <h3>Endringer på fargervalg og font:</h3>
+        <p>
+          Da vi prøvde templatet på en nettside, fant vi fort at det ble litt
+          for mange farger. Det ble visuelt litt kaotisk. Fargene stod ikke helt
+          til hverandre, og den gule bakgrunnen spesielt fikk nettsiden til å se
+          eldre ut. Bakgrunnsfargen ble byttet til en lys blå variant av den blå
+          fargen vi allerede hadde. Den oransje navbaren ble heller blå som
+          headeren. Dette for å skape en helhet i nettsiden, der det er tydelig
+          hva som er innholdet.
+        </p>
+        <p>
+          Fonten vi hadde valgt (Courier Prime) ble dessuten en uheldig
+          konstrast til de mer moderne fargene. Derfor valgte vi heller
+          Quicksand til all fontbruk, en moderne og avrundet font som står til
+          de avrundede hjørnene på boksene.
+        </p>
+        <br />
+        <h3>Endringer på navbar:</h3>
+        <p>
+          La til et ikon og link til hjem-nettsiden øverst for å kunne navigere
+          tilbake dit, og ikoner til resten av sidene for helhetens del.
+        </p>
+        <br />
+
+        <h3>Endringer på footer:</h3>
+        <p>
+          En footer over hele bredden ga nettsiden et boksete inntrykk, og var
+          dessuten unødvendig til våre behov. Den ble tatt bort, men knappen
+          bestod.
+        </p>
+        <h3>Endringer på index.html:</h3>
+        <p>
+          Endret hero-bildet til et transparent, mer tegneserie-aktig bilde av
+          fem ansikter som skal representere kollektivbeboerene. Tanken var at
+          nettsiden nå har et mer moderne, avrundet design, og dessuten er flere
+          av sidene litt gøyale, litt useriøse. Derfor passet et tegneserieaktig
+          hero mer inn. Ansiktene har fargebobler rundt seg. Lilla- og
+          rosafargen er tatt av nettsidens øvrige farger, mens oransje, gul, og
+          grønn går igjen i table til housework. Fargene er også matchet opp til
+          personen den er avtenkt, og fargen denne personen har i
+          housework-table.
+        </p>
+        <p>
+          La h2 med navnene våre/til kollektivbeboerene øverst så de matchet til
+          ansiktet hver person var tiltenkt i hero. La til en h3 med nettsidens
+          formål, og en undertittel som forklarer hva hver side skal gjøre.
+          Navnet på hver side i navbaren ble uthevet i bold for å gjøre det
+          lettere å skille.
+        </p>
+        <h3>Endringer på housework.html:</h3>
+        <p>
+          Har avrundet tabellen i samme avrunding som resten av siden. Ukedager
+          og person-navn er utenfor fargene, for å skape et skille. Hver person
+          har egen litt lys farge, og når en celle i tabellen blir trykket på
+          (arbeidet for den dagen er gjort), endrer cellen farge til en mørkere
+          variant. Denne mørkere varianten av rosa og lilla er den egentlige
+          fargen til resten av nettsiden. Også lagt til en undertittel som
+          forklarer formålet til siden (“kryss av det du har gjort”).
+        </p>
+        <h3>Endringer på housework.js</h3>
+        <p>
+          Housework har alltid blitt laget dynamisk. Nå er hovedskriften (h2)
+          også dynamisk, og viser inneværende uke. Dette er gjort ved å lage en
+          egen funksjon som henter inn nåværende dato og første dato i
+          inneværende år, og regner ut dagene mellom disse. Deretter deler den
+          antall dager på 7 for å finne ukenummeret. Dette vises på h2 med
+          innerText. Dessuten blir selve table oppdatert ukentlig. En funksjon
+          regner ut en verdi (“kValue”) basert på ukenummeret og antall
+          husarbeidstyper. I lagelsen av table distrituberer funksjonen arbeid
+          jevnt over personene og dagene vha modulus, og skifter arbeidet i
+          neste rad basert på person og uke. Hver uke får altså hver person en
+          ny type arbeid hver dag enn de hadde forrige uke i samme ukedag.
+        </p>
+        <p>
+          Disse dynamiske endringene gir nettsiden mer funksjonalitet over tid.
+          Nettsiden blir ikke statisk.
+        </p>
+      </div>
       <div class="content-box"><h2>Endringer i organisasjonsstruktur</h2></div>
       <div class="content-box">
         <h2>Arbeidsfordeling</h2>
-        <h3>OBS utdatert, kopiert fra p2 </h3>
+        <h3>OBS utdatert, kopiert fra p2</h3>
         <table>
           <tr>
             <th>Filnavn</th>
