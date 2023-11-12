@@ -7,19 +7,21 @@ window.addEventListener("scroll", function () {
     let button = buttons[i];
 
     var form = document.getElementById("form");
+
     if (form) {
       var formStyle = getComputedStyle(form);
-
-      if (formStyle.display == "none") {
-        if (
-          document.body.scrollTop > maxScrollTop ||
-          document.documentElement.scrollTop > maxScrollTop
-        ) {
-          button.style.display = "none";
-        } else {
-          button.style.display = "block";
-        }
+      if (formStyle.display != "none") {
+        break;
       }
+    } else {
+    }
+    if (
+      document.body.scrollTop > maxScrollTop ||
+      document.documentElement.scrollTop > maxScrollTop
+    ) {
+      button.style.display = "none";
+    } else {
+      button.style.display = "block";
     }
   }
 });
