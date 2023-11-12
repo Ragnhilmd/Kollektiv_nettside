@@ -78,12 +78,15 @@ h2 {
 
 h3 {
   /*figma */
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   font-weight: 700;
   padding: 0;
   margin: 0;
 }
 
+p {
+  margin-top: 1%;
+}
 /* Footer tatt bort hvis knapp istedenfor */
 /* footer {
   width: 100%;
