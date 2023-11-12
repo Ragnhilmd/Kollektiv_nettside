@@ -110,7 +110,7 @@
       <div class="content-box"><h2>Endringer i organisasjonsstruktur</h2></div>
       <div class="content-box">
         <h2>Arbeidsfordeling</h2>
-        <h3>OBS utdatert, kopiert fra p2</h3>
+        <h3>OBS må oppdateres</h3>
         <table>
           <tr>
             <th>Filnavn</th>
@@ -126,15 +126,19 @@
           </tr>
           <tr>
             <td>index.html</td>
-            <td>Hovedsiden, med bilde, tittel og navbar.</td>
+            <td>
+              hjem-nettsiden, bestående av hero, tittel av (våre/beboernes)
+              navn, undertittel med formålet av siden, samt en beskrivelse av
+              hver undersides funksjon og formål.
+            </td>
             <td>Pernille</td>
           </tr>
           <tr>
             <td>housework.html</td>
             <td>
-              Side med tabell for fordeling av husarbeid mellom beboerne, der
-              man kan sjekke av om gjøremålene er utført, samt standard for
-              gjøremålene.
+              Side med tabell for fordeling av husarbeid mellom beboerne hver
+              uke. Man kan krysse av dersom et gjøremål er utført, og dette
+              endrer fargen til den aktuelle cellen.
             </td>
             <td>Pernille</td>
           </tr>
@@ -176,18 +180,20 @@
             <td>Adrian</td>
           </tr>
           <tr>
-            <td>style.css</td>
-            <td>Stylesheet med felles css for hele nettsiden</td>
-            <td>Alle</td>
+            <td>css/style.css</td>
+            <td>
+              Stylesheet med felles css for hele nettsiden. Adrian lagde til
+              første innlevering, har blitt endret mye på siden da av Pernille.
+            </td>
+            <td>Pernille (og Adrian)</td>
           </tr>
           <tr>
-            <td>houseworkstyle.css</td>
-            <td>Stylesheet med css til housework.html</td>
-            <td>Pernille</td>
-          </tr>
-          <tr>
-            <td>houseworkscript.js</td>
-            <td>JS script for housework.html</td>
+            <td>scripts/houseworkscript.js</td>
+            <td>
+              JS script for housework.html. Lager table til housework.html
+              dynamisk, og oppdaterer dette hver uke med ny, jevn
+              arbeidsfordeling.
+            </td>
             <td>Pernille</td>
           </tr>
           <tr>
@@ -207,6 +213,45 @@
             <td>wallofshame.js</td>
             <td>JS for å lage wallofshame elementer for wallofshame.html</td>
             <td>Adrian, Ragnhild</td>
+          </tr>
+          <tr>
+            <td>scripts/navbar.js</td>
+            <td>JS for å gi alle sider med link hit, navbaren.</td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>DERSOM SKAL BRUKES ? scripts/hidebtnopenform.js</td>
+            <td>
+              JS for å skjule tidssorterings-knappene når det skal lages et nytt
+              innlegg. Når formen til å lage et nytt innlegg lukkes, vises
+              knappene igjen.
+            </td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>DERSOM SKAL BRUKES ? scripts/hidebtnscroll.js</td>
+            <td>
+              JS for å la content (når det er stort nok) scrolle over
+              tidssorterings-knappene, så de forsvinner bak. Når knappene er bak
+              første innlegg, forsvinner de. Dersom form for å lage nytt innlegg
+              er åpen, synes ikke knappene selv om man scroller. Knappene vises
+              igjen når man kommer til toppen.
+            </td>
+            <td>Pernille</td>
+          </tr>
+          <tr>
+            <td>
+              DERSOM SKAL BRUKES ? OG FUNGERER BEDRE scripts/scrolltotop.js
+            </td>
+            <td>
+              JS for sidene med scroll-to-top knapp i en footer. (Kun sidene der
+              content kan tenke å overskride viewporten). Sjekker høyden til
+              viewport, samt hvor langt brukeren har scrollet, for å beregne om
+              man er ved bunnen. Da vises knappen. Før dette vises ikke knappen.
+              Når knappen trykkes på, går man automatisk til toppen av nettsiden
+              igjen før scrolling ved å sette ScrollTop til body lik null.
+            </td>
+            <td>Pernille</td>
           </tr>
         </table>
       </div>
