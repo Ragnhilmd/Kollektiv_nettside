@@ -194,7 +194,7 @@ h3 {
 }
 
 #scroll-to-top {
-  display: hidden;
+  display: none;
   position: fixed;
   right: var(--content-side-padding);
   bottom: 3%;
@@ -207,6 +207,10 @@ button {
   width: 10%;
   height: 8%;
   cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.95);
 }
 
 /* Housework */
