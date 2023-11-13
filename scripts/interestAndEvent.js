@@ -145,19 +145,6 @@ let sortedByPostDate = [];
 let sortedByDate = [];
 
 
-const contentUl = document.querySelector("#content");
-const constructorDiv = document.querySelector("#constructor");
-const descriptionInput = document.querySelector("#description-input");
-
-const imgSelector = document.querySelector("#img");
-
-const titleInput = document.querySelector("#title-input");
-const placeInput = document.querySelector("#place-input");
-const startTimeInput = document.querySelector("#start-input");
-const endTimeInput = document.querySelector("#end-input");
-const dateTimeInput = document.querySelector("#date-input");
-
-
 constructorDiv.style.display = "none";  // TODO: Should be in CSS-file instead. Has been done in events at least
 let show = false;  // NOTE: Could just check display instead
 
@@ -175,7 +162,7 @@ openConstructorButton.addEventListener("click", () => {  // NOTE: And technicall
 
 const constructButton = document.querySelector("#construct-button");
 constructButton.addEventListener("click", () => {
-    if (dateTimeInput === null) {
+    if (dateInput === null) {
         makeInterest(descriptionInput.value);
         imgSelector.value = null;
         
@@ -185,14 +172,14 @@ constructButton.addEventListener("click", () => {
             placeInput.value,
             startTimeInput,
             endTimeInput,
-            dateTimeInput,
+            dateInput,
             descriptionInput.value
         )
         titleInput.value = "";
         placeInput.value = "";
         startTimeInput.value = "";
         endTimeInput.value = "";
-        dateTimeInput.value = "";
+        dateInput.value = "";
     }
     show = false;
     descriptionInput.value = "";

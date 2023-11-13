@@ -87,6 +87,7 @@ button svg {
 
     display: grid;
     grid-template-columns: 1fr 1fr;
+    /* grid-template-rows: auto auto auto; */
     gap: 0.5rem;
 
     background-color: var(--secondary-color);
@@ -97,7 +98,9 @@ button svg {
 #content li > * {
     margin: 0;
 
-    word-wrap: break-word;
+    /* word-wrap: break-word; */
+    overflow-wrap: break-word;
+    overflow: hidden;
 }
 
 #content li > h2 {
@@ -126,7 +129,7 @@ button svg {
     font-weight: 400;
 }
 
-#constructor {
+#creation-popup {
     width: 100%;
     height: 100%;
 
@@ -142,7 +145,7 @@ button svg {
     background-color: #11111166;
 }
 
-#constructor > div {
+#creation-popup > div {
     width: 90%;
     height: 80%;
     padding: 3rem;
@@ -150,17 +153,21 @@ button svg {
 
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    gap: 0.5rem;
+    grid-template-rows: 2fr 1fr;
+    gap: 2rem;
 
     background-color: var(--secondary-color);
     color: white;
     font-weight: bold;
+    scrollbar-color: var(--tertiary-color) var(--secondary-color);
 }
 
 #creation-inputs {
     grid-column: 1;
     grid-row: span 2;
+
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 #creation-inputs > h1 {
@@ -210,14 +217,17 @@ button svg {
 #final-section {
     position: relative;
 
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 1rem;
     grid-row: 2;
     grid-column: 2;
 }
 
 #final-section > button {
-    position: absolute;
-    bottom: 0;
-    right: 0;
+    height: fit-content;
+    margin: 0;
 
     font-size: 1.4rem;
 }
