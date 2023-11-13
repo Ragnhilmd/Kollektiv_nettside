@@ -36,12 +36,12 @@ let dateInput = document.querySelector('#date-input')
 let previewTime = document.querySelector('#preview > .time')
 function createDateString(start, end, date) {
     if (date === null && (start || end)) {  // Only used by preview
-        return `${start} - ${end}`
+        return `${start}\xA0-\xA0${end}`
     }
 
     let dateString = `${date.getDate()}.${date.getMonth()+1}.${date.getFullYear()}`
     if (start || end) {
-        return `${start} - ${end} | ${dateString}`
+        return `${start}\xA0-\xA0${end} | ${dateString}`
     }
     else {
         return `${dateString}`
