@@ -12,8 +12,6 @@ window.addEventListener("scroll", function () {
     "container-dynamic-content"
   );
   let main = document.querySelector("main");
-  console.log(main.offsetHeight);
-  console.log(window.innerHeight + window.scrollY);
 
   if (containerDynamicContent) {
     if (
