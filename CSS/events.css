@@ -90,7 +90,7 @@ button svg {
 
     display: grid;
     grid-template-columns: 1fr 1fr;
-    /* grid-template-rows: auto auto auto; */
+    grid-template-rows: auto auto auto 1fr;
     gap: 0.5rem;
 
     background-color: var(--secondary-color);
@@ -101,7 +101,6 @@ button svg {
 #content li > * {
     margin: 0;
 
-    /* word-wrap: break-word; */
     overflow-wrap: break-word;
     overflow: hidden;
 }
@@ -127,7 +126,7 @@ button svg {
 
 .description {
     grid-column: 2;
-    grid-row: 1 / span 3;
+    grid-row: 1 / span 4;
 
     font-weight: 400;
 }
@@ -156,7 +155,7 @@ button svg {
 
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 2fr 1fr;
+    grid-template-rows: 1fr auto;
     gap: 2rem;
 
     background-color: var(--secondary-color);
@@ -199,10 +198,7 @@ button svg {
     padding: 2rem;
     border-radius: 1rem;
 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    display: block;
     grid-row: 1;
     grid-column: 2;
 
