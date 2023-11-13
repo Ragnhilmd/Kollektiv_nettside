@@ -209,6 +209,10 @@ button {
   cursor: pointer;
 }
 
+button:hover {
+  filter: brightness(0.95);
+}
+
 /* Housework */
 
 table {
