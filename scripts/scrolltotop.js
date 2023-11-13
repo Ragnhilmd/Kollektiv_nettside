@@ -13,7 +13,7 @@ window.addEventListener("scroll", function () {
   );
   let main = document.querySelector("main");
 
-  if (containerDynamicContent) {
+  if (containerDynamicContent != null) {
     if (
       window.innerHeight + window.scrollY >=
       containerDynamicContent.offsetHeight
