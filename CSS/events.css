@@ -51,8 +51,11 @@ button svg {
 }
 
 #invert-sort {
-    position: relative;
     margin-right: 0.8rem;
+
+    position: relative;
+
+    z-index: -1;
 }
 
 #invert-sort::after {
@@ -166,8 +169,7 @@ button svg {
     grid-column: 1;
     grid-row: span 2;
 
-    overflow-x: hidden;
-    overflow-y: auto;
+    overflow: hidden auto;
 }
 
 #creation-inputs > h1 {
@@ -206,8 +208,7 @@ button svg {
 
     background-color: var(--tertiary-color);
     scrollbar-color: var(--secondary-color) var(--tertiary-color);
-    overflow-y: auto;
-    overflow-x: hidden;
+    overflow: hidden auto;
 }
 
 #preview-box > h2 {
