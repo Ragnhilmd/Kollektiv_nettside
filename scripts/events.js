@@ -69,7 +69,11 @@ function createEvent(title, place, start, end, date, description) {
     eventLi.appendChild(placeElement)
 
     let dateAndTime = document.createElement("p")
-    dateAndTime.textContent = createDateString(start, end, date)
+    dateAndTime.textContent = createDateString(start, end, date.valueAsDate)
+    if (start === '') {
+        start = '00:00'
+    }
+    dateAndTime.dataset.time = new Date(`${date.value}T${start}`).getTime()
     dateAndTime.classList.add("time")
     eventLi.appendChild(dateAndTime)
 
@@ -90,6 +94,7 @@ function clearInputs() {
     creationInputs.forEach(element => {
         element.value = ''
     })
+    document.querySelector('#creation-inputs').scrollTop = 0
     previewText.forEach(element => {
         element.innerText = ""
     })
@@ -114,7 +119,7 @@ createEventButton.addEventListener('click', () => {
         placeInput.value,
         startInput.value,
         endInput.value,
-        dateInput.valueAsDate,
+        dateInput,
         descriptionInput.value
     )
 
@@ -123,3 +128,7 @@ createEventButton.addEventListener('click', () => {
 })
 
 document.querySelector('#reset-button').addEventListener('click', clearInputs)
+
+
+// Sorting
+
