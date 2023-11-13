@@ -8,9 +8,27 @@ scrollToTopButton.addEventListener("click", function () {
 //https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
 
 window.addEventListener("scroll", function () {
-  if (window.innerHeight + window.scrollY >= document.body.offsetHeight) {
-    scrollToTopButton.style.display = "block";
+  let containerDynamicContent = document.getElementById(
+    "container-dynamic-content"
+  );
+  let main = document.querySelector("main");
+  console.log(main.offsetHeight);
+  console.log(window.innerHeight + window.scrollY);
+
+  if (containerDynamicContent) {
+    if (
+      window.innerHeight + window.scrollY >=
+      containerDynamicContent.offsetHeight
+    ) {
+      scrollToTopButton.style.display = "block";
+    } else {
+      scrollToTopButton.style.display = "none";
+    }
   } else {
-    scrollToTopButton.style.display = "none";
+    if (window.innerHeight + window.scrollY >= main.offsetHeight) {
+      scrollToTopButton.style.display = "block";
+    } else {
+      scrollToTopButton.style.display = "none";
+    }
   }
 });
