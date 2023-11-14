@@ -473,3 +473,114 @@ tr:last-child > td:last-child {
 
 /* .scroll-container {
 } */
+
+/* Clocks */
+
+.topButtons {
+  margin: 5px;
+  width: 100px;
+  height: 50px;
+}
+
+.clockTextAttribute {
+  margin: 10px;
+  text-align: center;
+} 
+
+.clockButtonAttribute {
+  margin-left: 45%;
+  color: white;
+  width: 100px;
+  height: 50px;
+}
+
+#newClock {
+  float: right;
+}
+
+
+/* Interest */
+
+.c-info {
+  margin-bottom: 0px;
+}
+
+.interestImg {
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  width: 150px;
+  height: 150px;
+  border-radius: 15px;
+  padding: 0px
+}
+
+.interest-box {
+  min-height: 150px;
+}
+
+.applyButton {
+  position: absolute;
+  top: 50px;
+  right: 200px;
+  color: white;
+  width: 50px;
+  height: 50px;
+}
+
+.topButtons {
+  margin: 5px;
+  width: 100px;
+  height: 50px;
+}
+
+.rightMargin {
+  margin-right: 250px;
+}
+
+#openConstructor {
+  float: right;
+}
+
+#constructButton {
+  margin-top: 16px;
+  color: white;
+}
+
+
+#descriptionInput {
+  width: 80%;
+}
+
+#errorMessage {
+  display: none;
+}
+
+#constructor {
+  display: none;
+}
+
+/* clocks and interest */
+
+.deleteButton {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  height: 20px;
+  width: 20px;
+  color: white;
+}
+
+.icons {
+  height: 40px;
+  width: 40px;
+  fill: white;
+}
+
+#content {
+  list-style: none;
+  padding-left: 0px;
+}
+
+
+
