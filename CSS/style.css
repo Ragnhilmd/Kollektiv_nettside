@@ -509,7 +509,7 @@ tr:last-child > td:last-child {
 .clockTextAttribute {
   margin: 10px;
   text-align: center;
-} 
+}
 
 .clockButtonAttribute {
   margin-left: 45%;
@@ -521,7 +521,6 @@ tr:last-child > td:last-child {
 #newClock {
   float: right;
 }
-
 
 /* Interest */
 
@@ -536,7 +535,7 @@ tr:last-child > td:last-child {
   width: 150px;
   height: 150px;
   border-radius: 15px;
-  padding: 0px
+  padding: 0px;
 }
 
 .interest-box {
@@ -565,7 +564,6 @@ tr:last-child > td:last-child {
   margin-top: 16px;
   color: white;
 }
-
 
 #descriptionInput {
   width: 80%;
@@ -618,11 +616,3 @@ input[type=file]::file-selector-button {
   list-style: none;
   padding-left: 0px;
 }
-
-.topButtons {
-  margin: 5px;
-  width: 100px;
-  height: 50px;
-}
-
-
