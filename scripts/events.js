@@ -59,30 +59,34 @@ let contentUl = document.querySelector('#content')
 let constructorDiv = document.querySelector('#creation-popup')
 let createEventButton = document.querySelector('#create-button')
 let creationInputs = document.querySelectorAll('#creation-inputs > :not(h1)')
+let resetButton = document.querySelector('#reset-button')
 
-function createEvent(title, place, start, end, date, description) {
+function createEvent(event) {
+    event.preventDefault()
+
     let eventLi = document.createElement("li")
 
     let titleElement = document.createElement("h2")
-    titleElement.textContent = title
+    titleElement.textContent = titleInput.value
     eventLi.appendChild(titleElement)
 
     let placeElement = document.createElement("p")
-    placeElement.textContent = place
+    placeElement.textContent = placeInput.value
     placeElement.classList.add("place")
     eventLi.appendChild(placeElement)
 
     let dateAndTime = document.createElement("p")
-    dateAndTime.textContent = createDateString(start, end, date.valueAsDate)
+    let start = startInput.value
+    dateAndTime.textContent = createDateString(start, endInput.value, dateInput.valueAsDate)
     if (start === '') {
         start = '00:00'
     }
-    dateAndTime.dataset.time = new Date(`${date.value}T${start}`).getTime()
+    dateAndTime.dataset.time = new Date(`${dateInput.value}T${start}`).getTime()
     dateAndTime.classList.add("time")
     eventLi.appendChild(dateAndTime)
 
     let descriptionElement = document.createElement("p")
-    descriptionElement.textContent = description
+    descriptionElement.textContent = descriptionInput.value
     descriptionElement.classList.add("description")
     eventLi.appendChild(descriptionElement)
 
@@ -91,47 +95,21 @@ function createEvent(title, place, start, end, date, description) {
     // addToSortedByDate(eventLi, date, start, end)
     // sortedByPostDate.splice(0, 0, eventLi)
     contentUl.prepend(eventLi)
+
+    resetButton.click()
+    creationPopup.style.display = ''
 }
+document.querySelector('#creation-form').addEventListener('submit', createEvent)
 
 let previewText = document.querySelectorAll("#preview > *")
 function clearInputs() {
-    creationInputs.forEach(element => {
-        element.value = ''
-    })
     document.querySelector('#creation-inputs').scrollTop = 0
     previewText.forEach(element => {
         element.innerText = ""
     })
 }
 
-createEventButton.addEventListener('click', () => {
-    if (!titleInput.value) {
-        alert('Du må oppgi en tittel!')
-        return
-    }
-    if (!placeInput.value) {
-        alert('Du må oppgi et sted!')
-        return
-    }
-    if (!dateInput.value) {
-        alert('Du må oppgi en dato!')
-        return
-    }
-
-    createEvent(
-        titleInput.value,
-        placeInput.value,
-        startInput.value,
-        endInput.value,
-        dateInput,
-        descriptionInput.value
-    )
-
-    clearInputs()
-    creationPopup.style.display = ''
-})
-
-document.querySelector('#reset-button').addEventListener('click', clearInputs)
+resetButton.addEventListener('click', clearInputs)
 
 
 // Sorting

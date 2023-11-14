@@ -13,10 +13,16 @@ button {
     background-color: var(--tertiary-color);
 }
 
+input[type="submit"]:hover,
+input[type="reset"]:hover,
 button:hover {
     filter: brightness(90%);
 }
 
+input[type="submit"]:active,
+input[type="reset"]:active,
+input[type="submit"]:focus-visible,
+input[type="reset"]:focus-visible,
 button:active,
 button:focus-visible
 {
@@ -147,7 +153,7 @@ button svg {
     background-color: #11111166;
 }
 
-#creation-popup > div {
+#creation-form {
     width: 90%;
     height: 80%;
     padding: 3rem;
@@ -175,7 +181,7 @@ button svg {
     padding-left: 0;
 }
 
-#final-section > button,
+#final-section > input,
 #creation-inputs > textarea,
 #creation-inputs > input {
     padding: 0.4rem;
@@ -227,7 +233,7 @@ button svg {
     grid-column: 2;
 }
 
-#final-section > button {
+#final-section > input {
     height: fit-content;
     margin: 0;
 
@@ -235,7 +241,7 @@ button svg {
 }
 
 @media screen and (max-width: 1100px) {
-    #creation-popup > div {
+    #creation-form {
         display: flex;
         flex-direction: column;
 

@@ -85,20 +85,20 @@
         </main>
 
         <div id="creation-popup">
-            <div>
+            <form id="creation-form">
                 <div id="creation-inputs">
                     <h1>Lag en ny hendelse</h1><br>
-                    Tittel: <input type="text" name="title" id="title-input">
+                    <label for="title-input">Tittel: </label><input required type="text" name="title" id="title-input">
                     <br><br>
-                    Sted: <input type="text" name="place" id="place-input">
+                    <label for="place-input">Sted: </label><input required type="text" name="place" id="place-input">
                     <br><br>
-                    Start: <input type="time" name="start" id="start-input" class="time-input">
+                    <label for="start-input">Start: </label><input type="time" name="start" id="start-input" class="time-input">
                     <br class="time-input-br"><br class="time-input-br">
-                    Slutt: <input type="time" name="slutt" id="end-input" class="time-input">
+                    <label for="end-input">Slutt: </label><input type="time" name="end" id="end-input" class="time-input">
                     <div class="time-input-br"><br><br></div>
-                    Dato: <input type="date" name="date" id="date-input" class="time-input">
+                    <label for="date-input">Dato: </label><input required type="date" name="date" id="date-input" class="time-input">
                     <br><br>
-                    Beskrivelse: <br>
+                    <label for="description-input">Beskrivelse: </label><br>
                     <textarea name="description" id="description-input" cols="30" rows="10" placeholder="En koselig hendelse"></textarea>
                 </div>
 
@@ -113,10 +113,10 @@
                 </div>
 
                 <div id="final-section">
-                    <button id="reset-button">Reset</button>
-                    <button id="create-button">Lag hendelse</button>
+                    <input type="reset" id="reset-button" value="Reset">
+                    <input type="submit" id="create-button" value="Lag hendelse">
                 </div>
-            </div>
+            </form>
         </div>
 
         <footer>

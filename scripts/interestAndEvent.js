@@ -1,4 +1,4 @@
-function makeEvent(title, place, startTime, endTime, date, description) {
+function createEvent(title, place, startTime, endTime, date, description) {
     let eventLi = document.createElement("li");
 
     let titleElement = document.createElement("h2");
@@ -167,7 +167,7 @@ constructButton.addEventListener("click", () => {
         imgSelector.value = null;
         
     } else {
-        makeEvent(
+        createEvent(
             titleInput.value,
             placeInput.value,
             startTimeInput,
