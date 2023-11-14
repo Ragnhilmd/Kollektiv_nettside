@@ -506,16 +506,16 @@ tr:last-child > td:last-child {
 
 /* Clocks */
 
-.topButtons {
+/* .topButtons {
   margin: 5px;
   width: 100px;
   height: 50px;
-}
+} */
 
 .clockTextAttribute {
   margin: 10px;
   text-align: center;
-} 
+}
 
 .clockButtonAttribute {
   margin-left: 45%;
@@ -527,7 +527,6 @@ tr:last-child > td:last-child {
 #newClock {
   float: right;
 }
-
 
 /* Interest */
 
@@ -542,7 +541,7 @@ tr:last-child > td:last-child {
   width: 150px;
   height: 150px;
   border-radius: 15px;
-  padding: 0px
+  padding: 0px;
 }
 
 .interest-box {
@@ -558,10 +557,40 @@ tr:last-child > td:last-child {
   height: 50px;
 }
 
-.topButtons {
+/* .topButtons {
   margin: 5px;
   width: 100px;
   height: 50px;
+} */
+
+#newClock {
+  position: fixed;
+  top: 15%;
+  right: var(--content-side-padding);
+}
+
+#short {
+  position: fixed;
+  top: 15%;
+  left: calc(var(--navbar-width) + var(--content-side-padding));
+}
+
+#longest {
+  position: fixed;
+  top: 15%;
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 11em);
+}
+
+#newest {
+  position: fixed;
+  top: 15%;
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 22em);
+}
+
+#oldest {
+  position: fixed;
+  top: 15%;
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 33em);
 }
 
 .rightMargin {
@@ -576,7 +605,6 @@ tr:last-child > td:last-child {
   margin-top: 16px;
   color: white;
 }
-
 
 #descriptionInput {
   width: 80%;
@@ -611,6 +639,3 @@ tr:last-child > td:last-child {
   list-style: none;
   padding-left: 0px;
 }
-
-
-
