@@ -157,11 +157,58 @@
           Disse dynamiske endringene gir nettsiden mer funksjonalitet over tid.
           Nettsiden blir ikke statisk.
         </p>
+        <h3>Endringer på interest.html</h3>
+        <p>
+          De viktigste forandringene er at det nå er lagt til et panel for å 
+          lage nye innlegg på siden. Denne var ikke vist tidligere da vi ikke 
+          var sikre på hvordan dette ville løses før forrige innlevering. Panelet 
+          er heller ikke konstant synlig da dets display-verdi er noe frem til 
+          brukeren bestemmer seg for å lage et innlegg. Ellers er de fleste 
+          forandringene annen bruk av ikoner i forsøk på å gjøre siden så navigerbar 
+          som mulig og bytte farger til den nye fargepaletten.
+        </p>
+        <h3>endring på clocks.html</h3>
+        <p>
+          Den viktigste forandringen i clocks.html er at det ikke lenger er 
+          mulig å sortere etter text. Denne funksjonaliteten ble bestemt kuttet 
+          da det ikke virket hensiktsmessig for siden. Det er også lagt til 
+          funksjonalitet for å sortere etter tiden siden klokken ble opprettet. 
+          Det er da i denne inkarnasjonen av siden mulig å sortere etter 
+          opprettelsesdato og foreløpig tid på timeren.
+        </p>
+        <h3>Endring på interestAndEvent.js</h3>
+        <p>Den ble splittet i to interest.js og events.js da det ble for rotete 
+          å holde den som en. Dette betyr at noe funksjonalitet som kanskje kunne 
+          ha blitt gjort av samme fyll heller er fordelt. Men vi mener denne 
+          splitten gjør prosjektet mer lesbart og fjernet flere mindre problemer 
+          vi møtte på under utformingen av denne filen 
+        </p>
       </div>
       <div class="content-box"><h2>Endringer i organisasjonsstruktur</h2></div>
       <div class="content-box">
         <h2>Arbeidsfordeling</h2>
+        <h3>Modularitets Kravet</h3>
+        <p>
+          For å unngå repetitive kode har vi plassert elementer som repeteres 
+          fra side til side, det er da i hovedsak snakk om navbar og footer. 
+          Disse har blitt arbeidet på av Adrian og Pernille.
+        </p>
+        <p>
+          Vi har så mye som mulig av stylingen vår i vår CSS stylesheet. Dette 
+          ligger i CSS/style.css her var det Adrian og Pernille som definerte 
+          generell styling som vi har brukt. Stylingen vi trengte foruten dette 
+          'har vært ansvar for hver enkelt å legge til i vår css-fil. Du kan 
+          følgelig se hvem som har lagt til hva ved å sjekke hvilken side det 
+          er relevant for.
+        </p>
+        <p>
+          Alle våre javascript funksjoner er definert i javascript-filene i 
+          script/ du kan se hvem som har arbeidet på dem ved å sjekke tabellen 
+          under.
+        </p>
+
         <h3>OBS må oppdateres</h3>
+        
         <table>
           <tr>
             <th>Filnavn</th>
@@ -238,26 +285,26 @@
             <td>Pernille</td>
           </tr>
           <tr>
-            <td>interest.js</td>
+            <td>scripts/interest.js</td>
             <td>
               JS for å lage interesse oppslag og for å holde dem sortert
             </td>
             <td>Artemis</td>
           </tr>
           <tr>
-            <td>events.js</td>
+            <td>scripts/events.js</td>
             <td>
               js for å lage event oppslag og for å holde dem sortert
             </td>
             <td>Adrian</td>
           </tr>
           <tr>
-            <td>clock.js</td>
+            <td>scripts/clock.js</td>
             <td>JS for å lage klokker for clocks.html</td>
             <td>Vebjørn, Artemis</td>
           </tr>
           <tr>
-            <td>wallofshame.js</td>
+            <td>scripts/wallofshame.js</td>
             <td>JS for å lage wallofshame elementer for wallofshame.html</td>
             <td>Adrian, Ragnhild</td>
           </tr>
