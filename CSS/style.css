@@ -13,6 +13,7 @@
   --navbar-item-tilt: 3deg;
   /* --footer-height: 12em; hvis vi endret footeren til en knapp */
   --content-side-padding: 5vw;
+  --top-bottom-padding: 2vh;
 
   --font-family: "Quicksand", sans-serif;
 
@@ -49,6 +50,7 @@ header {
   top: 0; /*p2work*/
   margin: 0;
   z-index: 2;
+  min-width: 380px;
 }
 
 h1 {
@@ -66,12 +68,12 @@ h1 > a {
 }
 
 main {
-  padding: 2% var(--content-side-padding);
+  padding: var(--top-bottom-padding) var(--content-side-padding);
 }
 
 h2 {
   /*figma */
-  font-size: 1.8rem;
+  font-size: 1.4rem;
   font-weight: 600;
   margin: 0;
 }
@@ -101,20 +103,32 @@ h3 {
   /*figma, responsive*/
   background-color: var(--secondary-color);
   border-radius: var(--border-radius);
-  padding: 3%;
-  margin-top: 3%;
-  /* margin-top: 20px; */
+  margin-top: 3vh;
+  padding: 4vmin;
+  padding-bottom: 8vmin;
   box-shadow: 0px 0px 10px 2px #2b2f7b66;
   z-index: 1;
   position: relative;
+  min-width: 350px;
 }
 
 .content-box:first-child {
-  margin-top: 6%;
+  margin-top: calc(var(--top-bottom-padding) + 11vh);
 }
+
 .content-box:last-child {
-  margin-bottom: 5%;
+  margin-bottom: calc(var(--top-bottom-padding) + 11vh);
 }
+
+@media screen and (max-width: 330px) {
+  .content-box:first-child {
+    margin-top: 80%;
+  }
+  .content-box:last-child {
+    margin-bottom: 5%;
+  }
+}
+
 #navbar {
   width: var(--navbar-width);
   height: 100%; /* responsive */
@@ -193,13 +207,6 @@ h3 {
   }
 }
 
-#scroll-to-top {
-  display: none;
-  position: fixed;
-  right: var(--content-side-padding);
-  bottom: 3%;
-}
-
 button {
   background-color: var(--tertiary-color);
   border: none;
@@ -207,10 +214,19 @@ button {
   width: 10%;
   height: 8%;
   cursor: pointer;
+  min-width: 70px;
 }
 
 button:hover {
   filter: brightness(0.95);
+}
+
+#scroll-to-top {
+  display: none;
+  position: fixed;
+  right: var(--content-side-padding);
+  bottom: 3%;
+  min-width: 100px;
 }
 
 /* Housework */
@@ -438,7 +454,6 @@ tr:last-child > td:last-child {
 }
 
 .imageBox {
-  flex-grow: 1;
   display: flex;
   justify-content: center;
 }
@@ -448,61 +463,69 @@ tr:last-child > td:last-child {
 }
 
 .dateBox {
+  position: absolute;
+  right: var(--content-side-padding);
+  top: 0;
   flex-grow: 1;
   display: flex;
   justify-content: center;
 }
 
 .postImg {
-  height: 150px;
-  width: 150px;
-  border-radius: 15px;
-  padding: 5px;
+  height: 20vmin;
+  width: 20vmin;
+  border-radius: var(--border-radius);
+  margin-right: 4vmin;
 }
 
 .nameDisplay {
+  font-size: 1em;
   position: absolute;
-  padding: 15px;
-  padding-top: 130px;
+  padding: 0;
+  margin: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 26vmin;
+  left: 14vmin;
 }
 
 .postTitle {
   position: absolute;
 }
+
 .timeStamp {
   position: absolute;
 }
+
 .textBody {
   position: absolute;
   top: 35px;
 }
 
-#timeSortButton {
+.hidebtn {
   position: fixed;
   top: 15%;
+  min-width: 70px;
+}
+
+#timeSortButton {
   left: calc(var(--navbar-width) + var(--content-side-padding));
 }
 
 #reverseSortButton {
-  position: fixed;
-  top: 15%;
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 11em);
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 13vw);
 }
 
 #testbutton {
-  position: fixed;
-  top: 15%;
   right: var(--content-side-padding);
 }
 
-/* @media only screen and (max-width: 670px) {
-  #buttonContainer > button {
-    width: 10%;
+@media only screen and (max-width: 600px) {
+  #reverseSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 80px);
   }
-} */
-
-/* .scroll-container {
-} */
+}
 
 /* Clocks */
 
