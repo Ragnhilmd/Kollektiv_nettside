@@ -590,6 +590,9 @@ input[type=file]::file-selector-button {
   color: white;
   background-color: var(--tertiary-color);
   border: 0px;
+  border-radius: var(--border-radius);
+  padding-left: 10px;
+  padding-right: 10px;
 }
 
 
