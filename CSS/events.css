@@ -1,3 +1,7 @@
+header {
+    z-index: 1;
+}
+
 ul {
     padding: 0;
 }
@@ -60,8 +64,6 @@ button svg {
     margin-right: 0.8rem;
 
     position: relative;
-
-    z-index: -1;
 }
 
 #invert-sort::after {

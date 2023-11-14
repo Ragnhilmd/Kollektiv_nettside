@@ -55,7 +55,7 @@ document.querySelectorAll('.time-input').forEach(element => {
 
 
 // Creation
-let contentUl = document.querySelector('#content')
+let contentList = document.querySelector('#content')
 let constructorDiv = document.querySelector('#creation-popup')
 let createEventButton = document.querySelector('#create-button')
 let creationInputs = document.querySelectorAll('#creation-inputs > :not(h1)')
@@ -94,7 +94,7 @@ function createEvent(event) {
 
     // addToSortedByDate(eventLi, date, start, end)
     // sortedByPostDate.splice(0, 0, eventLi)
-    contentUl.prepend(eventLi)
+    contentList.prepend(eventLi)
 
     resetButton.click()
     creationPopup.style.display = ''
@@ -113,4 +113,47 @@ resetButton.addEventListener('click', clearInputs)
 
 
 // Sorting
+function invertContent() {
+    Array.from(contentList.children).forEach(element => {
+        contentList.prepend(element)
+    })
+    
+    /* for (let i = 0; i < contentList.childElementCount; i++) {
+        contentList.prepend(contentList.children[i])
+    } */
 
+    /* for (let element of contentList.children) {
+        contentList.prepend(element)
+    } */
+}
+document.querySelector('#invert-sort').addEventListener('click', invertContent)
+
+function sortContentByDate() {
+    let elements = Array.from(contentList.children)
+    elements.sort((a, b) => {
+        return a.querySelector('.time').dataset.time - b.querySelector('.time').dataset.time
+    })
+    elements.forEach(element => {
+        contentList.appendChild(element)
+    })
+}
+document.querySelector('#date-sort').addEventListener('click', sortContentByDate)
+
+function sortContentByTitle() {
+    let elements = Array.from(contentList.children)
+    elements.sort((a, b) => {
+        a = a.querySelector('h2').innerText
+        b = b.querySelector('h2').innerText
+        if (a < b) {
+            return -1
+        }
+        if (a > b) {
+            return 1
+        }
+        return 0
+    })
+    elements.forEach(element => {
+        contentList.appendChild(element)
+    })
+}
+document.querySelector('#title-sort').addEventListener('click', sortContentByTitle)

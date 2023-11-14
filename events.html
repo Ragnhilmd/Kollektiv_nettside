@@ -30,19 +30,19 @@
             <div id="top">
                 <ul id="sorting">
                     <li>
-                        <button id="invert-sort">inv</button>
+                        <button id="invert-sort">inv</button>  <!-- Should maybe be a toggle -->
                     </li>
                     <li>
-                        <button id="date-sort">date</button>
+                        <button type="button" id="date-sort">date</button>
                     </li>
                     <li>
-                        <button id="name-sort">abc</button>
+                        <button type="button" id="title-sort">abc</button>
                     </li>
                 </ul>
 
                 <ul id="creation-options">
                     <li>
-                        <button id="open-creation-popup">
+                        <button id="open-creation-popup">  <!-- Needs some aria description -->
                             <svg xmlns="http://www.w3.org/2000/svg" height="2em" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/></svg>
                         </button>
                     </li>
@@ -59,7 +59,6 @@
                 <li>
                     <h2>Filmkveld</h2>
                     <p class="place">Stua</p>
-    word-wrap: normal;
                     <p class="time" data-time="1703354400000">19:00&nbsp-&nbsp21:00 | 23.12.2023</p>
                     <p class="description">Det blir Wall-E med popkorn og annen snop.</p>
                 </li>
@@ -120,7 +119,7 @@
         </div>
 
         <footer>
-            <button id="scroll-to-top">Til toppen</button>
+            <button type="button" id="scroll-to-top">Til toppen</button>
         </footer>
 
         <script src="scripts/navbar.js"></script>
