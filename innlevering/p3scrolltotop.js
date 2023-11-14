@@ -8,8 +8,8 @@ scrollToTopButton.addEventListener("click", function () {
 //https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
 
 window.addEventListener("scroll", function () {
-  console.log("1", window.innerHeight + window.scrollY);
-  console.log("2", document.body.offsetHeight);
+  //console.log("1", window.innerHeight + window.scrollY);
+  //console.log("2", document.body.offsetHeight);
   if (window.innerHeight + window.scrollY >= document.body.offsetHeight) {
     scrollToTopButton.style.display = "block";
   } else {
