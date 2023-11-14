@@ -113,12 +113,13 @@ resetButton.addEventListener('click', clearInputs)
 
 
 // Sorting
+let invertSort = document.querySelector('#invert-sort')
 function invertContent() {
     Array.from(contentList.children).forEach(element => {
         contentList.prepend(element)
     })
     
-    /* for (let i = 0; i < contentList.childElementCount; i++) {
+    /* for (let i = 0; i < contentList.childElementCount; i++) {  // NOTE: Should be removed later
         contentList.prepend(contentList.children[i])
     } */
 
@@ -126,7 +127,6 @@ function invertContent() {
         contentList.prepend(element)
     } */
 }
-document.querySelector('#invert-sort').addEventListener('click', invertContent)
 
 function sortContentByDate() {
     let elements = Array.from(contentList.children)
@@ -136,14 +136,18 @@ function sortContentByDate() {
     elements.forEach(element => {
         contentList.appendChild(element)
     })
+
+    if (invertSort.checked) {
+        invertContent()
+    }
 }
 document.querySelector('#date-sort').addEventListener('click', sortContentByDate)
 
 function sortContentByTitle() {
     let elements = Array.from(contentList.children)
     elements.sort((a, b) => {
-        a = a.querySelector('h2').innerText
-        b = b.querySelector('h2').innerText
+        a = a.querySelector('h2').innerText.toLowerCase()
+        b = b.querySelector('h2').innerText.toLowerCase()
         if (a < b) {
             return -1
         }
@@ -155,5 +159,9 @@ function sortContentByTitle() {
     elements.forEach(element => {
         contentList.appendChild(element)
     })
+
+    if (invertSort.checked) {
+        invertContent()
+    }
 }
 document.querySelector('#title-sort').addEventListener('click', sortContentByTitle)

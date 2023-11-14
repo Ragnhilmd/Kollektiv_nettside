@@ -6,6 +6,7 @@ ul {
     padding: 0;
 }
 
+.checkbox-cover,
 button {
     border: none;
     border-radius: var(--border-radius);
@@ -15,17 +16,21 @@ button {
     justify-content: center;
 
     background-color: var(--tertiary-color);
+    cursor: pointer;
 }
 
+.checkbox-cover:hover,
 input[type="submit"]:hover,
 input[type="reset"]:hover,
 button:hover {
     filter: brightness(90%);
 }
 
+.checkbox-cover:active,
+.checkbox-cover:focus-visible,
 input[type="submit"]:active,
-input[type="reset"]:active,
 input[type="submit"]:focus-visible,
+input[type="reset"]:active,
 input[type="reset"]:focus-visible,
 button:active,
 button:focus-visible
@@ -55,18 +60,23 @@ button svg {
     list-style-type: none;
 }
 
-#top li, #top button {
+#top li,
+#top button,
+#top .checkbox-wrap,
+#top .checkbox-cover {
     height: 100%;
     aspect-ratio: 1;
 }
 
-#invert-sort {
+.checkbox-wrap {
     margin-right: 0.8rem;
 
+    display: block;
+    
     position: relative;
 }
 
-#invert-sort::after {
+.checkbox-wrap::after {
     height: 90%;
     width: 2px;
     border-radius: 2px;
@@ -78,6 +88,25 @@ button svg {
     background-color: #33333377;
     content: "";
     pointer-events: none;
+}
+
+#invert-sort {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkbox-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#invert-sort:checked ~ span {
+    background-color: var(--primary-color);
 }
 
 #content {
