@@ -202,7 +202,7 @@ p {
 }
 
 #scroll-to-top {
-  display: hidden;
+  display: none;
   position: fixed;
   right: var(--content-side-padding);
   bottom: 3%;
