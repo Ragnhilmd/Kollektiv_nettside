@@ -74,3 +74,49 @@ let week_number = getWeekAndDay();
 let kValue = getKValue(week_number);
 houseworktable(kValue);
 updateH2(week_number);
+
+function newTableLayout() {
+  if (document.querySelector(".tdContainer")) {
+    return;
+  } else {
+    if (window.innerWidth < 600) {
+      let rows = document.querySelectorAll("tr");
+      rows.forEach(function (row) {
+        let workCells = row.querySelectorAll(".work");
+
+        workCells.forEach(function (cell, index) {
+          let tdContainer = document.createElement("div");
+          tdContainer.setAttribute("class", "tdContainer");
+
+          let newTd = document.createElement("td");
+          newTd.setAttribute("class", "newTd");
+          newTd.innerText = weekdays[index % weekdays.length];
+
+          tdContainer.appendChild(newTd);
+          tdContainer.appendChild(cell);
+
+          row.appendChild(tdContainer);
+        });
+      });
+    }
+  }
+}
+
+function handleResize() {
+  if (window.innerWidth >= 600) {
+    let tdContainers = document.querySelectorAll(".tdContainer");
+
+    tdContainers.forEach(function (tdContainer) {
+      let row = tdContainer.parentNode;
+      let cell = tdContainer.querySelector(".work");
+
+      row.removeChild(tdContainer);
+      row.appendChild(cell);
+    });
+  } else {
+    newTableLayout();
+  }
+}
+
+window.addEventListener("DOMContentLoaded", handleResize);
+window.addEventListener("resize", handleResize);

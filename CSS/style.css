@@ -84,8 +84,6 @@ h3 {
   margin: 0;
 }
 
-
-
 /* Footer tatt bort hvis knapp istedenfor */
 /* footer {
   width: 100%;
@@ -232,8 +230,9 @@ tr .person {
 }
 
 table .work {
-  padding: 1% 2%;
+  padding: 1%;
   cursor: pointer;
+  min-width: 150px;
 }
 
 th {
@@ -254,6 +253,31 @@ tr:last-child > td:nth-child(2) {
 
 tr:last-child > td:last-child {
   border-bottom-right-radius: var(--border-radius);
+}
+
+@media screen and (max-width: 600px) {
+  th {
+    display: none;
+  }
+
+  .tdContainer,
+  .person {
+    display: block;
+  }
+
+  .person {
+    margin-top: 5%;
+    margin-bottom: 2%;
+    text-align: left;
+  }
+
+  table .work {
+    width: 100%;
+  }
+
+  .newTd {
+    min-width: 50px;
+  }
 }
 
 .Artemis {
@@ -323,7 +347,6 @@ tr:last-child > td:last-child {
 
 #innholdsfortegnelse {
   text-align: center;
-  
 }
 
 /* About */
