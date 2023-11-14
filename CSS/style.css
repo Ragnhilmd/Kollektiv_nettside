@@ -506,12 +506,6 @@ tr:last-child > td:last-child {
 
 /* Clocks */
 
-.topButtons {
-  margin: 5px;
-  width: 100px;
-  height: 50px;
-}
-
 .clockTextAttribute {
   margin: 10px;
   text-align: center;
@@ -558,11 +552,6 @@ tr:last-child > td:last-child {
   height: 50px;
 }
 
-.topButtons {
-  margin: 5px;
-  width: 100px;
-  height: 50px;
-}
 
 .rightMargin {
   margin-right: 250px;
@@ -590,6 +579,21 @@ tr:last-child > td:last-child {
   display: none;
 }
 
+input[type=file]::file-selector-button {
+  background-color: var(--tertiary-color);
+  border: 0px;
+  border-radius: var(--border-radius);
+  color: white;
+}
+
+#descriptionInput {
+  color: white;
+  background-color: var(--tertiary-color);
+  border: 0px;
+}
+
+
+
 /* clocks and interest */
 
 .deleteButton {
@@ -612,5 +616,10 @@ tr:last-child > td:last-child {
   padding-left: 0px;
 }
 
+.topButtons {
+  margin: 5px;
+  width: 100px;
+  height: 50px;
+}
 
 
