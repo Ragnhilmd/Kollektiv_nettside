@@ -639,8 +639,6 @@ input[type=file]::file-selector-button {
   list-style: none;
   padding-left: 0px;
 }
-<<<<<<< HEAD
-=======
 
 .topButtons {
   margin: 5px;
@@ -649,4 +647,3 @@ input[type=file]::file-selector-button {
 }
 
 
->>>>>>> 537ac3a6487883efa22ad35a960fe47825d09e4e
