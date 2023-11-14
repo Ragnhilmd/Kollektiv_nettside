@@ -147,7 +147,7 @@ function sortContentByTitle() {
         if (a < b) {
             return -1
         }
-        if (a > b) {
+        if (a > b) {  // Maybe you could just return a > b here, as false would be 0, and true 1
             return 1
         }
         return 0
