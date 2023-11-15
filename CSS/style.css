@@ -363,8 +363,8 @@ table {
   display: table;
   width: 100%;
   font-size: 0.8rem;
-  border-collapse: collapse;
   text-align: center;
+  border-spacing: 0;
 }
 
 tr .person {
@@ -481,7 +481,7 @@ tr:last-child > td:last-child {
   }
 
   .visible:before {
-    background-size: auto;
+    background-size: cover;
   }
 
   tr:nth-child(2) > div:nth-child(2) > td:nth-child(2),
