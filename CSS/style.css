@@ -35,12 +35,12 @@ body {
   margin: 0;
   margin-left: var(--navbar-width);
   padding-bottom: 1vh;
-  
+
   display: flex; /*for å få plass til button i footer */
   flex-direction: column; /*prøver å fikse ift det */
 
   /* position: relative; */
-  
+
   background-color: var(--background-color);
   overflow: auto;
 }
@@ -58,7 +58,8 @@ header {
   background-color: var(--primary-color); /*p2work*/
 }
 
-header::before {  /* NOTE: Usikker på om dette ser greit ut */
+header::before {
+  /* NOTE: Usikker på om dette ser greit ut */
   height: 80%;
   width: 2px;
   border: none;
@@ -170,12 +171,13 @@ button:focus-visible {
 .checkbox-cover:active,
 input[type="submit"]:active,
 input[type="reset"]:active,
-button:active
-{
+button:active {
   filter: brightness(80%);
 }
 
 #scroll-to-top {
+  color: white;
+  font-weight: 700;
   display: none;
   position: fixed;
   right: var(--content-side-padding);
@@ -184,12 +186,11 @@ button:active
   font-size: 1rem;
 }
 
-
 /* Navbar */
 
 #navbar {
   width: var(--navbar-width);
-  height: 100%; /* responsive */  /* What (kommentar til kommentar) */
+  height: 100%; /* responsive */ /* What (kommentar til kommentar) */
 
   position: fixed;
   top: 0;
@@ -269,13 +270,15 @@ button:active
   }
 }
 
-
 /* Housework */
 
+#weeknmbr {
+  margin-top: 4vmin;
+}
+
 table {
-  margin-top: 2%;
+  margin: 4vmin auto;
   display: table;
-  padding: 3% 1%;
   width: 100%;
   font-size: 0.8rem;
   border-collapse: collapse;
@@ -287,13 +290,14 @@ tr .person {
 }
 
 table .work {
-  padding: 1%;
+  white-space: pre-line;
+  padding: 1.1%;
   cursor: pointer;
   min-width: 150px;
 }
 
 th {
-  padding: 1% 0;
+  padding: 1vmin 0;
 }
 
 tr:nth-child(2) > td:last-child {
@@ -312,7 +316,7 @@ tr:last-child > td:last-child {
   border-bottom-right-radius: var(--border-radius);
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 990px) {
   th {
     display: none;
   }
@@ -323,8 +327,8 @@ tr:last-child > td:last-child {
   }
 
   .person {
-    margin-top: 5%;
-    margin-bottom: 2%;
+    margin-top: 5vmin;
+    margin-bottom: 2vmin;
     text-align: left;
   }
 
@@ -333,7 +337,26 @@ tr:last-child > td:last-child {
   }
 
   .newTd {
-    min-width: 50px;
+    min-width: 65px;
+    text-align: left;
+  }
+
+  tr:nth-child(2) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(3) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(4) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(5) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(6) > div:nth-child(2) > td:nth-child(2) {
+    border-top-right-radius: var(--border-radius);
+    border-top-left-radius: var(--border-radius);
+  }
+
+  tr:nth-child(2) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(3) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(4) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(5) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(6) > div:nth-child(6) > td:nth-child(2) {
+    border-bottom-right-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
   }
 }
 
@@ -377,7 +400,6 @@ tr:last-child > td:last-child {
   background-color: #9def8d;
 }
 
-
 /* Index */
 
 #indexcontainer {
@@ -407,7 +429,6 @@ tr:last-child > td:last-child {
   text-align: center;
 }
 
-
 /* About */
 
 #vbear-grid-container {
@@ -422,18 +443,20 @@ tr:last-child > td:last-child {
   column-gap: 5%;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(1, 1fr);
-  background-color: #c3c7ff;
-  width: 40%;
+  background-color: var(--secondary-color);
+  width: 50%;
   height: 100%;
+  padding: 1rem;
   border-radius: var(--border-radius);
 }
 
 .vbear-grid-item img {
-  margin-top: 5%;
-  margin-left: 2%;
   width: 100%;
-  height: 90%;
+  height: min-content;
   border-radius: var(--border-radius);
+  align-self: center;
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 
 .vbear-user-details {
@@ -487,7 +510,6 @@ tr:last-child > td:last-child {
     border-radius: var(--border-radius);
   }
 }
-
 
 /* Wall of Shame */
 
@@ -578,7 +600,6 @@ tr:last-child > td:last-child {
   }
 }
 
-
 /* Clocks */
 
 .clockTextAttribute {
@@ -598,11 +619,15 @@ tr:last-child > td:last-child {
   width: 45%;
 }
 
-#short, #postDateSortReverse, #timeSortButton {
+#short,
+#postDateSortReverse,
+#timeSortButton {
   left: calc(var(--navbar-width) + var(--content-side-padding));
 }
 
-#longest, #postDateSort, #reverseSortButton {
+#longest,
+#postDateSort,
+#reverseSortButton {
   left: calc(var(--navbar-width) + var(--content-side-padding) + 11vw);
 }
 
@@ -614,7 +639,9 @@ tr:last-child > td:last-child {
   left: calc(var(--navbar-width) + var(--content-side-padding) + 33vw);
 }
 
-#newClock, #openConstructor, #testbutton  {
+#newClock,
+#openConstructor,
+#testbutton {
   right: var(--content-side-padding);
 }
 
@@ -632,11 +659,14 @@ tr:last-child > td:last-child {
   }
 } */
 @media only screen and (max-width: 602px) {
-  #short, #postDateSortReverse, #timeSortButton {
-    left: calc(var(--navbar-width) + var(--content-side-padding))
-
+  #short,
+  #postDateSortReverse,
+  #timeSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding));
   }
-  #longest, #postDateSort, #reverseSortButton {
+  #longest,
+  #postDateSort,
+  #reverseSortButton {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 70px);
   }
 
@@ -648,7 +678,6 @@ tr:last-child > td:last-child {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 210px);
   }
 }
-
 
 /* Interest */
 
@@ -720,17 +749,14 @@ input[type="file"]::file-selector-button {
   padding-right: 10px;
 }
 
-
 /* clocks and interest */
-
-
 
 .deleteButton {
   position: absolute;
   top: 5px;
   right: 5px;
   height: 20px;
-  width: 20px ;
+  width: 20px;
   min-height: 20px;
   min-width: 20px;
   color: white;
@@ -740,7 +766,6 @@ input[type="file"]::file-selector-button {
   list-style: none;
   padding-left: 0px;
 }
-
 
 /* Events */
 
@@ -758,7 +783,7 @@ input[type="file"]::file-selector-button {
   display: flex;
   flex-direction: row;
   gap: 0.8rem;
-  
+
   list-style-type: none;
 }
 
@@ -781,7 +806,8 @@ input[type="file"]::file-selector-button {
 
 .checkbox-cover,
 #top li > button,
-#top li > input {  /* HACK: For some reason, buttons are set to have some weird specific dimensions, so this makes them follow the li instead */
+#top li > input {
+  /* HACK: For some reason, buttons are set to have some weird specific dimensions, so this makes them follow the li instead */
   width: 100%;
   min-width: 0;
   min-height: 0;
@@ -791,7 +817,7 @@ input[type="file"]::file-selector-button {
   margin-right: 0.8rem;
 
   display: block;
-  
+
   position: relative;
 }
 
@@ -799,11 +825,11 @@ input[type="file"]::file-selector-button {
   height: 90%;
   width: 2px;
   border-radius: 2px;
-  
+
   position: absolute;
   top: 5%;
   right: calc(0px - 0.8rem - 1px);
-  
+
   background-color: #33333377;
   content: "";
   pointer-events: none;
@@ -992,58 +1018,57 @@ input[type="file"]::file-selector-button {
 
 @media screen and (max-width: 1100px) {
   #creation-form {
-      display: flex;
-      flex-direction: column;
+    display: flex;
+    flex-direction: column;
 
-      overflow: hidden auto;
+    overflow: hidden auto;
   }
 
   #creation-inputs,
   #preview-box {
-      overflow: visible;
+    overflow: visible;
   }
 
   #final-section {
-      justify-content: flex-start;
+    justify-content: flex-start;
   }
 }
 
 @media screen and (max-width: 600px) {
   .time-input-br {
-      display: initial;
+    display: initial;
   }
 
   #creation-inputs > textarea {
-      width: 100%;
+    width: 100%;
   }
 
   #preview,
   #event-list li {
-      grid-template-columns: 1fr;
-      grid-template-rows: auto auto auto auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
   }
-  
+
   .place {
-      grid-row: 2;
-      grid-column: 1;
+    grid-row: 2;
+    grid-column: 1;
   }
-  
+
   .time {
-      grid-row: 3;
-      grid-column: 1;
+    grid-row: 3;
+    grid-column: 1;
   }
-  
+
   .description {
-      grid-row: 4;
-      grid-column: 1;
+    grid-row: 4;
+    grid-column: 1;
   }
 }
 
 @media screen and (max-width: 400px) {
   #final-section {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
-

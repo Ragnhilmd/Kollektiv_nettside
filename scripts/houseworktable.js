@@ -79,7 +79,7 @@ function newTableLayout() {
   if (document.querySelector(".tdContainer")) {
     return;
   } else {
-    if (window.innerWidth < 600) {
+    if (window.innerWidth < 990) {
       let rows = document.querySelectorAll("tr");
       rows.forEach(function (row) {
         let workCells = row.querySelectorAll(".work");
@@ -103,7 +103,7 @@ function newTableLayout() {
 }
 
 function handleResize() {
-  if (window.innerWidth >= 600) {
+  if (window.innerWidth >= 990) {
     let tdContainers = document.querySelectorAll(".tdContainer");
 
     tdContainers.forEach(function (tdContainer) {
