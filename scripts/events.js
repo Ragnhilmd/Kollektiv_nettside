@@ -55,7 +55,7 @@ document.querySelectorAll('.time-input').forEach(element => {
 
 
 // Creation
-let contentList = document.querySelector('#content')
+let contentList = document.querySelector('#event-list')
 let constructorDiv = document.querySelector('#creation-popup')
 let createEventButton = document.querySelector('#create-button')
 let creationInputs = document.querySelectorAll('#creation-inputs > :not(h1)')

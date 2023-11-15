@@ -22,7 +22,7 @@ function initialize() {
     false,
     "Adrian",
     "Oppvask",
-    "Kan den som har latt skitne kopper ligge i vasken vaske opp eter seg og sette dem unna?"
+    "Hvem enn som har latt skitne kopper ligge i vasken, kan du/dere vaske opp koppene og sette dem unna? >:("
   );
 }
 
