@@ -6,9 +6,9 @@
   --tertiary-color: #fd79a3;
   --background-color: #cbeaff;
 
-  --navbar-width: 10%; /*bredden alltid dette, responsive */
+  --navbar-width: 8%; /*bredden alltid dette, responsive */
   --navbar-item-gap: 1%; /* endret for å gjøre mer responsive, er det samme */
-  --navbar-item-side-margin: 1vw;
+  --navbar-item-side-margin: 1.3vw;
   --navbar-item-topbottom-margin: 1vh;
   --navbar-item-tilt: 3deg;
   /* --footer-height: 12em; hvis vi endret footeren til en knapp */
@@ -49,6 +49,20 @@ header {
   top: 0; /*p2work*/
   margin: 0;
   z-index: 2;
+}
+
+header::before {  /* NOTE: Usikker på om dette ser greit ut */
+  height: 80%;
+  width: 2px;
+  border: none;
+  border-radius: 2px;
+
+  position: absolute;
+  top: 10%;
+  left: -1px;
+
+  background-color: #33333355;
+  content: "";
 }
 
 h1 {
@@ -112,9 +126,14 @@ h3 {
 .content-box:first-child {
   margin-top: 6%;
 }
+
 .content-box:last-child {
   margin-bottom: 5%;
 }
+
+
+/* Navbar */
+
 #navbar {
   width: var(--navbar-width);
   height: 100%; /* responsive */
@@ -140,7 +159,8 @@ h3 {
 
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
+  justify-content: center;
+  align-items: center;
 
   color: white;
   fill: white;
@@ -152,7 +172,9 @@ h3 {
 }
 
 #navbar > a > svg {
-  height: 1.8em;
+  height: 3rem;
+  width: max-content;
+  padding: 0.5rem;
 }
 
 #navbar > a:hover,
@@ -212,6 +234,7 @@ button {
 button:hover {
   filter: brightness(0.95);
 }
+
 
 /* Housework */
 
@@ -320,6 +343,7 @@ tr:last-child > td:last-child {
   background-color: #9def8d;
 }
 
+
 /* Index */
 
 #indexcontainer {
@@ -348,6 +372,7 @@ tr:last-child > td:last-child {
 #innholdsfortegnelse {
   text-align: center;
 }
+
 
 /* About */
 
@@ -396,6 +421,7 @@ tr:last-child > td:last-child {
     display: grid;
     gap: 4%;
   }
+
   .vbear-grid-item {
     display: grid;
     column-gap: 5%;
@@ -406,6 +432,7 @@ tr:last-child > td:last-child {
     height: 100%;
     border-radius: var(--border-radius);
   }
+
   .vbear-grid-item img {
     margin-top: 5%;
     margin-left: 2%;
@@ -413,9 +440,11 @@ tr:last-child > td:last-child {
     height: 90%;
     border-radius: var(--border-radius);
   }
+
   .vbear-user-details {
     margin-top: 5%;
   }
+
   .vbear-p {
     margin-top: 5%;
     margin-left: 2%;
@@ -424,6 +453,7 @@ tr:last-child > td:last-child {
     border-radius: var(--border-radius);
   }
 }
+
 
 /* Wall of Shame */
 
@@ -469,9 +499,11 @@ tr:last-child > td:last-child {
 .postTitle {
   position: absolute;
 }
+
 .timeStamp {
   position: absolute;
 }
+
 .textBody {
   position: absolute;
   top: 35px;
@@ -502,7 +534,8 @@ tr:last-child > td:last-child {
 } */
 
 /* .scroll-container {
-} */
+} */  /* TODO: Fjern? */
+
 
 /* Clocks */
 
@@ -521,6 +554,7 @@ tr:last-child > td:last-child {
 #newClock {
   float: right;
 }
+
 
 /* Interest */
 
@@ -592,7 +626,6 @@ input[type=file]::file-selector-button {
   padding-left: 10px;
   padding-right: 10px;
 }
-
 
 
 /* clocks and interest */
