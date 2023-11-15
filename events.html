@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="nb-NO">
+    <head>
+        <meta charset="utf-8" />
+        <title>Hendelser</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="En template-side" />
+        <meta name="keywords" content="Kollektiv" />
+        <meta name="author" content="Gruppe 11" />
+        <meta name="theme-color" content="f28c69" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+        href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body>
+        <header>
+            <h1>Hendelser</h1>
+        </header>
+
+        <nav id="navbar"></nav>
+
+        <main>
+            <div id="top">
+                <ul id="sorting">
+                    <li>
+                        <label class="checkbox-wrap">
+                            <input aria-label="Skru på synkende sortering" type="checkbox" id="invert-sort">  <!-- Should maybe be a toggle -->
+                            <span class="checkbox-cover">inv</span>
+                        </label>
+                    </li>
+
+                    <li><button aria-label="Sorter ut ifra tid" type="button" id="date-sort">date</button></li>
+
+                    <li><button aria-label="Sorter ut ifra tittel" type="button" id="title-sort">abc</button></li>
+                </ul>
+
+                <ul id="creation-options">
+                    <li>
+                        <button aria-label="Åpne meny for å lage en ny hendelse" id="open-creation-popup">  <!-- Needs some aria description and type -->
+                            <svg alt="Pluss-symbol" xmlns="http://www.w3.org/2000/svg" height="2em" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/></svg>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="event-list">
+                <li>
+                    <h2>DnD</h2>
+                    <p class="place">Stua</p>
+                    <p class="time" data-time="1703174400000">17:00&nbsp-&nbsp21:00 | 21.12.2023</p>
+                    <p class="description">Rullekake campaign. Katt som DM.</p>
+                </li>
+                <li>
+                    <h2>Filmkveld</h2>
+                    <p class="place">Stua</p>
+                    <p class="time" data-time="1703354400000">19:00&nbsp-&nbsp21:00 | 23.12.2023</p>
+                    <p class="description">Det blir Wall-E med popkorn og annen snop.</p>
+                </li>
+                <li>
+                    <h2>Juleverksted</h2>
+                    <p class="place">Stua</p>
+                    <p class="time" data-time="1703516400000">16:00&nbsp-&nbsp19:00 | 25.12.2023</p>
+                    <p class="description">Lage julegaver og julepynt før juleaften.</p>
+                </li>
+                <li>
+                    <h2>Tur langs Nidelva</h2>
+                    <p class="place">Sluppenbrua - Øvre leirfoss</p>
+                    <p class="time" data-time="1703689200000">16:00&nbsp-&nbsp20:00 | 27.12.2023</p>
+                    <p class="description">Går en tur langs Nidelva. Vi starter ved Sluppenbrua, stopper ved Nedre leirfoss for å spise, og etter det går vi videre til Øvre leirfoss hvor turen ender. Husk varme klær. Det blir varmt. Regn med litt tid på å komme seg til Sluppenbrua.</p>
+                </li>
+                <li>
+                    <h2>Julemarked</h2>
+                    <p class="place">Midtbyen</p>
+                    <p class="time" data-time="1703862000000">16:00&nbsp-&nbsp21:00 | 29.12.2023</p>
+                    <p class="description">Dra på julemarkedet for å skaffe juleting.</p>
+                </li>
+            </ul>
+        </main>
+
+        <div id="creation-popup">
+            <form id="creation-form">
+                <div id="creation-inputs">
+                    <h1>Lag en ny hendelse</h1><br>
+                    <label for="title-input">Tittel: </label><input required type="text" name="title" id="title-input">
+                    <br><br>
+                    <label for="place-input">Sted: </label><input required type="text" name="place" id="place-input">
+                    <br><br>
+                    <label for="start-input">Start: </label><input type="time" name="start" id="start-input" class="time-input">
+                    <br class="time-input-br"><br class="time-input-br">
+                    <label for="end-input">Slutt: </label><input type="time" name="end" id="end-input" class="time-input">
+                    <div class="time-input-br"><br><br></div>
+                    <label for="date-input">Dato: </label><input required type="date" name="date" id="date-input" class="time-input">
+                    <br><br>
+                    <label for="description-input">Beskrivelse: </label><br>
+                    <textarea name="description" id="description-input" cols="30" rows="10" placeholder="En koselig hendelse"></textarea>
+                </div>
+
+                <div id="preview-box">
+                    <h2>Forhåndsvisning</h2><br>
+                    <div id="preview">
+                        <h2></h2>
+                        <p class="place"></p>
+                        <p class="time"></p>
+                        <p class="description"></p>
+                    </div>
+                </div>
+
+                <div id="final-section">
+                    <input type="reset" id="reset-button" value="Reset">
+                    <input type="submit" id="create-button" value="Lag hendelse">
+                </div>
+            </form>
+        </div>
+
+        <footer>
+            <button type="button" id="scroll-to-top">Til toppen</button>
+        </footer>
+
+        <script src="scripts/navbar.js"></script>
+        <script src="scripts/events.js"></script>
+    </body>
+</html>

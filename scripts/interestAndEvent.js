@@ -30,13 +30,10 @@ function makeEvent(title, place, startTime, endTime, date, description) {
 
 function makeInterest(description) {
     let interestLi = document.createElement("li");
-    
-    let descriptionElement = document.createElement("p");
-    descriptionElement.textContent = description;
-    interestLi.appendChild(descriptionElement);
+    interestLi.setAttribute("class", "content-box interest-box")
 
     let imgElement = document.createElement("img");
-    imgElement.width = "100" //TODO: change to something that is not placeholder 
+    imgElement.setAttribute("class", "interestImg")
     // start of stolen code: https://stackoverflow.com/questions/63880776/how-to-display-an-image-which-i-inputted
     if (imgSelector.files && imgSelector.files[0]) {
         var reader = new FileReader();
@@ -49,11 +46,19 @@ function makeInterest(description) {
     //end of stolen code
     interestLi.appendChild(imgElement);
 
+    let descriptionElement = document.createElement("h2");
+    descriptionElement.setAttribute("class", "rightMargin")
+    descriptionElement.textContent = description;
+    interestLi.appendChild(descriptionElement);
+
     let applicants = document.createElement("p");
+    applicants.setAttribute("class", "rightMargin")
     interestLi.appendChild(applicants);
 
     let applyButton = document.createElement("button");
-    applyButton.textContent = "apply";
+    applyButton.textContent = "JA";
+    applyButton.setAttribute("class", "applyButton");
+    applyButton.setAttribute("title", "Meld deg på")
     applyButton.addEventListener("click", () => {
         let name = window.prompt("Hvem er du?");
         if (applicants.textContent === "") {
@@ -68,6 +73,7 @@ function makeInterest(description) {
     
     sortedByPostDate.splice(0, 0, interestLi);
     contentUl.prepend(interestLi);
+    return interestLi
 }
 
 function addDeleteButton(parent, text) {
@@ -87,7 +93,9 @@ function addDeleteButton(parent, text) {
             }
         }
     })
-    deleteButton.textContent = "remove"
+    deleteButton.textContent = "X"
+    deleteButton.setAttribute("class", "deleteButton")
+    deleteButton.setAttribute("title", "Slett oppslag")
     parent.appendChild(deleteButton);
 
 }
@@ -133,6 +141,18 @@ function clearContent() {
         elements[0].parentNode.removeChild(elements[0]);
     }
 }
+
+// function initialize() {
+//     if (dateSelector === null) {
+//         interest0 = makeInterest("text");
+//         imgChild = interest0.children[0]
+//         imgChild.src = "img/2.png"
+        
+
+//     } else {
+//         //initialize events
+//     }
+// }
 
 
 
@@ -211,20 +231,23 @@ postDateSortReversButton.addEventListener("click", () => {
     }
 })
 
+if (dateSelector === null){
+    const dateSortButton = document.querySelector("#dateSort");
+    dateSortButton.addEventListener("click", () => {
+        clearContent();
+        for(element of sortedByDate) {
+            contentUl.appendChild(element[0]);
+        }
+    })
+    
+    const dateSortReversButton = document.querySelector("#dateSortRevers");
+    dateSortReversButton.addEventListener("click", () => {
+        clearContent();
+        for (let i = sortedByDate.length - 1; i > -1; i--) {
+            contentUl.appendChild(sortedByDate[i][0]);        
+        }
+    })
+}
 
-const dateSortButton = document.querySelector("#dateSort");
-dateSortButton.addEventListener("click", () => {
-    clearContent();
-    for(element of sortedByDate) {
-        contentUl.appendChild(element[0]);
-    }
-})
-
-const dateSortReversButton = document.querySelector("#dateSortRevers");
-dateSortReversButton.addEventListener("click", () => {
-    clearContent();
-    for (let i = sortedByDate.length - 1; i > -1; i--) {
-        contentUl.appendChild(sortedByDate[i][0]);        
-    }
-})
+initialize();
 

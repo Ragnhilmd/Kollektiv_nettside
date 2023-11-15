@@ -78,8 +78,13 @@ h2 {
 
 h3 {
   /*figma */
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   font-weight: 700;
+  padding: 0;
+  margin: 0;
+}
+h4 {
+  font-size: 1rem;
   padding: 0;
   margin: 0;
 }
@@ -113,7 +118,7 @@ p {
 }
 
 .content-box:first-child {
-  margin-top: 6%;
+  margin-top: 1%;
 }
 .content-box:last-child {
   margin-bottom: 5%;
@@ -151,7 +156,7 @@ p {
   font-weight: 700;
   text-align: center;
 
-  transition: background-color 0.1s ease-in, filter 0.1s ease-in;
+  transition: background-color 0.1s ease-out, filter 0.1s ease-out;
 }
 
 #navbar > a > svg {
@@ -160,7 +165,8 @@ p {
 
 #navbar > a:hover,
 #navbar > a:focus-visible {
-  background-color: var(--tertiary-color);
+  /* background-color: var(--tertiary-color); */
+  background-color: inherit;
   filter: brightness(90%);
 }
 
@@ -197,7 +203,7 @@ p {
 }
 
 #scroll-to-top {
-  display: hidden;
+  display: none;
   position: fixed;
   right: var(--content-side-padding);
   bottom: 3%;
