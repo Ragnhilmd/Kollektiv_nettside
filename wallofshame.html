@@ -26,10 +26,28 @@
           id="timeSortButton"
           class="hidebtn"
           onclick="postDisplayer('time')"
+          title="Nyeste innlegg først"
         >
-          <i class="fa-solid fa-down-long" title="Nyeste innlegg først"
-            ><i class="fa-solid fa-clock"></i
-          ></i>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="icons"
+            viewBox="0 0 384 512"
+          >
+            <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+            <path
+              d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="icons"
+            viewBox="0 0 512 512"
+          >
+            <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+            <path
+              d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"
+            />
+          </svg>
         </button>
         <button
           id="reverseSortButton"
@@ -37,7 +55,26 @@
           onclick="postDisplayer('reverse')"
           title="Eldste innlegg først"
         >
-          <i class="fa-solid fa-up-long"></i><i class="fa-solid fa-clock"></i>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="icons"
+            viewBox="0 0 384 512"
+          >
+            <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+            <path
+              d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="icons"
+            viewBox="0 0 512 512"
+          >
+            <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+            <path
+              d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"
+            />
+          </svg>
         </button>
         <button
           id="testbutton"
@@ -45,11 +82,19 @@
           onclick="newPostWriter()"
           title="Lag nytt innlegg"
         >
-          <i class="fa-solid fa-plus fa-lg"></i>
+          <svg
+            viewBox="0 0 20 20"
+            class="icons"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M9 17a1 1 0 102 0v-6h6a1 1 0 100-2h-6V3a1 1 0 10-2 0v6H3a1 1 0 000 2h6v6z"
+            />
+          </svg>
         </button>
       </div>
-        <div id="writerContainer"></div>
-        <div id="postContainer"></div>
+      <div id="writerContainer"></div>
+      <div id="postContainer"></div>
     </main>
     <footer>
       <button id="scroll-to-top">Til toppen</button>
