@@ -966,7 +966,8 @@ input[type="file"]::file-selector-button {
 }
 
 #top img {
-  width: 50%;
+  width: 100%;
+  padding: 25%;
 }
 
 .checkbox-wrap {
