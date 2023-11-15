@@ -35,6 +35,7 @@ function newPostWriter() {
   let div = document.createElement("div");
   div.setAttribute("class", "announcement");
   div.setAttribute("id", "postWriter");
+  div.setAttribute("class", "content-box");
 
   let user = document.createElement("select");
   user.setAttribute("id", "userDropdown");
@@ -80,6 +81,8 @@ function newPostWriter() {
   form.appendChild(postButton);
   div.appendChild(form);
   writerContainer.appendChild(div);
+
+  formStyle();
 
   // moves existing posts down
   // displays writing area for new post
@@ -169,6 +172,21 @@ function postDisplayer(order) {
     }
     for (let i = 0; i < reverseSort.length; i++) {
       postContainer.appendChild(reverseSort[i]);
+    }
+  }
+}
+
+function formStyle() {
+  if (document.getElementById("form") != null) {
+    let firstContentBox = document.querySelector(".announcement:first-child");
+
+    if (
+      firstContentBox.style.marginTop === "" ||
+      firstContentBox.style.marginTop === "80px"
+    ) {
+      firstContentBox.style.marginTop = "5vh";
+    } else {
+      firstContentBoxcontentBox.style.marginTop = "80px";
     }
   }
 }
