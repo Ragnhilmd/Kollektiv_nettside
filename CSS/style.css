@@ -403,30 +403,68 @@ tr:last-child > td:last-child {
 /* Index */
 
 #indexcontainer {
-  margin: 4% auto;
-}
-
-#indeximg {
-  margin: 0 auto;
-  display: block;
-  max-width: 70%;
-  padding: 2%;
+  margin: 4vmin auto;
 }
 
 #names {
   text-align: center;
-  font-size: 2rem;
+  font-size: 6vmin;
+  width: 100%;
+}
+
+#indeximg {
+  display: block;
+  margin: 0 auto;
+  max-width: 75%;
+  margin: 4vmin auto;
 }
 
 #subheadline {
   text-align: center;
-  font-size: 1.5rem;
+  font-size: 4.5vmin;
   font-weight: 400;
   font-style: italic;
 }
 
-#innholdsfortegnelse {
+#pagesdesc {
   text-align: center;
+  margin-top: 6vmin;
+  display: flex;
+  list-style-type: none;
+  font-size: 3vmin;
+}
+
+#pagesdesc > li {
+  margin: 0 2vmin;
+  flex: 1;
+  display: inline-block;
+}
+
+#pagesdesc > :first-child {
+  margin-left: 0;
+}
+
+#pagesdesc > li > b {
+  display: block;
+  margin-bottom: 1vmin;
+}
+
+@media screen and (max-width: 990px) {
+  #pagesdesc {
+    flex-direction: column;
+    font-size: 3.3vmin;
+    margin-top: 0;
+  }
+
+  #pagesdesc > :first-child {
+    margin-left: normal;
+  }
+
+  #pagesdesc > li > b {
+    display: block;
+    margin-bottom: 1vmin;
+    margin-top: 5vmin;
+  }
 }
 
 /* About */
