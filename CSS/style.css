@@ -176,6 +176,8 @@ button:active {
 }
 
 #scroll-to-top {
+  color: white;
+  font-weight: 700;
   display: none;
   position: fixed;
   right: var(--content-side-padding);
@@ -270,10 +272,13 @@ button:active {
 
 /* Housework */
 
+#weeknmbr {
+  margin-top: 4vmin;
+}
+
 table {
-  margin-top: 2%;
+  margin: 4vmin auto;
   display: table;
-  padding: 3% 1%;
   width: 100%;
   font-size: 0.8rem;
   border-collapse: collapse;
@@ -285,13 +290,14 @@ tr .person {
 }
 
 table .work {
-  padding: 1%;
+  white-space: pre-line;
+  padding: 1.1%;
   cursor: pointer;
   min-width: 150px;
 }
 
 th {
-  padding: 1% 0;
+  padding: 1vmin 0;
 }
 
 tr:nth-child(2) > td:last-child {
@@ -310,7 +316,7 @@ tr:last-child > td:last-child {
   border-bottom-right-radius: var(--border-radius);
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 990px) {
   th {
     display: none;
   }
@@ -321,8 +327,8 @@ tr:last-child > td:last-child {
   }
 
   .person {
-    margin-top: 5%;
-    margin-bottom: 2%;
+    margin-top: 5vmin;
+    margin-bottom: 2vmin;
     text-align: left;
   }
 
@@ -331,7 +337,26 @@ tr:last-child > td:last-child {
   }
 
   .newTd {
-    min-width: 50px;
+    min-width: 65px;
+    text-align: left;
+  }
+
+  tr:nth-child(2) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(3) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(4) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(5) > div:nth-child(2) > td:nth-child(2),
+  tr:nth-child(6) > div:nth-child(2) > td:nth-child(2) {
+    border-top-right-radius: var(--border-radius);
+    border-top-left-radius: var(--border-radius);
+  }
+
+  tr:nth-child(2) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(3) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(4) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(5) > div:nth-child(6) > td:nth-child(2),
+  tr:nth-child(6) > div:nth-child(6) > td:nth-child(2) {
+    border-bottom-right-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
   }
 }
 
@@ -378,30 +403,68 @@ tr:last-child > td:last-child {
 /* Index */
 
 #indexcontainer {
-  margin: 4% auto;
-}
-
-#indeximg {
-  margin: 0 auto;
-  display: block;
-  max-width: 70%;
-  padding: 2%;
+  margin: 4vmin auto;
 }
 
 #names {
   text-align: center;
-  font-size: 2rem;
+  font-size: 6vmin;
+  width: 100%;
+}
+
+#indeximg {
+  display: block;
+  margin: 0 auto;
+  max-width: 75%;
+  margin: 4vmin auto;
 }
 
 #subheadline {
   text-align: center;
-  font-size: 1.5rem;
+  font-size: 4.5vmin;
   font-weight: 400;
   font-style: italic;
 }
 
-#innholdsfortegnelse {
+#pagesdesc {
   text-align: center;
+  margin-top: 6vmin;
+  display: flex;
+  list-style-type: none;
+  font-size: 3vmin;
+}
+
+#pagesdesc > li {
+  margin: 0 2vmin;
+  flex: 1;
+  display: inline-block;
+}
+
+#pagesdesc > :first-child {
+  margin-left: 0;
+}
+
+#pagesdesc > li > b {
+  display: block;
+  margin-bottom: 1vmin;
+}
+
+@media screen and (max-width: 990px) {
+  #pagesdesc {
+    flex-direction: column;
+    font-size: 3.3vmin;
+    margin-top: 0;
+  }
+
+  #pagesdesc > :first-child {
+    margin-left: normal;
+  }
+
+  #pagesdesc > li > b {
+    display: block;
+    margin-bottom: 1vmin;
+    margin-top: 5vmin;
+  }
 }
 
 /* About */
@@ -418,18 +481,20 @@ tr:last-child > td:last-child {
   column-gap: 5%;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(1, 1fr);
-  background-color: #c3c7ff;
-  width: 40%;
+  background-color: var(--secondary-color);
+  width: 50%;
   height: 100%;
+  padding: 1rem;
   border-radius: var(--border-radius);
 }
 
 .vbear-grid-item img {
-  margin-top: 5%;
-  margin-left: 2%;
   width: 100%;
-  height: 90%;
+  height: min-content;
   border-radius: var(--border-radius);
+  align-self: center;
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 
 .vbear-user-details {
@@ -553,6 +618,24 @@ tr:last-child > td:last-child {
 .hidebtn {
   position: fixed;
   top: 85px;
+}
+
+/* #timeSortButton {
+  left: calc(var(--navbar-width) + var(--content-side-padding));
+}
+
+#reverseSortButton {
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 23vmin);
+}
+
+#testbutton {
+  right: var(--content-side-padding);
+} */
+
+@media only screen and (max-width: 360px) {
+  #reverseSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 80px);
+  }
 }
 
 /* Clocks */
@@ -685,6 +768,7 @@ tr:last-child > td:last-child {
 }
 
 #constructor {
+  margin-top: 80px;
   display: none;
 }
 
