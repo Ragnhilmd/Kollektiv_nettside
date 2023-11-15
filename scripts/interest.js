@@ -30,11 +30,14 @@ function makeInterest(description) {
     applyButton.setAttribute("class", "applyButton");
     applyButton.setAttribute("title", "Meld deg på")
     applyButton.addEventListener("click", () => {
+        let nameList = applicants.textContent.split(", ");
         let name = window.prompt("Hvem er du?");
-        if (applicants.textContent === "") {
-            applicants.textContent = name;
-        } else {
-            applicants.textContent += ", " + name;
+        if (!nameList.includes(name) && name !== "" ) {
+            if (applicants.textContent === "") {
+                applicants.textContent = name;
+            } else {
+                applicants.textContent += ", " + name;
+            }
         }
     })
     interestLi.appendChild(applyButton);
