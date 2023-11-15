@@ -705,6 +705,7 @@ tr:last-child > td:last-child {
 }
 
 #constructor {
+  margin-top: 80px;
   display: none;
 }
 
