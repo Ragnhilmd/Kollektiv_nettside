@@ -567,7 +567,6 @@ tr:last-child > td:last-child {
   align-items: flex-start;
   margin: auto 0;
   position: relative;
-  min-width: 94px;
   margin-right: 4vmin;
 }
 
@@ -594,7 +593,7 @@ tr:last-child > td:last-child {
 }
 
 .nameDisplay {
-  font-size: 1em;
+  font-size: 3.5vmin;
   padding: 0;
   text-align: center;
   width: 20vmin;
