@@ -120,3 +120,9 @@ function handleResize() {
 
 window.addEventListener("DOMContentLoaded", handleResize);
 window.addEventListener("resize", handleResize);
+
+document.querySelectorAll("td.work.Artemis")[3].classList.add("visible");
+document.querySelectorAll("td.work.Vebjørn")[1].classList.add("visible");
+document.querySelectorAll("td.work.Ragnhild")[0].classList.add("visible");
+document.querySelectorAll("td.work.Adrian")[2].classList.add("visible");
+document.querySelectorAll("td.work.Pernille")[4].classList.add("visible");
