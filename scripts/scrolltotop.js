@@ -8,25 +8,36 @@ scrollToTopButton.addEventListener("click", function () {
 //https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
 
 window.addEventListener("scroll", function () {
-  let containerDynamicContent = document.getElementById(
-    "container-dynamic-content"
-  );
   let main = document.querySelector("main");
 
-  if (containerDynamicContent != null) {
-    if (
-      window.innerHeight + window.scrollY >=
-      containerDynamicContent.offsetHeight
-    ) {
-      scrollToTopButton.style.display = "block";
-    } else {
-      scrollToTopButton.style.display = "none";
-    }
+  if (window.innerHeight + window.scrollY >= main.offsetHeight) {
+    scrollToTopButton.style.display = "block";
   } else {
-    if (window.innerHeight + window.scrollY >= main.offsetHeight) {
-      scrollToTopButton.style.display = "block";
-    } else {
-      scrollToTopButton.style.display = "none";
-    }
+    scrollToTopButton.style.display = "none";
   }
 });
+
+// window.addEventListener("scroll", function () {
+//   let containerDynamicContent = document.getElementById(
+//     "container-dynamic-content"
+//   );
+//   let main = document.querySelector("main");
+//   console.log(main.offsetHeight);
+
+//   if (containerDynamicContent != null) {
+//     if (
+//       window.innerHeight + window.scrollY >=
+//       containerDynamicContent.offsetHeight
+//     ) {
+//       scrollToTopButton.style.display = "block";
+//     } else {
+//       scrollToTopButton.style.display = "none";
+//     }
+//   } else {
+//     if (window.innerHeight + window.scrollY >= main.offsetHeight) {
+//       scrollToTopButton.style.display = "block";
+//     } else {
+//       scrollToTopButton.style.display = "none";
+//     }
+//   }
+// });

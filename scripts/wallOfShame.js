@@ -6,7 +6,6 @@ let postTitle = "";
 let postContent = "";
 
 function initialize() {
-  console.log("blabla");
   createPost(
     false,
     "Ragnhild",
