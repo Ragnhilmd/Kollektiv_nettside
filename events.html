@@ -31,26 +31,26 @@
                     <li>
                         <label class="checkbox-wrap">
                             <input aria-label="Skru på synkende sortering" type="checkbox" id="invert-sort">  <!-- Should maybe be a toggle -->
-                            <span class="checkbox-cover">
+                            <span title="Endre rekkefølge på sortering" class="checkbox-cover">
                                 <img src="svg/arrow_right_left.svg" alt="Én pil som går opp og én pil som går ned">
                             </span>
                         </label>
                     </li>
 
-                    <li><button aria-label="Sorter ut ifra tid" type="button" id="date-sort">
-                        <img class="normal" src="svg/arrow_down_1_9.svg" alt="Pil ned ved siden av 1 til 9">
-                        <img class="inverted" src="svg/arrow_down_9_1.svg" alt="Pil ned ved siden av 9 til 1">
+                    <li><button aria-label="Sorter ut ifra tidspunkt" type="button" id="date-sort">
+                        <img title="Sorter ut ifra tidspunkt. Nærmeste først" class="normal" src="svg/arrow_down_1_9.svg" alt="Pil ned ved siden av 1 til 9">
+                        <img title="Sorter ut ifra tidspunkt. Lengst unna først" class="inverted" src="svg/arrow_down_9_1.svg" alt="Pil ned ved siden av 9 til 1">
                     </button></li>
 
                     <li><button aria-label="Sorter ut ifra tittel" type="button" id="title-sort">
-                        <img class="normal" src="svg/arrow_down_a_z.svg" alt="Pil ned ved siden av a til z">
-                        <img class="inverted" src="svg/arrow_down_z_a.svg" alt="Pil ned ved siden av z til a">
+                        <img title="Sorter ut ifra tittel. Fra a til å" class="normal" src="svg/arrow_down_a_z.svg" alt="Pil ned ved siden av a til z">
+                        <img title="Sorter ut ifra tittel. Fra å til a" class="inverted" src="svg/arrow_down_z_a.svg" alt="Pil ned ved siden av z til a">
                     </button></li>
                 </ul>
 
                 <ul id="creation-options">
                     <li>
-                        <button aria-label="Åpne meny for å lage en ny hendelse" id="open-creation-popup">  <!-- Needs some aria description and type -->
+                        <button title="Åpne en meny for å lage en ny hendelse" aria-label="Åpne meny for å lage en ny hendelse" id="open-creation-popup">  <!-- Needs some aria description and type -->
                             <img src="svg/pluss.svg" alt="Pluss-symbol">
                         </button>
                     </li>
@@ -120,7 +120,7 @@
                 </div>
 
                 <div id="final-section">
-                    <input type="reset" id="reset-button" value="Reset">
+                    <input type="reset" id="reset-button" value="Nullstill">
                     <input type="submit" id="create-button" value="Lag hendelse">
                 </div>
             </form>
