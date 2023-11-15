@@ -447,9 +447,11 @@ tr:last-child > td:last-child {
 #pagesdesc > li > a {
   color: black;
   text-decoration: none;
-  font-weight: 700;
+}
+
+#pagesdesc > li > a > b {
   display: block;
-  margin-bottom: 1vmin;
+  padding-bottom: 0.5vmin;
 }
 
 @media screen and (max-width: 990px) {
