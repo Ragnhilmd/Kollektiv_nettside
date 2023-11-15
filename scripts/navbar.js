@@ -12,7 +12,7 @@ document.getElementById("navbar").innerHTML = `
       c0-3.713-1.465-7.271-4.085-9.877L257.561,131.836z"
     />
   </svg>
-  Hjem
+  <span>Hjem</span>
 </a>
 
 <a href="about.html">
@@ -22,7 +22,7 @@ document.getElementById("navbar").innerHTML = `
     />
   </svg>
   <!--Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc.-->
-  Om oss
+  <span>Om oss</span>
 </a>
 
 <a href="interest.html">
@@ -31,7 +31,7 @@ document.getElementById("navbar").innerHTML = `
       d="M462.68,206.68c-13.608,0-25.717,5.979-35.681,13.434c-12.17,9.135-25.002,0.289-26.166-24.904l-6.656-77.844 c-0.738-10.588-9.706-18.704-20.309-18.392c0,0-67.537,2.327-77.456,2.327c-9.918,0-15.882,5.948-11.912,13.889 c3.979,7.934,20.553,19.868,21.823,37.675c1.985,27.77-21.823,51.578-49.586,51.578c-27.764,0-51.571-23.808-49.586-51.578 c1.27-17.807,17.844-29.742,21.822-37.675c3.971-7.941-1.992-13.889-11.912-13.889c-9.918,0-77.455-2.327-77.455-2.327 c-10.603-0.312-19.571,7.804-20.309,18.392l-8.139,77.844c-1.164,25.192-13.996,34.038-26.166,24.904 c-9.964-7.455-22.074-13.434-35.682-13.434C22.088,206.68,0,228.769,0,256s22.088,49.32,49.312,49.32 c13.608,0,25.718-5.979,35.682-13.433c12.17-9.143,25.002-0.289,26.166,24.904l8.139,77.843 c0.738,10.588,9.706,18.704,20.309,18.392c0,0,67.537-2.328,77.455-2.328c9.919,0,15.882-5.948,11.912-13.889 c-3.978-7.934-20.552-19.868-21.822-37.682c-1.986-27.763,21.822-51.571,49.586-51.571c27.763,0,51.571,23.808,49.586,51.571 c-1.27,17.814-17.844,29.748-21.823,37.682c-3.97,7.941,1.993,13.889,11.912,13.889c9.919,0,77.456,2.328,77.456,2.328 c10.603,0.312,19.571-7.804,20.309-18.392l6.656-77.843c1.164-25.193,13.996-34.046,26.166-24.904 c9.964,7.454,22.074,13.433,35.681,13.433c27.231,0,49.32-22.089,49.32-49.32S489.911,206.68,462.68,206.68z"
     />
   </svg>
-  Interesser
+  <span>Interesser</span>
 </a>
 
 <a href="events.html">
@@ -41,7 +41,7 @@ document.getElementById("navbar").innerHTML = `
     />
   </svg>
   <!--Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc.-->
-  Hendelser
+  <span>Hendelser</span>
 </a>
 
 <a href="housework.html">
@@ -51,7 +51,7 @@ document.getElementById("navbar").innerHTML = `
     />
   </svg>
   <!--Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc.-->
-  Husarbeid
+  <span>Husarbeid
 </a>
 
 <a href="wallofshame.html">
@@ -60,7 +60,7 @@ document.getElementById("navbar").innerHTML = `
       d="M64.395,1.969l15.713,36.79l39.853,3.575c1.759,0.152,3.06,1.701,2.907,3.459c-0.073,0.857-0.479,1.604-1.079,2.129 l0.002,0.001L91.641,74.25l8.917,39.021c0.395,1.723-0.683,3.439-2.406,3.834c-0.883,0.203-1.763,0.018-2.466-0.441L61.441,96.191 L27.087,116.73c-1.516,0.906-3.48,0.412-4.387-1.104c-0.441-0.736-0.55-1.58-0.373-2.355h-0.003l8.918-39.021L1.092,47.924 c-1.329-1.163-1.463-3.183-0.301-4.512c0.591-0.676,1.405-1.042,2.235-1.087l39.748-3.566l15.721-36.81 c0.692-1.627,2.572-2.384,4.199-1.692C63.494,0.597,64.084,1.225,64.395,1.969L64.395,1.969z M74.967,43.023L61.441,11.351 L47.914,43.023l-0.004-0.001c-0.448,1.051-1.447,1.826-2.665,1.932l-34.306,3.078l25.819,22.545c0.949,0.74,1.438,1.988,1.152,3.24 l-7.674,33.578l29.506-17.641c0.986-0.617,2.274-0.672,3.342-0.033l29.563,17.674l-7.673-33.578l0.003-0.002 c-0.252-1.109,0.096-2.318,1.012-3.119l25.955-22.664L77.815,44.97C76.607,44.932,75.472,44.208,74.967,43.023L74.967,43.023z"
     />
   </svg>
-  Wall of shame
+  <span>Wall of shame</span>
 </a>
 
 <a href="clocks.html">
@@ -70,6 +70,6 @@ document.getElementById("navbar").innerHTML = `
     />
   </svg>
   <!--Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc.-->
-  Nedtellinger
+  <span>Nedtellinger</span>
 </a>
 `;
