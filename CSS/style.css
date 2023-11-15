@@ -590,6 +590,7 @@ tr:last-child > td:last-child {
   width: 20vmin;
   border-radius: var(--border-radius);
   position: relative;
+  object-fit: cover;
 }
 
 .nameDisplay {
