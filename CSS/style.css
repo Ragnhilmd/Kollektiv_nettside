@@ -39,7 +39,7 @@ body {
   padding-bottom: 1vh;
 
   display: flex; /*for å få plass til button i footer */
-  flex-direction: column; /*prøver å fikse ift det */
+  flex-direction: column;
 
   /* position: relative; */
 
@@ -49,7 +49,7 @@ body {
 
 header {
   width: 100%;
-  min-width: 380px;
+  min-width: 530px;
   height: var(--header-height);
   margin: 0;
 
@@ -91,7 +91,6 @@ h1 > a {
 
 main {
   padding: var(--top-bottom-padding) var(--content-side-padding);
-  /* min-width: 340px; */
 }
 
 h2 {
@@ -254,7 +253,8 @@ button:active {
 
   position: absolute;
   bottom: calc(
-    100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin)  /* TODO: Has to be redone */
+    100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin)
+      /* TODO: Has to be redone */
   );
 
   content: "";
@@ -317,7 +317,7 @@ button:active {
   header > h1 {
     padding-left: 0;
 
-    transform: translateX(calc(0px - var(--navbar-width)/2));
+    transform: translateX(calc(0px - var(--navbar-width) / 2));
   }
 
   #navbar > a:nth-child(1):before {
@@ -332,11 +332,11 @@ button:active {
   }
 
   #navbar {
-    width: calc(var(--navbar-width)*1.5);
+    width: calc(var(--navbar-width) * 1.5);
   }
 
   body {
-    margin-left: calc(var(--navbar-width)*1.5);
+    margin-left: calc(var(--navbar-width) * 1.5);
   }
 }
 
@@ -397,6 +397,63 @@ tr:last-child > td:last-child {
   border-bottom-right-radius: var(--border-radius);
 }
 
+.visible {
+  position: relative;
+}
+
+.visible::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../img/scratchedout.png");
+  background-size: cover;
+  opacity: 0.75;
+  z-index: 1;
+}
+
+.Artemis {
+  background-color: var(--secondary-color);
+}
+
+.Artemis.visible {
+  background-color: #c3c7ff;
+}
+
+.Vebjørn {
+  background-color: var(--tertiary-color);
+}
+
+.Vebjørn.visible {
+  background-color: #ffadd2;
+}
+
+.Ragnhild {
+  background-color: #ffa946;
+}
+
+.Ragnhild.visible {
+  background-color: #ffc37e;
+}
+
+.Adrian {
+  background-color: #ffe169;
+}
+
+.Adrian.visible {
+  background-color: #ffeb9a;
+}
+
+.Pernille {
+  background-color: #9def8d;
+}
+
+.Pernille.visible {
+  background-color: #bbedb1;
+}
+
 @media screen and (max-width: 990px) {
   th {
     display: none;
@@ -422,6 +479,10 @@ tr:last-child > td:last-child {
     text-align: left;
   }
 
+  .visible:before {
+    background-size: auto;
+  }
+
   tr:nth-child(2) > div:nth-child(2) > td:nth-child(2),
   tr:nth-child(3) > div:nth-child(2) > td:nth-child(2),
   tr:nth-child(4) > div:nth-child(2) > td:nth-child(2),
@@ -439,46 +500,6 @@ tr:last-child > td:last-child {
     border-bottom-right-radius: var(--border-radius);
     border-bottom-left-radius: var(--border-radius);
   }
-}
-
-.Artemis {
-  background-color: #c3c7ff;
-}
-
-.Artemis.visible {
-  background-color: var(--secondary-color);
-}
-
-.Vebjørn {
-  background-color: #ffadd2;
-}
-
-.Vebjørn.visible {
-  background-color: var(--tertiary-color);
-}
-
-.Ragnhild {
-  background-color: #ffc37e;
-}
-
-.Ragnhild.visible {
-  background-color: #ffa946;
-}
-
-.Adrian {
-  background-color: #ffeb9a;
-}
-
-.Adrian.visible {
-  background-color: #ffe169;
-}
-
-.Pernille {
-  background-color: #bbedb1;
-}
-
-.Pernille.visible {
-  background-color: #9def8d;
 }
 
 /* Index */
@@ -670,7 +691,8 @@ tr:last-child > td:last-child {
 
 .announcement {
   display: flex;
-  /* margin: 30px;
+  min-width: 400px;
+  /*
   width: 800px;
   height: 200px;
   border-radius: 10px;
@@ -737,17 +759,11 @@ tr:last-child > td:last-child {
   top: 85px;
 }
 
-/* #timeSortButton {
-  left: calc(var(--navbar-width) + var(--content-side-padding));
+@media only screen and (max-width: 540px) {
+  .announcement {
+    margin: 0 auto;
+  }
 }
-
-#reverseSortButton {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 23vmin);
-}
-
-#testbutton {
-  right: var(--content-side-padding);
-} */
 
 @media only screen and (max-width: 360px) {
   #reverseSortButton {
