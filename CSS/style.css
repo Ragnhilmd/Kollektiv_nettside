@@ -176,6 +176,8 @@ button:active
 }
 
 #scroll-to-top {
+  color: white;
+  font-weight: 700;
   display: none;
   position: fixed;
   right: var(--content-side-padding);
