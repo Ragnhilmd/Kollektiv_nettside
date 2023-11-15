@@ -444,7 +444,10 @@ tr:last-child > td:last-child {
   margin-left: 0;
 }
 
-#pagesdesc > li > b {
+#pagesdesc > li > a {
+  color: black;
+  text-decoration: none;
+  font-weight: 700;
   display: block;
   margin-bottom: 1vmin;
 }
