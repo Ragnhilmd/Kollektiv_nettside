@@ -789,6 +789,11 @@ input[type="file"]::file-selector-button {
   width: 100%;
   min-width: 0;
   min-height: 0;
+  padding: 0;
+}
+
+#top img {
+  width: 50%;
 }
 
 .checkbox-wrap {
@@ -828,8 +833,24 @@ input[type="file"]::file-selector-button {
   left: 0;
 }
 
-#invert-sort:checked ~ span {
+#invert-sort:checked + span {
   background-color: var(--primary-color);
+}
+
+#invert-sort + span > img {
+  transform: rotate(90deg);
+}
+
+.inverted {
+  display: none;
+}
+
+.invert-siblings ~ li .inverted {
+  display: inline;
+}
+
+.invert-siblings ~ li .normal {
+  display: none;
 }
 
 #event-list {

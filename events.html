@@ -31,19 +31,27 @@
                     <li>
                         <label class="checkbox-wrap">
                             <input aria-label="Skru på synkende sortering" type="checkbox" id="invert-sort">  <!-- Should maybe be a toggle -->
-                            <span class="checkbox-cover">inv</span>
+                            <span class="checkbox-cover">
+                                <img src="svg/arrow_right_left.svg" alt="Én pil som går opp og én pil som går ned">
+                            </span>
                         </label>
                     </li>
 
-                    <li><button aria-label="Sorter ut ifra tid" type="button" id="date-sort">date</button></li>
+                    <li><button aria-label="Sorter ut ifra tid" type="button" id="date-sort">
+                        <img class="normal" src="svg/arrow_down_1_9.svg" alt="Pil ned ved siden av 1 til 9">
+                        <img class="inverted" src="svg/arrow_down_9_1.svg" alt="Pil ned ved siden av 9 til 1">
+                    </button></li>
 
-                    <li><button aria-label="Sorter ut ifra tittel" type="button" id="title-sort">abc</button></li>
+                    <li><button aria-label="Sorter ut ifra tittel" type="button" id="title-sort">
+                        <img class="normal" src="svg/arrow_down_a_z.svg" alt="Pil ned ved siden av a til z">
+                        <img class="inverted" src="svg/arrow_down_z_a.svg" alt="Pil ned ved siden av z til a">
+                    </button></li>
                 </ul>
 
                 <ul id="creation-options">
                     <li>
                         <button aria-label="Åpne meny for å lage en ny hendelse" id="open-creation-popup">  <!-- Needs some aria description and type -->
-                            <svg alt="Pluss-symbol" xmlns="http://www.w3.org/2000/svg" height="2em" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/></svg>
+                            <img src="svg/pluss.svg" alt="Pluss-symbol">
                         </button>
                     </li>
                 </ul>

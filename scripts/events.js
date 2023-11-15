@@ -114,6 +114,15 @@ resetButton.addEventListener('click', clearInputs)
 
 // Sorting
 let invertSort = document.querySelector('#invert-sort')
+let invertSortButton = document.querySelector('#sorting > li:nth-child(1)')
+invertSort.addEventListener('click', () => {
+    if (invertSort.checked) {
+        invertSortButton.classList.add('invert-siblings')
+    }
+    else {
+        invertSortButton.classList.remove('invert-siblings')
+    }
+})
 function invertContent() {
     Array.from(contentList.children).forEach(element => {
         contentList.prepend(element)
