@@ -141,10 +141,10 @@ h3 {
 
 .checkbox-cover,
 button {
-  width: 20vmin;
+  width: 10vw;
   min-width: 70px;
   min-height: 45.646px;
-  height: 7.5vmin;
+  height: 7.5vh;
   border: none;
   border-radius: var(--border-radius);
 
@@ -176,6 +176,8 @@ button:active
 }
 
 #scroll-to-top {
+  color: white;
+  font-weight: 700;
   display: none;
   position: fixed;
   right: var(--content-side-padding);
@@ -562,7 +564,7 @@ tr:last-child > td:last-child {
   top: 85px;
 }
 
-#timeSortButton {
+/* #timeSortButton {
   left: calc(var(--navbar-width) + var(--content-side-padding));
 }
 
@@ -572,7 +574,7 @@ tr:last-child > td:last-child {
 
 #testbutton {
   right: var(--content-side-padding);
-}
+} */
 
 @media only screen and (max-width: 360px) {
   #reverseSortButton {
@@ -590,37 +592,37 @@ tr:last-child > td:last-child {
 
 .clockButtonAttribute {
   margin-left: 45%;
-  color: white;
+  /* color: white;
   width: 100px;
-  height: 50px;
+  height: 50px;  */
 }
 
-.clocksicons {
-  height: 5vmin;
-  width: auto;
+.icons {
+  height: 90%;
+  width: 45%;
 }
 
-#short {
+#short, #postDateSortReverse, #timeSortButton {
   left: calc(var(--navbar-width) + var(--content-side-padding));
 }
 
-#longest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 23vh);
+#longest, #postDateSort, #reverseSortButton {
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 11vw);
 }
 
 #newest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 46vh);
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 22vw);
 }
 
 #oldest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 69vh);
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 33vw);
 }
 
-#newClock {
+#newClock, #openConstructor, #testbutton  {
   right: var(--content-side-padding);
 }
 
-@media only screen and (max-width: 602px) {
+/* @media only screen and (max-width: 602px) {
   #longest {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 100px);
   }
@@ -631,6 +633,23 @@ tr:last-child > td:last-child {
 
   #oldest {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 300px);
+  }
+} */
+@media only screen and (max-width: 602px) {
+  #short, #postDateSortReverse, #timeSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding))
+
+  }
+  #longest, #postDateSort, #reverseSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 70px);
+  }
+
+  #newest {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 140px);
+  }
+
+  #oldest {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 210px);
   }
 }
 
@@ -708,6 +727,8 @@ input[type="file"]::file-selector-button {
 
 /* clocks and interest */
 
+
+
 .deleteButton {
   position: absolute;
   top: 5px;
@@ -717,11 +738,6 @@ input[type="file"]::file-selector-button {
   min-height: 20px;
   min-width: 20px;
   color: white;
-}
-
-.icons {
-  height: 40px;
-  width: 40px;
 }
 
 #content {
