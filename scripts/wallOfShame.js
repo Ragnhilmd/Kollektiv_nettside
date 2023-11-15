@@ -55,11 +55,13 @@ function newPostWriter() {
   title.type = "text";
   title.setAttribute("id", "postTitle");
   title.setAttribute("name", "titleField");
+  title.placeholder = "Overskrift";
 
   let text = document.createElement("input");
   text.type = "text";
   text.setAttribute("id", "postContent");
   text.setAttribute("name", "textField");
+  text.placeholder = "Skriv klagen din her";
 
   let postButton = document.createElement("input");
   postButton.innerHTML = "Publiser";
