@@ -397,6 +397,63 @@ tr:last-child > td:last-child {
   border-bottom-right-radius: var(--border-radius);
 }
 
+.visible {
+  position: relative;
+}
+
+.visible::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../img/scratchedout.png");
+  background-size: cover;
+  opacity: 0.75;
+  z-index: 1;
+}
+
+.Artemis {
+  background-color: var(--secondary-color);
+}
+
+.Artemis.visible {
+  background-color: #c3c7ff;
+}
+
+.Vebjørn {
+  background-color: var(--tertiary-color);
+}
+
+.Vebjørn.visible {
+  background-color: #ffadd2;
+}
+
+.Ragnhild {
+  background-color: #ffa946;
+}
+
+.Ragnhild.visible {
+  background-color: #ffc37e;
+}
+
+.Adrian {
+  background-color: #ffe169;
+}
+
+.Adrian.visible {
+  background-color: #ffeb9a;
+}
+
+.Pernille {
+  background-color: #9def8d;
+}
+
+.Pernille.visible {
+  background-color: #bbedb1;
+}
+
 @media screen and (max-width: 990px) {
   th {
     display: none;
@@ -422,6 +479,10 @@ tr:last-child > td:last-child {
     text-align: left;
   }
 
+  .visible:before {
+    background-size: auto;
+  }
+
   tr:nth-child(2) > div:nth-child(2) > td:nth-child(2),
   tr:nth-child(3) > div:nth-child(2) > td:nth-child(2),
   tr:nth-child(4) > div:nth-child(2) > td:nth-child(2),
@@ -439,46 +500,6 @@ tr:last-child > td:last-child {
     border-bottom-right-radius: var(--border-radius);
     border-bottom-left-radius: var(--border-radius);
   }
-}
-
-.Artemis {
-  background-color: #c3c7ff;
-}
-
-.Artemis.visible {
-  background-color: var(--secondary-color);
-}
-
-.Vebjørn {
-  background-color: #ffadd2;
-}
-
-.Vebjørn.visible {
-  background-color: var(--tertiary-color);
-}
-
-.Ragnhild {
-  background-color: #ffc37e;
-}
-
-.Ragnhild.visible {
-  background-color: #ffa946;
-}
-
-.Adrian {
-  background-color: #ffeb9a;
-}
-
-.Adrian.visible {
-  background-color: #ffe169;
-}
-
-.Pernille {
-  background-color: #bbedb1;
-}
-
-.Pernille.visible {
-  background-color: #9def8d;
 }
 
 /* Index */
