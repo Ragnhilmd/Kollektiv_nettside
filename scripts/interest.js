@@ -54,11 +54,6 @@ function addDeleteButton(parent, text) {
     deleteButton.addEventListener("click", () => {
         if (confirm(text)) {
             contentUl.removeChild(parent);
-            for (i in sortedByDate) {
-                if (sortedByDate[i][0] === parent) {
-                    sortedByDate.splice(i, 1);
-                }
-            }
             for (i in sortedByPostDate) {
                 if (sortedByPostDate[i] === parent) {
                     sortedByPostDate.splice(i, 1);
