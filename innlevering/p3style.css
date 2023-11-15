@@ -156,7 +156,7 @@ p {
   font-weight: 700;
   text-align: center;
 
-  transition: background-color 0.1s ease-in, filter 0.1s ease-in;
+  transition: background-color 0.1s ease-out, filter 0.1s ease-out;
 }
 
 #navbar > a > svg {
@@ -165,7 +165,8 @@ p {
 
 #navbar > a:hover,
 #navbar > a:focus-visible {
-  background-color: var(--tertiary-color);
+  /* background-color: var(--tertiary-color); */
+  background-color: inherit;
   filter: brightness(90%);
 }
 
