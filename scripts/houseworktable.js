@@ -3,8 +3,8 @@ function houseworktable(k) {
   let theader = `<th></th>`;
   let tbody = ``;
 
-  for (let day of weekdays) {
-    theader += `<th class="day">${day}</th>`;
+  for (let l = 0; l < weekdays.length; l++) {
+    theader += `<th class="day">${weekdays[l]} ${weekDates[l]}</th>`;
   }
 
   for (let i = 0; i < persons.length; i++) {
@@ -38,12 +38,34 @@ function attachEventListeners() {
   }
 }
 
-function getWeekAndDay() {
-  const currentDate = new Date();
+function getWeekNumber() {
   const startDate = new Date(currentDate.getFullYear(), 0, 1); //set the first day of the year we are currently in as day nr 1 (january first)
   const days = Math.floor((currentDate - startDate) / (24 * 60 * 60 * 1000)); //find number of days. use milliseconds in a day to convert to days
   const weekNumber = Math.ceil(days / 7); //divide days by 7 to find week
   return weekNumber;
+}
+
+function getWeekDates() {
+  const firstDateOfWeek = new Date(
+    currentDate.getFullYear(),
+    currentDate.getMonth(),
+    currentDate.getDate() - currentDate.getDay()
+  );
+  const fifthDateOfWeek = new Date(
+    currentDate.getFullYear(),
+    currentDate.getMonth(),
+    currentDate.getDate() + (5 - currentDate.getDay())
+  );
+  console.log(fifthDateOfWeek);
+
+  const weekDates = [];
+  let date = firstDateOfWeek;
+  while (date <= fifthDateOfWeek) {
+    weekDates.push(date.toLocaleDateString());
+    date = new Date(date.getFullYear(), date.getMonth(), date.getDate() + 1);
+  }
+
+  return weekDates;
 }
 
 //https://www.geeksforgeeks.org/calculate-current-week-number-in-javascript/
@@ -57,7 +79,7 @@ function getKValue(week_number) {
   return (week_number - 1) % worktypes.length;
 }
 
-const weekdays = ["Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag"];
+const weekdays = ["Man", "Tir", "Ons", "Tors", "Fre"];
 
 const persons = ["Artemis", "Vebjørn", "Ragnhild", "Adrian", "Pernille"];
 
@@ -69,7 +91,11 @@ const worktypes = [
   "Kjøpe husholdningsprodukter",
 ];
 
-let week_number = getWeekAndDay();
+const currentDate = new Date();
+const weekDates = getWeekDates();
+console.log(weekDates);
+
+let week_number = getWeekNumber();
 
 let kValue = getKValue(week_number);
 houseworktable(kValue);
@@ -90,7 +116,9 @@ function newTableLayout() {
 
           let newTd = document.createElement("td");
           newTd.setAttribute("class", "newTd");
-          newTd.innerText = weekdays[index % weekdays.length];
+          newTd.innerText = `${weekdays[index % weekdays.length]} ${
+            weekDates[index % weekDates.length]
+          }`;
 
           tdContainer.appendChild(newTd);
           tdContainer.appendChild(cell);
