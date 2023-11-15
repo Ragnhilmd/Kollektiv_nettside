@@ -233,7 +233,7 @@ button:active
 
 #navbar > a:hover,
 #navbar > a:focus-visible {
-  background-color: var(--tertiary-color);
+  background-color: var(--primary-color);
   filter: brightness(90%);
 }
 
