@@ -549,32 +549,32 @@ tr:last-child > td:last-child {
 }
 
 #longest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 13vw);
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 23vh);
 }
 
 #newest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 26vw);
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 46vh);
 }
 
 #oldest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 39vw);
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 69vh);
 }
 
 #newClock {
   right: var(--content-side-padding);
 }
 
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 602px) {
   #longest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 80px);
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 100px);
   }
 
   #newest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 160px);
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 200px);
   }
 
   #oldest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 240px);
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 300px);
   }
 }
 
