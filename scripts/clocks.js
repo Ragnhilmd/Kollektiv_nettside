@@ -46,7 +46,7 @@ class Clock {
 class ClockDiv {
     div = document.createElement("li");
     title = document.createElement("h2");
-    face = document.createElement("h2");
+    face = document.createElement("h3");
     resetButton = document.createElement("button");
     removeButton = document.createElement("button");
     icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -78,12 +78,13 @@ class ClockDiv {
         this.resetButton.appendChild(this.icon)
 
 
-        this.title.setAttribute("class", "clockTextAttribute")
-        this.face.setAttribute("class", "clockTextAttribute")
-        this.resetButton.setAttribute("class", "clockButtonAttribute")
-        this.resetButton.setAttribute("title", "nullset klokken")
-        this.removeButton.setAttribute("class", "deleteButton")
-        this.removeButton.setAttribute("title", "Fjern klokke")
+        this.title.setAttribute("class", "clockTextAttribute");
+        this.face.setAttribute("class", "clockTextAttribute");
+        this.face.setAttribute("id", "clockface");
+        this.resetButton.setAttribute("class", "clockButtonAttribute");
+        this.resetButton.setAttribute("title", "nullset klokken");
+        this.removeButton.setAttribute("class", "deleteButton");
+        this.removeButton.setAttribute("title", "Fjern klokke");
         
         this.div.append(this.title);
         this.div.append(this.face);
