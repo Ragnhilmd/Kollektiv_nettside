@@ -479,7 +479,7 @@ tr:last-child > td:last-child {
   }
 
   .visible:before {
-    background-size: cover;
+    background-size: 15em;
   }
 
   tr:nth-child(2) > div:nth-child(2) > td:nth-child(2),
