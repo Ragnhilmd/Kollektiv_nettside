@@ -768,71 +768,33 @@ tr:last-child > td:last-child {
   width: 100px;
   height: 50px;  */
 }
+@media only screen and (min-width: 1050px) {
+  #clockface {
+  font-size: 2vw;
+}
+}
+
+
 
 .icons {
   height: 90%;
   width: 45%;
 }
 
-#short,
-#postDateSortReverse,
-#timeSortButton {
-  left: calc(var(--navbar-width) + var(--content-side-padding));
-}
-
-#longest,
-#postDateSort,
-#reverseSortButton {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 11vw);
-}
-
-#newest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 22vw);
-}
-
-#oldest {
-  left: calc(var(--navbar-width) + var(--content-side-padding) + 33vw);
-}
-
-#newClock,
-#openConstructor,
-#testbutton {
-  right: var(--content-side-padding);
-}
 
 /* @media only screen and (max-width: 602px) {
   #longest {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 100px);
   }
-
+  
   #newest {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 200px);
   }
-
+  
   #oldest {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 300px);
   }
 } */
-@media only screen and (max-width: 602px) {
-  #short,
-  #postDateSortReverse,
-  #timeSortButton {
-    left: calc(var(--navbar-width) + var(--content-side-padding));
-  }
-  #longest,
-  #postDateSort,
-  #reverseSortButton {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 70px);
-  }
-
-  #newest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 140px);
-  }
-
-  #oldest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 210px);
-  }
-}
 
 /* Interest */
 
@@ -842,7 +804,7 @@ tr:last-child > td:last-child {
 
 .interestImg {
   position: absolute;
-  right: 0px;
+  left: 0px;
   top: 0px;
   width: 150px;
   height: 150px;
@@ -857,15 +819,29 @@ tr:last-child > td:last-child {
 .applyButton {
   position: absolute;
   top: 50px;
-  right: 200px;
+  right: 50px;
   color: white;
   width: 50px;
   height: 50px;
 }
 
 .rightMargin {
-  margin-right: 250px;
+  margin-left: 160px;
+  margin-right: 120px;
 }
+
+@media only screen and (max-width: 602px) {
+  .rightMargin {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+
+  #interestDescription {
+    margin-top: 160px;
+  }
+}
+
+
 
 #openConstructor {
   float: right;
@@ -905,17 +881,19 @@ input[type="file"]::file-selector-button {
   padding-right: 10px;
 }
 
-/* clocks and interest */
+
+/* clocks, interest and wall of shame */
 
 .deleteButton {
   position: absolute;
   top: 5px;
   right: 5px;
-  height: 20px;
-  width: 20px;
+  height: 2vw;
+  width: 2vw;
   min-height: 20px;
   min-width: 20px;
   color: white;
+  
 }
 
 #content {
@@ -923,11 +901,57 @@ input[type="file"]::file-selector-button {
   padding-left: 0px;
 }
 
+#short,
+#postDateSortReverse,
+#timeSortButton {
+  left: calc(var(--navbar-width) + var(--content-side-padding));
+}
+
+#longest,
+#postDateSort,
+#reverseSortButton {
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 11vw);
+}
+
+#newest {
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 22vw);
+}
+
+#oldest {
+  left: calc(var(--navbar-width) + var(--content-side-padding) + 33vw);
+}
+
+#newClock,
+#openConstructor,
+#testbutton {
+  right: var(--content-side-padding);
+}
+
+@media only screen and (max-width: 602px) {
+  #short,
+  #postDateSortReverse,
+  #timeSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding));
+  }
+  #longest,
+  #postDateSort,
+  #reverseSortButton {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 70px);
+  }
+
+  #newest {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 140px);
+  }
+
+  #oldest {
+    left: calc(var(--navbar-width) + var(--content-side-padding) + 210px);
+  }
+}
 /* Events */
 
 #top {
   width: 100%;
-
+  
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -935,11 +959,11 @@ input[type="file"]::file-selector-button {
 
 #top ul {
   height: 3rem;
-
+  
   display: flex;
   flex-direction: row;
   gap: 0.8rem;
-
+  
   list-style-type: none;
 }
 

@@ -17,6 +17,7 @@ function makeInterest(description) {
     interestLi.appendChild(imgElement);
 
     let descriptionElement = document.createElement("h2");
+    descriptionElement.setAttribute("id", "interestDescription")
     descriptionElement.setAttribute("class", "rightMargin")
     descriptionElement.textContent = description;
     interestLi.appendChild(descriptionElement);
