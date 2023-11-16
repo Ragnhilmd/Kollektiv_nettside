@@ -830,6 +830,12 @@ tr:last-child > td:last-child {
   margin-right: 120px;
 }
 
+.dateInfo {
+  position: absolute;
+  top: 100px;
+  right: 5px;
+}
+
 @media only screen and (max-width: 602px) {
   .rightMargin {
     margin-left: 0px;
@@ -840,8 +846,6 @@ tr:last-child > td:last-child {
     margin-top: 160px;
   }
 }
-
-
 
 #openConstructor {
   float: right;

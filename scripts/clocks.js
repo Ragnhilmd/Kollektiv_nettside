@@ -47,6 +47,8 @@ class ClockDiv {
     div = document.createElement("li");
     title = document.createElement("h2");
     face = document.createElement("h3");
+    info = document.createElement("p");
+    count = 0;
     resetButton = document.createElement("button");
     removeButton = document.createElement("button");
     icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -57,14 +59,16 @@ class ClockDiv {
         this.title.textContent = this.clock.title;
         this.face.textContent = this.clock.displayTime();
         this.removeButton.textContent = "X";
+        this.dateString = date.toDateString();
         
         this.resetButton.addEventListener("click", () => {
-            if (confirm("Reset Clock?")) {
+            if (confirm("Nullstill klokke?")) {
                 this.clock.resetClock();
+                this.count++;
             }
         }); 
         this.removeButton.addEventListener("click", () => {
-            if (confirm("Remove Clock?")) {
+            if (confirm("Fjern klokke?")) {
                 removeFunction(this);
                 this.div.remove();
             }
@@ -81,6 +85,7 @@ class ClockDiv {
         this.title.setAttribute("class", "clockTextAttribute");
         this.face.setAttribute("class", "clockTextAttribute");
         this.face.setAttribute("id", "clockface");
+        this.info.setAttribute("class", "clockTextAttribute")
         this.resetButton.setAttribute("class", "clockButtonAttribute");
         this.resetButton.setAttribute("title", "nullset klokken");
         this.removeButton.setAttribute("class", "deleteButton");
@@ -88,6 +93,7 @@ class ClockDiv {
         
         this.div.append(this.title);
         this.div.append(this.face);
+        this.div.append(this.info);
         this.div.append(this.resetButton);
         this.div.append(this.removeButton);
 
@@ -110,6 +116,7 @@ class ClockDiv {
     update() {
         this.clock.update();
         this.face.textContent = this.clock.displayTime();
+        this.info.textContent = `Har skjed ${this.count} ganger siden ${this.dateString}`;
     }
 
     getDiv() {
