@@ -605,6 +605,10 @@ tr:last-child > td:last-child {
   flex-grow: 2;
 }
 
+.announcement > div > p{
+  word-wrap: inherit;
+}
+
 .dateBox {
   position: absolute;
   right: 4vmin;
