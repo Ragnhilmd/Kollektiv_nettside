@@ -3,7 +3,7 @@ function start(){
     createUser("img/users/Artemis.png", "Artemis", "12312123", "test@gmail.com", "Informatikk", "Haugesund eller noe sånt (Vestlandet)")
     createUser("img/users/Vebjørn.png", "Vebjørn", "19841984", "test@gmail.com", "Informatikk", "1984")
     createUser("img/users/Adrian.png", "Adrian", "12481632", "adrian@katt.feline", "Informatikk", "Dukket opp en dag, aner ikke hvor fra")
-    createUser("img/users/Pernille.png", "Pernille", "12312123", "test@gmail.com", "Informatikk", "Uhhhh, skal være ærlig, er helt blank her")
+    createUser("img/users/Pernille.png", "Pernille", "12312123", "test@gmail.com", "Informatikk", "Snakker for mye om kattene sine")
 }
 function createUser(src, name, number, email, study, desc){
     let grid = document.getElementById("vbear-grid-container")
