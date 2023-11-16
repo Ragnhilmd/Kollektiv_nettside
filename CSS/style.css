@@ -903,13 +903,14 @@ input[type="file"]::file-selector-button {
 
 #short,
 #postDateSortReverse,
-#timeSortButton {
+#reverseSortButton {
   left: calc(var(--navbar-width) + var(--content-side-padding));
 }
 
 #longest,
 #postDateSort,
-#reverseSortButton {
+#timeSortButton
+ {
   left: calc(var(--navbar-width) + var(--content-side-padding) + 11vw);
 }
 
@@ -930,12 +931,12 @@ input[type="file"]::file-selector-button {
 @media only screen and (max-width: 602px) {
   #short,
   #postDateSortReverse,
-  #timeSortButton {
+  #reverseSortButton {
     left: calc(var(--navbar-width) + var(--content-side-padding));
   }
   #longest,
   #postDateSort,
-  #reverseSortButton {
+  #timeSortButton {
     left: calc(var(--navbar-width) + var(--content-side-padding) + 70px);
   }
 
