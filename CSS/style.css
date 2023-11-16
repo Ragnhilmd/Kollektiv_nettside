@@ -234,7 +234,7 @@ button:active {
   position: absolute;
   bottom: calc(
     100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin)
-  );  /* TODO: Has to be redone */
+  );
 
   content: "";
   pointer-events: none;
