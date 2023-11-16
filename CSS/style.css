@@ -676,25 +676,28 @@ tr:last-child > td:last-child {
 }
 
 .announcement {
-  display: flex;
   min-width: 400px;
+
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4vmin;
 }
 
 .imageBox {
+  width: max-content;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  margin: auto 0;
   position: relative;
-  margin-right: 4vmin;
 }
 
-.textBox {
-  flex-grow: 2;
+.textbox {
+  overflow-x: hidden;
 }
 
-.announcement > div > p {
-  word-wrap: inherit;
+.announcement > div > p,
+.announcement > div > h2 {
+  overflow-wrap: break-word;
 }
 
 .dateBox {
