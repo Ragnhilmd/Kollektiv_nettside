@@ -204,6 +204,38 @@
           alt innhold. Brukes bare til sidene med scroll-to-top knapp i en
           footer. (Kun sidene der content kan tenke å overskride viewporten).
         </p>
+        <h3>interest.html</h3>
+        <p>
+          De viktigste forandringene er at det nå er lagt til et panel for å 
+          lage nye innlegg på siden. Denne var ikke vist tidligere da vi ikke var 
+          sikre på hvordan dette ville løses før forrige innlevering. Panelet er 
+          heller ikke konstant synlig da dets display-verdi er noe frem til 
+          brukeren bestemmer seg for å lage et innlegg. det er også lagt til en 
+          knapp for å slette oppslag slik at dette er enkelt for brukerne å gjøre 
+          etter behov. 
+        </p>
+        <p>
+          Ellers er de fleste forandringene estetiske etter feedback i teststadiet. 
+          Det er lagt til et stamp for datoen oppslag ble laget. Bildet er flyttet 
+          til venstre side for å bringe utseende mer in line med andre sider som 
+          også har oppslag med bilde. Dette gjør også at fjerne knappen ikke er 
+          på toppen av bildet som som gjorde det vanskelig å se med noen bilder. 
+        </p>
+        <h3>fjernet: script/interestAndEvent</h3>
+        <p>
+          Den ble splittet i to interest.js og events.js da det ble for rotete å 
+          holde den som en. Dette betyr at noe funksjonalitet som kanskje kunne 
+          ha blitt gjort av samme fyll heller er fordelt. Men vi mener denne 
+          splitten gjør prosjektet mer lesbart og fjernet flere mindre problemer 
+          vi møtte på under utformingen av denne filen 
+        </p>
+        <h3>lagt til: script/interest.js</h3>
+        <p>
+          Gjør det samme som interestAndEvent skulle gjøre men kun for interest.html siden.
+        </p>
+
+
+
       </div>
 
       <div class="content-box">
@@ -274,6 +306,25 @@
           <li>interest.html</li>
           <li>wallofshame.html</li>
         </ul>
+      </div>
+      <div class="content-box">
+        <h3>Modularitet kravet</h3>
+        <p>
+          For å unngå repetitive kode har vi plassert elementer som repeteres fra side 
+          til side, det er da i hovedsak snakk om navbar, footer. Disse har blitt 
+          arbeidet på av Adrian og Pernille. vi har også noe funksjonalitet som er 
+          gjennomgående på sidene interest.html, clocks.html og wallOfShame.html. dette 
+          er hvordan feeden interagerer med knappene som er utenfor den. oppførselen er 
+          her definert i noen javaScript filer som benyttes av disse sidene. Disse har 
+          i hovedsak bildt arbeidet på av Pernille, med små tillegg fra diverse på gruppen. 
+        </p>
+        <p>
+          Vi har så mye som mulig av stylingen vår i vår CSS stylesheet. Dette ligger i 
+          CSS/style.css her var det Adrian og Pernille som definerte generell styling som 
+          vi har brukt. Stylingen vi trengte foruten dette har vært ansvar for hver enkelt 
+          å legge til i vår css-fil. Du kan følgelig se hvem som har lagt til hva ved å 
+          sjekke hvilken side det er relevant for.
+        </p>
       </div>
       <div class="content-box">
         <h2>Arbeidsfordeling</h2>
