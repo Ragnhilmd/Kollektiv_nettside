@@ -15,7 +15,7 @@
   --content-side-padding: 5vw;
   --top-bottom-padding: 2vh;
 
-  --header-height: 4.5rem;
+  --header-height: 12vmin;
 
   --font-family: "Quicksand", sans-serif;
 
@@ -49,8 +49,7 @@ body {
 }
 
 header {
-  width: 100%;
-  min-width: 530px;
+  min-width: 100%;
   height: var(--header-height);
   margin: 0;
 
@@ -79,10 +78,10 @@ header::before {
 h1 {
   text-align: left;
   color: white;
-  font-size: 2.2rem;
+  font-size: 7vmin;
   font-weight: 600; /*figma*/
   padding-left: var(--content-side-padding);
-  line-height: 3vh;
+  line-height: 2.5vmin;
 }
 
 h1 > a {
@@ -317,9 +316,8 @@ button:active {
 
   header > h1 {
     padding-left: 0;
-
-    transform: translateX(calc(0px - var(--navbar-width) / 2));
-  }
+    /* transform: translateX(calc(0px - var(--navbar-width) / 2)); */
+}
 
   #navbar > a:nth-child(1):before {
     display: initial;
@@ -506,6 +504,7 @@ tr:last-child > td:last-child {
 /* Index */
 
 #indexcontainer {
+  display: block;
   margin: 4vmin auto;
 }
 
@@ -535,6 +534,7 @@ tr:last-child > td:last-child {
   display: flex;
   list-style-type: none;
   font-size: 3vmin;
+  padding: 0;
 }
 
 #pagesdesc > li {
