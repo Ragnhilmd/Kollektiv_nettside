@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="nb-NO">
+  <head>
+    <meta charset="utf-8" />
+    <title>P4 Testing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="P3P4style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>P4 Testing</h1>
+    </header>
+    <nav id="navbar"></nav>
+    <main>
+      <div class="content-box">
+        <h2>Dokumentdetaljer</h2>
+        <p>Artemis, Vebjørn, Ragnhild, Adrian og Pernille</p>
+        <p>IT2805 høsten 2023</p>
+        <p>16/11-23</p>
+      </div>
+      <div class="content-box">
+        <h2>Administrative detaljer</h2>
+      </div>
+      <div class="content-box"><h2>Spørssmålsskjema</h2></div>
+      <div class="content-box">
+        <h2>Målgruppe for testen</h2>
+        <p>
+          Målgruppen for testingen var de vi tenkte passet til målgruppen til
+          nettsiden. I og med at vår nettside er laget for oss og av oss, en
+          gruppe med studenter som bor i et tenkt kollektiv, spurte vi mennesker
+          i ca. samme alder og livssituasjon.
+        </p>
+        <p>
+          Pernille spurte søsken i alderen 20-25 år som har erfaring innenfor
+          front-end programmering. Dette var for å også få et lært blikk til å
+          plukke opp (samt forstå) ting som utrente ikke hadde lagt merke til.
+          Ettersom vi er et tenkt kollektiv av informatikk-studenter, var tanken
+          at det var ekstra passende med noen som tidligere har vært
+          informatikk-student. Dessuten er dette mennesker som har gjort slike
+          tester før, både i skolesammenheng og i en profesjonell setting, som
+          kvalitetssikret svarene.
+        </p>
+        <p>
+          Samtidig er det også viktig å teste med noen utenforstående. Den
+          gjennomsnitlige brukeren av nettsider har god peiling på digitale
+          verktøy og mye erfaring - men ikke om hvordan nettsider bygges opp.
+          Det gir et annet, veldig betydningsfullt, perspektiv. Hva er
+          intuitivt? Hvor går blikket, musepekeren?
+        </p>
+      </div>
+      <div class="content-box">
+        <h2>Platformer vi testet på</h2>
+        <p>Vi tok i bruk ulike testemetoder.</p>
+        <p>Noe ble gjort fysisk. (fyll inn her)</p>
+        <p>
+          Vi brukte både et spørreskjema, og tok en liten prat om nettsiden
+          etter vi hadde observert en bruker prøve seg frem. Hva var enkelt, hva
+          var vanskelig? Forstod testeren formålet med hver side, og klarte hen
+          oppdage og bruke funksjonalitetene på tenkt måte?
+        </p>
+        <p>
+          Noe ble gjort digitalt. For Pernille sendte testerne kontinuerlig
+          meldinger på alt de tenkte. Kom med små og store tilbakemeldinger.
+          Dette gir fordelen at det blir lettere å samle og lagre informasjonen,
+          men man mister å kunne observere med egne øyne. Pernille sine testere
+          prøvde i nettleser på pc, og mobil. Til pc ble det testet å gjøre
+          vinduet mindre, leke seg litt rundt og prøve å se hvordan innholdet på
+          siden akklimatiserte seg.
+        </p>
+      </div>
+      <div class="content-box">
+        <h2>Sammendrag av tilbakemeldinger</h2>
+        <p>Her følger en oversikt av tilbakemeldinger per side.</p>
+        <h3>Tilbakemeldinger til index:</h3>
+
+        <ul>
+          <li>
+            Nettstedet er relatert til et kollektivt, organisering av
+            informasjon, oppgaver og planlegging.
+          </li>
+          <li>
+            Når de blir bedt om å navigere til neste side benytter de navbar
+            uten problemer.
+          </li>
+          <li>Ser hvem som bor i bofellesskapet.</li>
+          <li>
+            Gjøre det tydligere at beskrivelsene er lenker, også:
+            <ul>
+              <li>
+                “... forvirrende med info om de forskjellige sidene. Føles
+                intuitivt å klikke på dem.” Sa samtidig at det ikke er så nøye
+                siden navbaren er godt synlig.
+              </li>
+            </ul>
+          </li>
+
+          <li>
+            Lite mellomrom mellom undertittelen og beskrivelsene når de faller
+            under hverandre.
+          </li>
+        </ul>
+
+        <h3>Tilbakemeldinger til housework:</h3>
+        <ul>
+          <li>
+            Mange tilbakemeldinger på uklart hvilken status av rutene som betyr
+            hva, hvilken farge betyr at oppgaven er gjort?
+          </li>
+          <li>Fargekontrast var dessuten et problem</li>
+          <li>Kunne markere korrekt oppgave med korrekt teknikk.</li>
+          <li>Kunne hatt dato på de ulike dagene.</li>
+          <li>Bra responsiveness, fin overgang ved minimering av vinduet.</li>
+        </ul>
+      </div>
+      <div class="content-box">
+        <h2>Svar på tilbakemeldinger</h2>
+        <h3>Index, Pernille</h3>
+        <p>
+          Index skulle være gi en oversikt over nettsiden. Basert på
+          tilbakemeldinger ser vi at testerne forstod formålet med nettsiden,
+          hvem den omhandler, og de generelle funksjonene nettsiden skal oppfri.
+        </p>
+        <p>
+          Under hovedskritfter og en hero, finnes kort med en liten beskrivelse
+          av hver side. Dette var egentlig ikke tenkt til å være der, men det
+          oppstod en problemstilling i laging av de øvrige sidene: Hvordan
+          sikrer vi at brukere forstår funksjonen første gang uten å irritere
+          med kjent informasjon de neste gangene? Da tenkte jeg en liten løsning
+          var å legge til en beskrivelse på index, slik at man så det første
+          gang, kunne sjekke igjen senere hvis man ville, uten at det gikk
+          utover resten av sidene. Navbar og header begrenser også den
+          tilgjengelige plassen for å unngå unødvendig scrolling.
+        </p>
+        <p>
+          På dette fikk vi tilbakemelding at det var “... forvirrende med info
+          om de forskjellige sidene. Føles intuitivt å klikke på dem.”. Derfor
+          la jeg til lenker til kortene. Av en annen, etter denne endringen,
+          fikk jeg tilbakemelding om at det ikke var så lett å se at man kunne
+          trykke på kortene. Jeg hadde cursor:pointer fra før av, men nå la jeg
+          også til en hovre-funksjon som uthever beskrivelsen i en lys-grå-boks
+          med border-radius som matcher resten av siden.
+        </p>
+        <p>
+          Til slutt fikk jeg tilbakemelding om at da vinduet ble mindre og
+          kortene la seg vertikalt istedenfor horisontalt, var det lite
+          mellomrom mellom dem og undertittelen. Da la jeg til mer margin på
+          kortene.
+        </p>
+        <h3>Housework, Pernille</h3>
+        <p>
+          Vi fikk mange tilbakemeldinger på housework at det var uklart i
+          forhold til å krysse av farger/celler på tabellen. Da denne testen ble
+          utført, bestod tabellen av én farge per rad (som var tilknyttet en
+          spesifikk person), og da en celle i tabellen ble trykket på, endret
+          cellen farge til en sterkere + mørkere variasjon av fargen. Tanken da
+          den ble laget, var å gi siden farge, uten å være overdøvende. Derfor
+          gikk jeg (Pernille) for lysere, pastell-farger som hovedfarge, og
+          sterkere farger for å krysse ut. Jeg skrev en undertittel med “Trykk
+          for å utheve det du har gjort!” som jeg tenkte var nok til at brukere
+          kunne forstå funksjon. Etter tilbakemeldingene kom jeg litt ut av egen
+          boble, og så at det ikke var så brukervennlig som jeg trodde. Fargene
+          var for like hverandre, det var for små kontraster mellom dem. En
+          tilbakemelder foreslo å kunne krysse ut cellene - en X når man
+          fullfører et gjøremål.
+        </p>
+        <p>
+          Jeg prøvde meg først på nettopp dette, men fant fort ut at det ble for
+          komplisert. Jeg kunne lage to diagonale, kryssende linjer fra hjørne
+          til hjørne i CSS, men det ble mye kode og vanskelig å kunne
+          dimensjonere i forhold til tabellen som er laget i relative lengder og
+          enheter.
+        </p>
+        <p>
+          Løsningen ble heller å lage en transparent bilde av diagonale streker
+          (i Canva), og bruke det som bakgrunn i en egen klasse, og endret
+          opasiteten slik at den blandet seg litt i bakgrunnsfargen. Jeg byttet
+          på fargene slik at det nå heller var den sterkere, mørkere fargen som
+          indikerte at cellene ikke var fullførte. Når man krysser på en celle
+          nå, fyller den aktuelle cellen seg med disse diagonale strekene, lagt
+          til en bakgrunn av den lyse fargen. De lyse fargene ble dessuten enda
+          lysere. Denne kombinasjonen av lysere farger med diagonale striper i
+          bakgrunnen, var tenkt å illustrere at noe hadde blitt klusset ut,
+          kanskje litt viskelær og blyant oppå. Jeg håper en bruker kanskje får
+          den gjenkjennende følelsen av at noe er gjort og streket ut, selv om
+          man ikke aktivt knytter det til det.
+        </p>
+        <p>
+          Etter prosjektet er ferdig, skulle jeg gjerne ha endret mer på denne
+          bakgrunnen, derimot. Jeg håper og synes det er en forbedring, men de
+          diagonale strekene møtes ikke perfekt i overgangen til nye celler. Jeg
+          prøvde å finne en løsning, men måtte gi meg da jeg innså det tok for
+          mye tid. Jeg kunne sett for meg å endre på koden til å bli som et
+          puslespill. Legge ett bilde bak tabellen, og når en celle trykkes på
+          for å indikere at en arbeidsoppgave er blitt gjort, tas den brikken
+          bort og kun den delen av bildet som gjemte seg bak cellen, kom til
+          syne. For å få til dette måtte jeg imidlertidig endre på mye kode der
+          jeg lager tabellen. Tabellen er laget dynamisk, der det første
+          elementet i hver rad er en person i kollektivet. Denne cellen skulle
+          ikke være med i puslespillet, og jeg ser for meg at jeg måtte ha lagt
+          til en div rundt kun det som skulle være med for å plassere bildet.
+          Det ble for mye omskriving av kode, så jeg lot det gå.
+        </p>
+        <p>
+          Ville også veldig gjerne kunne lagre hvilke celler som var blitt
+          trykket på/arbeidsoppgaver som hadde blitt gjort, til neste gang man
+          åpner nettsiden. Jeg tror jeg kunne fått det til med session eller
+          localStorage, men tenkte det måtte bli til neste prosjekt i forhold
+          til tidsperspektivet.
+        </p>
+        <p>
+          Jeg fikk også god tilbakemelding på at layout-en til tabellen endret
+          seg slik at den aldri måtte scrolles. Det var jeg glad for, for det
+          tok meg lang tid å finne på noe som kunne fungere, samt å få det til å
+          fungere.
+        </p>
+        <p>
+          En siste tilbakemelding omhandlet at ukenummeret var ekte, mens det
+          ikke var ekte datoer på dagene, men bare mandag-fredag. Dette la jeg
+          til, og er nå inkludert. Sammen med ukenummer oppdateres datoene for
+          mandag-fredag hver uke.
+        </p>
+      </div>
+      <div class="content-box">
+        <h2>Refleksjoner</h2>
+
+        <h3>Refleksjon Pernille</h3>
+        <p>
+          Dette er ikke den første nettsiden jeg har laget, men det er den
+          første jeg har laget i samarbeid med andre. Jeg syns det er så gøy å
+          få være kreativ og holde på med problemløsning samtidig. Jeg lærer av
+          å kunne prøve meg frem selv, noe programmering virkelig åpner for: det
+          er mye googling og spørring, prøving og feiling.
+        </p>
+        <p>
+          Det jeg liker med (det lille jeg kan) av webdesign, er at jeg kan
+          følge en idé fra start til slutt. Jeg kan skrive noen linjer og se at
+          det dukker opp ting på PC-skjermen foran meg, og senere blir det til
+          et ferdig produkt som finnes på internett for hvem som helst å se. Det
+          gir mestringsfølelse, og en deilig liten skaperglede.
+        </p>
+        <p>
+          En del av dette er at det er øyeblikkelig: jeg kan endre mening og se
+          utfallet med en gang. Da blir det vanskelig å si seg fornøyd, og
+          perfeksjonisten i meg sliter med å legge prosjektet fra meg. Noe kan
+          alltids bli bedre og endres på, det finnes mange løsninger til samme
+          problem eller muligheter for design. Å innse at noe er “godt nok” er
+          noe jeg må minne meg selv på hver dag, og jeg håper at å få mer
+          erfaring innenfor webdesign gjør at den evnen vokser og kanskje
+          utfolder seg til andre aspekter av livet.
+        </p>
+        <p>
+          Jeg har trivdes med prosjektet, men er redd det har tatt mye tid fra
+          resten av faget. Jeg har også syntest det har vært vanskelig med denne
+          typen samarbeid hvor man er avhengig av hverandre til alt som er
+          felles. Jeg tror likevel jeg indirekte har øvd til eksamen, og gleder
+          meg til å kunne være med på å lære og skape mer.
+        </p>
+      </div>
+    </main>
+    <footer>
+      <button id="scroll-to-top">Til toppen</button>
+    </footer>
+  </body>
+  <script src="P3P4navbar.js"></script>
+  <script src="P3P4scrolltotop.js"></script>
+</html>
