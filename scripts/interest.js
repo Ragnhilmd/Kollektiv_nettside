@@ -33,7 +33,7 @@ function makeInterest(description) {
     applyButton.addEventListener("click", () => {
         let nameList = applicants.textContent.split(", ");
         let name = window.prompt("Hvem er du?");
-        if (!nameList.includes(name) && name !== "" ) {
+        if (!nameList.includes(name) && name !== "" && name !== null) {
             if (applicants.textContent === "") {
                 applicants.textContent = name;
             } else {
@@ -44,6 +44,11 @@ function makeInterest(description) {
     interestLi.appendChild(applyButton);
     
     addDeleteButton(interestLi, "Fjern interesse?");
+
+    let info = document.createElement("p");
+    info.setAttribute("class", "dateInfo");
+    info.textContent = new Date().toDateString();
+    interestLi.appendChild(info);
     
     sortedByPostDate.splice(0, 0, interestLi);
     contentUl.prepend(interestLi);
@@ -82,27 +87,32 @@ function initialize() {
     let imgChild = interest0.children[0]
     imgChild.src = "img/interest/volliball.jpg"
     interest0.children[2].textContent = "Vebjørn, Pernille, Ragnhild"
+    interest0.children[5].textContent = "mon feb 28 2023"
 
     
     let interest1 = makeInterest("Kim her e interesert i å spille nogge bretspill?")
     imgChild = interest1.children[0]
     imgChild.src = "img/interest/boardgame.jpg"
     interest1.children[2].textContent = "Artemis, Ragnhild, Vebjørn, Adrian"
+    interest1.children[5].textContent = "Thu oct 8 2023"
 
     let interest2 = makeInterest("Nogen her så ønske å værre med når eg ser på anime?")
     imgChild = interest2.children[0]
     imgChild.src = "img/interest/anime.jpg"
     interest2.children[2].textContent = "Artemis, Pernille"
+    interest2.children[5].textContent = "Fri may 3 2023"
 
     let interest3 = makeInterest("E folk her interesert i å spille MTG?")
     imgChild = interest3.children[0]
     imgChild.src = "img/interest/mtg.jpg"
     interest3.children[2].textContent = "Adrian, Vebjørn"
+    interest3.children[5].textContent = "Thu des 8 2022"
 
     let interest4 = makeInterest("E me intereserte i å få te nogge secret hitler?")
     imgChild = interest4.children[0]
     imgChild.src = "img/interest/sh.jpg"
     interest4.children[2].textContent = "Artemis, Adrian, Pernille, Ragnhild, Vebjørn"
+    interest4.children[5].textContent = "Sat sep 17 2022"
 
     
 }
