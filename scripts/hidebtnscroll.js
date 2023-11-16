@@ -1,3 +1,5 @@
+//kjører hver gang man scroller. Dersom form finnes, går den ut av loopen og knappene synes ikke.
+//Hvis ikke sjekker den om content går over knappene, og lar de forsvinne bak content når de er gått bak
 window.addEventListener("scroll", function () {
   let buttons = document.getElementsByClassName("hidebtn");
   let maxScrollTop = (20 / 100) * window.innerHeight;

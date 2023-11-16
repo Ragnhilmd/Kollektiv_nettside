@@ -1,3 +1,5 @@
+//skjuler øverste knappene når man skal lage nytt innlegg (trykker på testbutton)
+//viser de igjen når man poster et innlegg (trykker på postbutton)
 document.querySelector("#testbutton").addEventListener("click", function () {
   let buttons = document.getElementsByClassName("hidebtn");
   for (let i = 0; i < buttons.length; i++) {
