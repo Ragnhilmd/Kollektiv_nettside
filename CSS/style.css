@@ -549,9 +549,9 @@ tr:last-child > td:last-child {
     font-size: 3.3vmin;
   }
 
-  #pagesdesc > :first-child {
+  /* #pagesdesc > :first-child {
     margin-left: normal;
-  }
+  } */
 
   #pagesdesc > li > a > b {
     display: block;
@@ -764,9 +764,6 @@ tr:last-child > td:last-child {
 
 .clockButtonAttribute {
   margin-left: 45%;
-  /* color: white;
-  width: 100px;
-  height: 50px;  */
 }
 @media only screen and (min-width: 1050px) {
   #clockface {
@@ -780,23 +777,6 @@ tr:last-child > td:last-child {
   height: 90%;
   width: 45%;
 }
-
-
-/* @media only screen and (max-width: 602px) {
-  #longest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 100px);
-  }
-  
-  #newest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 200px);
-  }
-  
-  #oldest {
-    left: calc(var(--navbar-width) + var(--content-side-padding) + 300px);
-  }
-} */
-
-/* Interest */
 
 .c-info {
   margin-bottom: 0px;

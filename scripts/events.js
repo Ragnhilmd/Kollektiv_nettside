@@ -90,10 +90,6 @@ function createEvent(event) {
     descriptionElement.classList.add("description")
     eventLi.appendChild(descriptionElement)
 
-    // addDeleteButton(eventLi, "Fjern event?")
-
-    // addToSortedByDate(eventLi, date, start, end)
-    // sortedByPostDate.splice(0, 0, eventLi)
     contentList.prepend(eventLi)
 
     resetButton.click()
@@ -127,14 +123,6 @@ function invertContent() {
     Array.from(contentList.children).forEach(element => {
         contentList.prepend(element)
     })
-    
-    /* for (let i = 0; i < contentList.childElementCount; i++) {  // NOTE: Should be removed later
-        contentList.prepend(contentList.children[i])
-    } */
-
-    /* for (let element of contentList.children) {
-        contentList.prepend(element)
-    } */
 }
 
 function sortContentByDate() {
@@ -160,7 +148,7 @@ function sortContentByTitle() {
         if (a < b) {
             return -1
         }
-        if (a > b) {  // Maybe you could just return a > b here, as false would be 0, and true 1
+        if (a > b) {
             return 1
         }
         return 0
