@@ -54,7 +54,6 @@ header {
 }
 
 header::before {
-  /* NOTE: Usikker på om dette ser greit ut */
   height: 80%;
   width: 2px;
   border: none;
@@ -227,8 +226,7 @@ button:active {
   position: absolute;
   bottom: calc(
     100% + var(--navbar-item-gap) + var(--navbar-item-topbottom-margin)
-      /* TODO: Has to be redone */
-  );
+  );  /* TODO: Has to be redone */
 
   content: "";
   pointer-events: none;

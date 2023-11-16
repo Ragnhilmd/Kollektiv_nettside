@@ -125,7 +125,7 @@ const descriptionInput = document.querySelector("#descriptionInput");
 const imgSelector = document.querySelector("#img");
 
 const openConstructorButton = document.querySelector("#openConstructor");  
-openConstructorButton.addEventListener("click", () => {  // NOTE: And technically, you will never be able to press the button to remove it. Added an element in the background in events so that when you click the dark back, it would close the screen
+openConstructorButton.addEventListener("click", () => {
     if (constructorDiv.style.display == "block") {
         constructorDiv.style.display = "none";
     } else {
